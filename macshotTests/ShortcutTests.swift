@@ -300,6 +300,14 @@ final class ToolShortcutTests: XCTestCase {
 /// are translated. These cover the parts that don't touch Carbon registration.
 final class HotkeyManagerTests: XCTestCase {
 
+    func testRetiredSlotsCannotDisableUnrelatedShortcuts() {
+        for id in [3, 4, 13] {
+            XCTAssertNil(HotkeyManager.HotkeySlot(rawValue: id))
+        }
+        XCTAssertEqual(HotkeyManager.HotkeySlot.historyOverlay.disabledKey, "hotkeyDisabled_5")
+        XCTAssertEqual(HotkeyManager.HotkeySlot.scrollCapture.disabledKey, "hotkeyDisabled_8")
+    }
+
     func testEverySlotHasDistinctDefaultsKeys() {
         var seen = Set<String>()
         for slot in HotkeyManager.HotkeySlot.allCases {
@@ -329,7 +337,7 @@ final class HotkeyManagerTests: XCTestCase {
     }
 
     func testDisablingAHotkeyReportsNoBinding() {
-        let slot = HotkeyManager.HotkeySlot.recordArea
+        let slot = HotkeyManager.HotkeySlot.captureFullScreen
         withDefaults([slot.keyCodeKey: nil, slot.modifiersKey: nil, slot.disabledKey: nil]) {
             HotkeyManager.disableHotkey(for: slot)
             let read = HotkeyManager.readHotkey(for: slot)
@@ -340,7 +348,7 @@ final class HotkeyManagerTests: XCTestCase {
     }
 
     func testSavingAfterDisablingReEnables() {
-        let slot = HotkeyManager.HotkeySlot.recordArea
+        let slot = HotkeyManager.HotkeySlot.captureFullScreen
         withDefaults([slot.keyCodeKey: nil, slot.modifiersKey: nil, slot.disabledKey: nil]) {
             HotkeyManager.disableHotkey(for: slot)
             HotkeyManager.saveHotkey(for: slot, keyCode: 15, modifiers: UInt32(cmdKey))

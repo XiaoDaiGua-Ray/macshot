@@ -36,8 +36,7 @@ matching, the pixel comparisons behind scroll capture. AppKit types are fine
 
 What doesn't: anything needing real screen capture, a window server session, or
 the network. Where that logic matters, extract the computation — see
-`ScrollFrameAnalyzer` (pixel maths split out of the capture session) and
-`RecordingEngine.cropRect(for:displayBounds:)`.
+`ScrollFrameAnalyzer` (pixel maths split out of the capture session).
 
 `macshotTests/TestSupport.swift` has the shared helpers: `withDefaults` for
 isolated UserDefaults, `ImageProbe` for deterministic images and pixel probes,

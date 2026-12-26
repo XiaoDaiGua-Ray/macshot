@@ -50,9 +50,17 @@ final class SettingsPortabilityTests: XCTestCase {
         }
     }
 
-    func testUploadHistoryAndAccountEmailStayLocal() {
-        XCTAssertFalse(SettingsPortability.isPortable("imgbbUploads"), "upload history includes delete URLs")
-        XCTAssertFalse(SettingsPortability.isPortable("gdriveUserEmail"), "account email is PII")
+    func testRetiredPreferencesAndPrivateAccountDataStayLocal() {
+        let retired = [
+            "imgbbUploads", "gdriveUserEmail", "gdriveFolderName", "uploadProvider", "uploadConfirmEnabled",
+            "recordingFormat", "recordingFPS", "recordMicAudio", "hideRecordingHUD", "keystrokeShowAll",
+            "hotkeyRecordKeyCode", "hotkeyRecordFullScreenModifiers", "hotkeyRecordGIFKeyCode",
+            "hotkeyDisabled_3", "hotkeyDisabled_4", "hotkeyDisabled_13", "webcamPosition",
+            "videoEditorLook", "lastExportQuality", "lastExportScale", "gifExportFPS",
+        ]
+        for key in retired {
+            XCTAssertFalse(SettingsPortability.isPortable(key), "Old preference \(key) must not transfer")
+        }
     }
 
     // MARK: - System keys are filtered out
@@ -86,7 +94,7 @@ final class SettingsPortabilityTests: XCTestCase {
 
     func testEverydaySettingsArePortable() {
         let settings = [
-            "imageFormat", "imageQuality", "downscaleRetina", "recordingFormat", "recordingFPS",
+            "imageFormat", "imageQuality", "downscaleRetina", "scrollAutoScrollSpeed", "scrollMaxHeight",
             "historySize", "enabledTools", "beautifyEnabled", "beautifyStyleIndex",
             "currentStrokeWidth", "filenameTemplate", "appLanguage", "autoCopyToClipboard",
             "overlayToolShortcuts", "hotkeyKeyCode", "hotkeyModifiers",
@@ -147,6 +155,19 @@ final class SettingsPortabilityTests: XCTestCase {
     }
 
     // MARK: - Export
+
+    func testLegacyActionListsRetainOnlyActiveChoices() throws {
+        try withDefaults([
+            "overlayToolShortcuts": ["upload": "u", "pin": "j", "scrollCapture": "k"],
+            "enabledActions": [1001, 1002, 1009, 1010],
+        ]) {
+            let result = try SettingsPortability.exportData()
+            let object = try JSONSerialization.jsonObject(with: result.data) as? [String: Any]
+            let settings = try XCTUnwrap(object?["settings"] as? [String: Any])
+            XCTAssertEqual(settings["overlayToolShortcuts"] as? [String: String], ["pin": "j", "scrollCapture": "k"])
+            XCTAssertEqual(settings["enabledActions"] as? [Int], [1002, 1010])
+        }
+    }
 
     func testExportContainsOnlyPortableKeys() throws {
         let result = try SettingsPortability.exportData()

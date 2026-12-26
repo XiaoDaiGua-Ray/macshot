@@ -1,8 +1,7 @@
 import AppKit
 import XCTest
 
-/// macOS 27 hides menu symbol images by default (#313); the capture and
-/// record items ask to keep theirs.
+/// macOS 27 hides menu symbol images by default (#313); capture items ask to keep theirs.
 @MainActor
 final class MenuItemImageVisibilityTests: XCTestCase {
 

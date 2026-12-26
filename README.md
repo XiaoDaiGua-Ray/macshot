@@ -1,7 +1,7 @@
 # macshot
 
 > [!IMPORTANT]
-> **Updating to 4.4.0 from 4.3.x or earlier?** macshot's developer signature changed in 4.4.0, so macOS may require you to grant permissions again. If Screen Recording looks enabled but capture fails, remove macshot with the minus button (−) in System Settings, then add it back from Applications with the plus button (+). Re-enable Accessibility or Input Monitoring if prompted. Your settings, history and recordings are preserved. If you already restored permissions on a 4.4.0 beta (beta.3 or later), you don't need to do this again.
+> **Updating to 4.4.0 from 4.3.x or earlier?** macshot's developer signature changed in 4.4.0, so macOS may require you to grant permissions again. If Screen Recording looks enabled but capture fails, remove macshot with the minus button (−) in System Settings, then add it back from Applications with the plus button (+). Re-enable Accessibility if prompted. Your settings and screenshot history are preserved. If you already restored permissions on a 4.4.0 beta (beta.3 or later), you don't need to do this again.
 >
 > If adding macshot back does not fix it, run the following command in Terminal, then relaunch macshot and grant the permissions again. This fully resets macOS permissions for macshot and will resolve the issue:
 >
@@ -16,7 +16,7 @@
 <p align="center">
   <b>The most feature-rich open-source screenshot tool on macOS.</b><br>
   <br>
-  19+ annotation tools, screen recording with a full video editor, OCR + translation,<br>
+  19+ annotation tools, editable screenshot projects, OCR + translation,<br>
   auto-redact PII, scroll capture, beautify — all native, all free.
 </p>
 
@@ -28,18 +28,13 @@
   <img src="assets/preview.png" alt="macshot demo" width="700"/>
 </p>
 
-<p align="center">
-  <img src="assets/preview-studio.png" alt="macshot Studio video editor — background, pointer, zoom, keystrokes, camera and captions, with a timeline for zooms, cuts and titles" width="700"/>
-</p>
-
 ---
 
 ### Why macshot?
 
 - **Capture & annotate in one flow** — select a region, draw arrows/text/shapes/blur, copy to clipboard. One hotkey, zero friction.
-- **Screen recording with built-in editor** — record any area or full screen as MP4/GIF with system audio + microphone. Audio merge dialog with per-track volume control. Trim and export without leaving the app.
+- **Editable projects** — save a screenshot as a `.macshot` project to adjust its annotations and effects later.
 - **Scroll capture** — select a region and scroll. macshot stitches it into one seamless tall (or wide) image automatically.
-- **Upload anywhere** — one-click upload to Google Drive, imgbb, or any S3-compatible service (Cloudflare R2, AWS S3, MinIO, etc.). Link copied to clipboard instantly.
 - **Lightweight & native** — lives in your menu bar. Built with Swift and AppKit, not a web browser in disguise.
 - **40 languages** — English, 中文, 日本語, 한국어, Deutsch, Français, Español, Italiano, Português, العربية, हिन्दी, and 29 more. Auto-detects your system language.
 
@@ -52,7 +47,7 @@
 brew install --cask macshot
 ```
 
-For [macshot Offline](https://formulae.brew.sh/cask/macshot-offline), which omits upload and cloud storage integrations, use the following command instead. Offline has its own update feed.
+To install [macshot Offline](https://formulae.brew.sh/cask/macshot-offline) with its separate update feed, run the following command.
 
 ```bash
 brew install --cask macshot-offline
@@ -102,21 +97,8 @@ brew install --cask macshot-offline
 - **Rotation** — rotate shapes via handle, Shift for 90° snaps
 - **Click-to-select** — click any annotation to select it, then edit properties (stroke, style, fill), drag to move, resize via handles, rotate, or delete — all without switching tools
 
-### Screen Recording
-- **MP4 (H.264)** up to 120fps or **GIF** (5/10/15fps)
-- **System audio capture** — toggle on/off, excludes macshot's own sounds
-- **Microphone recording** — record voice narration alongside screen capture (permission requested on first use)
-- **Mouse click highlights** — visual ripple on clicks during recording
-- **Selection border** — visible capture region outline during recording
-- **Menu bar stop button** — stop recording from the menu bar icon (appears even if icon is hidden)
-- **Quick settings popover** — change format, FPS, and post-recording action on the fly without opening Preferences
-- **Video editor** — trim timeline, mute/strip audio, play/pause, save (with Save As), upload, reveal in Finder
-
-### Output & Upload
+### Output
 - **Formats** — PNG, JPEG, HEIC, WebP, AVIF with quality slider
-- **Google Drive** — sign in once, uploads to a private folder (defaults to "macshot", configurable in Settings)
-- **imgbb** — anonymous image hosting with shareable links
-- **S3-compatible** — upload to Cloudflare R2, AWS S3, MinIO, DigitalOcean Spaces, Backblaze B2, etc.
 - **Retina downscale** — optional 1x export for smaller files
 - **sRGB color profile** — optional embedding for cross-display consistency
 
@@ -142,7 +124,7 @@ brew install --cask macshot-offline
 - **Invert colors** — one-click color inversion, apply twice to revert
 - **Background removal** — Apple Vision foreground mask (macOS 14+)
 - **Pin to screen** — floating always-on-top window
-- **Floating thumbnail** — auto-dismiss preview with Copy/Save/Pin/Edit/Upload
+- **Floating thumbnail** — auto-dismiss preview with Copy/Save/Pin/Edit
 - **Screenshot history with editable annotations** — menu bar submenu + drop-down history panel (`Cmd+Shift+H`). Re-open any capture in the editor with live annotations preserved — edit, then press Done to save back. Drag-and-drop, Quick Look, and right-click actions
 - **QR & barcode detection** — inline Open/Copy actions
 - **Snap alignment guides** — annotations snap to midlines and edges
@@ -163,7 +145,6 @@ brew install --cask macshot-offline
 | `Cmd+Shift+F` | Capture Full Screen |
 | `Cmd+Shift+S` | Quick Capture (instant save) |
 | `Cmd+Shift+T` | Capture OCR (instant text extraction) |
-| `Cmd+Shift+R` | Record Area |
 | `Cmd+Shift+H` | Show History Panel |
 
 **General** (during capture)
@@ -208,7 +189,7 @@ brew install --cask macshot-offline
 
 ## Permissions
 
-macshot requires **Screen Recording** permission. On first launch, click **Open Screen Recording Settings** in macshot and enable it in System Settings. If macOS asks, choose **Quit & Reopen** before trying to capture again.
+macOS requires **Screen Recording** permission to take screenshots. On first launch, click **Open Screen Recording Settings** in macshot and enable it in System Settings. If macOS asks, choose **Quit & Reopen** before trying to capture again.
 
 If captures stop working after an update even though macshot is switched on, macshot shows a **Turn Screen Recording back on** window: remove macshot from the list and add it again. If that doesn't help, run the Terminal command shown in that window, which resets macshot's privacy entries, and restart macshot.
 

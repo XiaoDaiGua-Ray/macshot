@@ -215,8 +215,8 @@ final class LocalizationTests: XCTestCase {
     /// ban. A locale that climbs above its budget has almost certainly been
     /// re-damaged; the fix is to repair the strings, not to raise the number.
     private static let diacriticSuspectBudget: [String: Int] = [
-        "ca": 2, "cs": 17, "es": 0, "fr": 6, "hr": 1, "pl": 0,
-        "pt": 1, "pt-BR": 1, "ro": 45, "sk": 3, "sv": 1, "tr": 6, "vi": 33,
+        "ca": 0, "cs": 6, "es": 0, "fr": 3, "hr": 1, "pl": 0,
+        "pt": 1, "pt-BR": 0, "ro": 27, "sk": 1, "sv": 1, "tr": 2, "vi": 17,
     ]
 
     private static func deaccented(_ word: String) -> String {

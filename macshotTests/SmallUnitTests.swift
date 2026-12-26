@@ -234,7 +234,6 @@ final class ClipboardTextPinRendererTests: XCTestCase {
     }
 }
 
-/// Build-variant flags decide whether upload UI exists at all.
 final class BuildVariantTests: XCTestCase {
 
     func testTheVariantIsSelfConsistent() {
@@ -247,7 +246,7 @@ final class BuildVariantTests: XCTestCase {
         }
     }
 
-    func testUploadSettingsOnlyExistInTheOnlineBuild() {
+    func testVariantMatchesCompilerFlag() {
         #if OFFLINE
         XCTAssertTrue(BuildVariant.isOffline)
         #else

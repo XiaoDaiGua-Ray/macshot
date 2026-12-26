@@ -11,7 +11,7 @@
  * Keys use the English text. Values should be the translation.
  * Format strings use %@ for strings, %d for integers.
  * Keep keyboard shortcuts (like ⌘C) untranslated.
- * Keep brand names (macshot, Google Drive, imgbb, S3) untranslated.
+ * Keep the name macshot untranslated.
  */
 
 /* Menu Bar */
@@ -26,8 +26,6 @@
 "Capture Delay" = "Oneskorenie zachytenia";
 "None" = "Žiadne";
 "%d seconds" = "%d sekund";
-"Record Area" = "Nahrať oblasť";
-"Record Screen" = "Nahrať obrazovku";
 "Recent Captures" = "Posledné zachytenia";
 "Show History Panel" = "Zobraziť panel histórie";
 "Open Image..." = "Otvoriť obrázok...";
@@ -145,7 +143,6 @@
 "Open With" = "Otvoriť pomocou";
 "No Apps Available" = "Žiadne dostupné aplikácie";
 "No Share Services" = "Žiadne služby zdieľania";
-"Upload" = "Nahrať";
 "Share" = "Zdieľať";
 "Undo" = "Späť";
 "Redo" = "Znovu";
@@ -155,8 +152,6 @@
 "Adjust" = "Upraviť";
 "Adjust (Image Effects)" = "Upraviť (Efekty obrázka)";
 "Invert Colors" = "Invertovať farby";
-"Record" = "Nahrávať";
-"Record screen" = "Nahrať obrazovku";
 "Translate" = "Preložiť";
 "Auto-Redact sensitive data" = "Automaticky zakryť citlivé údaje";
 "Move Selection" = "Presunúť výber";
@@ -164,14 +159,6 @@
 "Move down" = "Presunúť nadol";
 "Menu Bar Order" = "Poradie v lište menu";
 "Choose the order of capture actions in the macshot menu bar menu." = "Vyberte poradie akcií snímania v menu macshot v lište menu.";
-
-/* Toolbar - Recording */
-"Start Recording" = "Spustiť nahrávanie";
-"Cancel Recording" = "Zrušiť nahrávanie";
-"Highlight Mouse Clicks" = "Zvýrazniť kliknutia myši";
-"Record System Audio" = "Nahrávať systémový zvuk";
-"Record Microphone" = "Nahrávať mikrofón";
-"Recording Settings" = "Nastavenia nahrávania";
 
 /* Tool Options */
 "Size" = "Veľkosť";
@@ -191,7 +178,6 @@
 "PII" = "Osobné údaje";
 "Faces" = "Tváre";
 "People" = "Ľudia";
-"Confirm before upload" = "Potvrdiť pred nahraním";
 "Flip" = "Preklopiť";
 "Smooth" = "Vyhladenie";
 "Refined" = "Zjemnené";
@@ -203,7 +189,6 @@
 "Hold 1 auto-vertical  ·  Hold 2 auto-horizontal" = "Držte 1 auto-vertikálne  ·  Držte 2 auto-horizontálne";
 "Limit to selection" = "Obmedziť na výber";
 "Effect" = "Efekt";
-"Font" = "Písmo";
 "System" = "Systémové";
 
 /* Overlay / Canvas */
@@ -230,21 +215,14 @@
 "Drag to reposition" = "Potiahnutím zmeňte polohu";
 
 /* Overlay - Popovers */
-"Format:" = "Formát:";
-"FPS:" = "FPS:";
-"When done:" = "Po dokončení:";
-"Open editor" = "Otvoriť editor";
-"Show in Finder" = "Zobraziť vo Finder";
 "Copy to clipboard" = "Kopírovať do schránky";
 
 /* Preferences - General */
 "macshot Preferences" = "Predvoľby macshot";
 "General" = "Všeobecné";
 "Tools" = "Nástroje";
-"Recording" = "Nahrávanie";
 "About" = "O aplikácii";
 "Shortcuts" = "Skratky";
-"Uploads" = "Nahrávania";
 "Language" = "Jazyk";
 "Language:" = "Jazyk:";
 "Restart the app to fully apply the new language." = "Reštartujte aplikáciu pre úplné použitie nového jazyka.";
@@ -333,15 +311,9 @@
 "Right Toolbar Actions" = "Akcie pravej lišty nástrojov";
 "Hidden actions are removed from the right toolbar." = "Skryté akcie sú odstránené z pravej lišty nástrojov.";
 
-/* Preferences - Recording */
-"Frame rate:" = "Snímková frekvencia:";
-"After recording:" = "Po nahrávaní:";
-"Save recording to:" = "Uložiť nahrávku do:";
-"Save Recording" = "Uložiť nahrávku";
-"Clear" = "Vymazať";
+/* Preferences - Scroll Capture */
 "Max height:" = "Max. výška:";
 "px (0 = unlimited)" = "px (0 = neobmedzené)";
-"Behavior" = "Správanie";
 "Auto-scroll (sends synthetic scroll events)" = "Automatické posúvanie (odosiela syntetické udalosti posunu)";
 "Detect fixed/sticky headers" = "Detekovať fixné/prilnavé hlavičky";
 "Scroll speed:" = "Rýchlosť posunu:";
@@ -349,61 +321,13 @@
 "Medium" = "Stredný";
 "Fast" = "Rýchly";
 "Very fast" = "Veľmi rýchly";
-"5 fps" = "5 fps";
-"10 fps" = "10 fps";
-"15 fps" = "15 fps";
-"24 fps" = "24 fps";
-"30 fps" = "30 fps";
-"60 fps" = "60 fps";
-"120 fps" = "120 fps";
-"MP4 (H.264)" = "MP4 (H.264)";
-"GIF" = "GIF";
-
-/* Preferences - Upload */
-"Upload Service" = "Služba nahrávania";
-"Upload Provider" = "Poskytovateľ nahrávania";
-"Provider:" = "Poskytovateľ:";
-"Google Drive" = "Google Drive";
-"Google Drive (images + videos)" = "Google Drive (obrázky + videa)";
-"imgbb (images only)" = "imgbb (len obrázky)";
-"S3-Compatible (images + videos)" = "S3-Compatible (obrázky + videa)";
-"S3-Compatible Storage" = "S3-Compatible úložisko";
-"Sign In with Google" = "Prihlásiť sa cez Google";
-"Sign Out" = "Odhlásiť sa";
-"Signed in" = "Prihlásený";
-"Not signed in" = "Neprihlásený";
-"Account:" = "Účet:";
-"Folder:" = "Priečinok:";
-"Test Connection" = "Otestovať pripojenie";
-"Fill in endpoint, bucket, and credentials first" = "Najprv vyplňte endpoint, bucket a prihlasovacie údaje";
-"Testing..." = "Testovanie...";
-"Connection successful!" = "Pripojenie úspešné!";
-"Leave empty to use default" = "Nechajte prázdne pre použitie predvolenej hodnoty";
-"Endpoint:" = "Endpoint:";
-"Region:" = "Region:";
-"Bucket:" = "Bucket:";
-"Access Key:" = "Prístupový kľúč:";
-"Secret Key:" = "Tajný kľúč:";
-"Public URL:" = "Verejná URL:";
-"Path Prefix:" = "Prefix cesty:";
-"Make uploads publicly readable" = "Sprístupniť nahrávania verejne na čítanie";
-"Sends the public-read ACL so uploaded files are viewable by anyone with the link. Needed for AWS S3, DigitalOcean Spaces, MinIO and Backblaze B2, which store objects privately by default. Leave off for Cloudflare R2, which has no ACLs and rejects the header." = "Odošle ACL public-read, aby nahrané súbory boli prístupné komukoľvek s odkazom. Potrebné pre AWS S3, DigitalOcean Spaces, MinIO a Backblaze B2, ktoré predvolene ukladajú objekty ako súkromné. Ponechajte vypnuté pre Cloudflare R2, ktoré nepodporuje ACL a túto hlavičku odmietne.";
-"API key:" = "API kľúč:";
-"Upload History" = "História nahrávaní";
-"No uploads yet." = "Zatiaľ žiadne nahrávania.";
-"Base URL for public access. If empty, the S3 endpoint URL is used (may not be publicly accessible)." = "Základná URL pre verejný prístup. Ak je prázdna, použije sa S3 endpoint URL (nemusí byť verejne prístupná).";
-"A shared key is included. Get your own free key at imgbb.com/api if you hit rate limits. Images only (no video support)." = "Zdieľaný kľúč je zahrnutý, získajte vlastný bezplatný kľúč na imgbb.com/api, ak narazíte na limity. Len obrázky (bez podpory videa).";
-"Works with AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2, and other S3-compatible services. Supports images and videos." = "Funguje s AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2 a ďalšími S3-compatible službami. Podporuje obrázky a videa.";
-"Configure S3 in Preferences" = "Nastaviť S3 v Predvoľbách";
-"Sign in to Google Drive in Preferences" = "Prihláste sa do Google Drive v Predvoľbách";
-"Video upload requires Google Drive or S3" = "Nahrávanie videa vyžaduje Google Drive alebo S3";
 
 /* Preferences - About */
 "macshot" = "macshot";
 "Version %@ (%@)" = "Verzia %@ (%@)";
 "Made by" = "Vytvoril";
 "Licensed under the GPLv3" = "Licencované pod GPLv3";
-"A free, open-source screenshot & screen recording tool for macOS.\nFully native, built with Swift and AppKit." = "Bezplatný, open-source nástroj na snímky obrazovky a nahrávanie obrazovky pre macOS.\nPlne natívny, postavený na Swift a AppKit.";
+"A free, open-source screenshot tool for macOS.\nFully native, built with Swift and AppKit." = "Bezplatný, open-source nástroj na snímky obrazovky pre macOS.\nPlne natívny, postavený na Swift a AppKit.";
 
 /* Alerts */
 "No Image on Clipboard" = "Žiadny obrázok v schránke";
@@ -416,12 +340,6 @@
 "macshot needs Accessibility permission for scroll capture. Please grant access in System Settings, then try again." = "macshot potrebuje povolenie Prístupnosti pre snímanie posúvaním. Udeľte prístup v Nastaveniach systému a skúste to znova.";
 "Open Settings" = "Otvoriť nastavenia";
 "Cancel" = "Zrušiť";
-"Microphone Access Required" = "Vyžaduje sa prístup k mikrofónu";
-"macshot needs microphone permission to record voice audio. Open System Settings to grant access." = "macshot potrebuje povolenie mikrofónu na nahrávanie hlasového zvuku. Otvorte Nastavenia systému pre udelenie prístupu.";
-"Upload to Google Drive?" = "Nahrať na Google Drive?";
-"Upload to S3?" = "Nahrať na S3?";
-"Upload to imgbb.com?" = "Nahrať na imgbb.com?";
-"Your screenshot will be uploaded." = "Vaša snímka obrazovky bude nahraná.";
 
 /* Permission Onboarding */
 "Welcome to macshot" = "Vitajte v macshot";
@@ -449,31 +367,9 @@
 "Translation" = "Preklad";
 "(No text detected in the selected area)" = "(V označenej oblasti nebol detegovaný žiadny text)";
 
-/* Upload Toast */
-"URL copied to the clipboard" = "URL skopírovaná do schránky";
-"Uploading... %d%%" = "Nahrávanie... %d%%";
-"Upload failed: %@" = "Nahrávanie zlyhalo: %@";
-"Uploaded! Link copied." = "Nahrané! Odkaz skopírovaný.";
-"Uploading to %@... %d%%" = "Nahrávanie na %@... %d%%";
-"Open" = "Otvoriť";
-
-/* Recording Toast */
-"Recording saved" = "Nahrávka uložená";
-"%@ • Recording saved" = "%@ • Nahrávka uložená";
-"Recording failed: %@" = "Nahrávka zlyhala: %@";
 "Copy Path" = "Kopírovať cestu";
-"Path copied!" = "Cesta skopírovaná!";
 
-/* Video Editor */
-"macshot Video Editor" = "macshot Video Editor";
-"%@ selected" = "%@ vybraných";
-"Exporting..." = "Exportovanie...";
 "Export failed" = "Export zlyhal";
-"Saved to %@" = "Uložené do %@";
-"Save failed" = "Uloženie zlyhalo";
-
-/* Barcode Detector */
-/* "Open" and "Copy" are shared with other sections */
 
 /* Save Panel */
 "Save As..." = "Uložiť ako...";
@@ -520,48 +416,12 @@
 /* Hotkey Labels */
 "History" = "História";
 
-/* Preferences - Shortcuts note */
-"Click \"Record\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "Kliknite na \"Record\" a stlačte kombináciu kláves s aspoň jedným modifikátorom (⌘, ⌥, ⌃, ⇧) pre nastavenie skratky.";
-
-/* Recording — GIF Processing */
-"Processing GIF…" = "Spracovanie GIF…";
-
-/* Recording — Input Monitoring Permission */
-"Input Monitoring Required" = "Vyžaduje sa monitorovanie vstupu";
-"macshot needs Input Monitoring permission to highlight mouse clicks or show keystrokes during recording. Please grant access in System Settings, then try again." = "macshot potrebuje povolenie na monitorovanie vstupu na zvýraznenie kliknutí myšou alebo zobrazenie stlačení klávesov počas nahrávania. Udeľte prístup v Systémových nastaveniach a skúste to znova.";
 "macshot needs Accessibility permission to snap to individual interface elements. Please grant access in System Settings, then try again." = "macshot potrebuje povolenie Prístupnosti pre prichytávanie k jednotlivým prvkom rozhrania. Udeľte prístup v Nastaveniach systému a skúste to znova.";
 
-/* Recording — Keystroke Overlay */
-"Show Keystrokes" = "Zobraziť stlačenia kláves";
-"Shortcuts Only" = "Len skratky";
-"All Keystrokes" = "Všetky stlačenia kláves";
-
-/* Recording — Settings Popover */
-"Delay:" = "Oneskorenie:";
-
-/* Video Editor */
-"Copied to clipboard!" = "Skopírované do schránky!";
-
-/* Webcam Overlay */
-"Webcam Overlay" = "Prekrytie webkamery";
-"Camera Access Required" = "Vyžaduje sa prístup ku kamere";
-"macshot needs camera permission for the webcam overlay. Open System Settings to grant access." = "macshot potrebuje povolenie kamery pre prekrytie webkamery. Otvorte Nastavenia systému pre udelenie prístupu.";
-"Webcam" = "Webkamera";
 "Bottom Right" = "Vpravo dole";
 "Bottom Left" = "Vľavo dole";
 "Top Right" = "Vpravo hore";
 "Top Left" = "Vľavo hore";
-"Small" = "Malé";
-"Large" = "Veľké";
-"Webcam Size Small" = "Malé";
-"Webcam Size Medium" = "Stredné";
-"Webcam Size Large" = "Veľké";
-"Webcam Size Extra Large" = "Extra veľké";
-"Circle" = "Kruh";
-"Rounded Rectangle" = "Zaoblený obdĺžnik";
-"Cam pos:" = "Poz. kam.:";
-"Cam size:" = "Veľk. kam.:";
-"Cam shape:" = "Tvar kam.:";
 
 /* New Strings */
 "Settings..." = "Nastavenia...";
@@ -570,9 +430,6 @@
 "Also open in Editor" = "Otvoriť aj v editore";
 "Open in Editor right after selection" = "Otvoriť v editore hneď po výbere";
 "Close editor after copying" = "Zavrieť editor po skopírovaní";
-"Hide controls" = "Skryť ovládacie prvky";
-"Hide recording controls" = "Skryť ovládacie prvky nahrávania";
-"Stop recording from the menu bar icon instead." = "Zastavte nahrávanie pomocou ikony v lište menu.";
 "Pixelate" = "Pixelovanie";
 "Blur" = "Rozostrenie";
 "Solid" = "Plná";
@@ -584,12 +441,6 @@
 "Press..." = "Stlačte...";
 "Reset to default" = "Obnoviť predvolené";
 "Press a single key to assign it as the shortcut for that tool. These work when the overlay or editor is active." = "Stlačte jednu klávesu pre priradenie ako skratku pre daný nástroj. Fungujú, keď je aktívne prekrytie alebo editor.";
-"Keep Separate" = "Ponechať oddelené";
-"Merge Audio" = "Zlúčiť zvuk";
-"Audio Tracks" = "Zvukové stopy";
-"Adjust volume for each audio track:" = "Upravte hlasitosť pre každú zvukovú stopu:";
-"Microphone:" = "Mikrofón:";
-"System audio:" = "Systémový zvuk:";
 "Loupe" = "Lupa";
 "Stamp" = "Pečiatka";
 "Unlimited" = "Neobmedzené";
@@ -597,23 +448,13 @@
 "Your annotations will be lost if you close without saving." = "Vaše anotácie budú stratené, ak zavriete bez uloženia.";
 "Save & Close" = "Uložiť a zavrieť";
 "Discard" = "Zahodiť";
-"Stop Recording" = "Zastaviť nahrávanie";
-"Pause" = "Pozastaviť";
-"Resume" = "Pokračovať";
 "Engine:" = "Engine:";
 "Google Translate" = "Google Translate";
 "Apple (on-device)" = "Apple (na zariadení)";
 "Apple translation is faster and works offline. Google Translate supports more languages." = "Preklad Apple je rýchlejší a funguje offline. Google Translate podporuje viac jazykov.";
 "Download language packs in System Settings…" = "Stiahnite jazykové balíčky v Nastaveniach systému…";
-"Configure S3 in Settings" = "Nastavte S3 v Nastaveniach";
-"Sign in to Google Drive in Settings" = "Prihláste sa do Google Drive v Nastaveniach";
-"Offline build: upload and cloud storage integrations are removed. Update checks may still connect to MacShot's update server. Screenshots and recordings stay local unless you share or save them yourself." = "Offline zostava: integrácie nahrávania a cloudového úložiska sú odstránené. Kontrola aktualizácií sa stále môže pripájať k aktualizačnému serveru MacShotu. Snímky obrazovky a nahrávky zostávajú lokálne, kým ich sami nezdieľate alebo neuložíte.";
-"Position:" = "Pozícia:";
 "  Position:" = "  Pozícia:";
-"Size:" = "Veľkosť:";
-"Shape:" = "Tvar:";
 
-"Same as screenshots" = "Rovnaké ako snímky obrazovky";
 "  Preview size:" = "  Veľkosť náhľadu:";
 "Fit image in preview (letterbox)" = "Prispôsobiť obrázok náhľadu (s pruhmi)";
 "(0 = off)" = "(0 = vypnuté)";
@@ -621,55 +462,13 @@
 "Clear History?" = "Vymazať históriu?";
 "This will permanently delete all screenshots from history." = "Týmto sa natrvalo odstránia všetky snímky obrazovky z histórie.";
 "Click \"Set\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "Kliknite na \"Nastaviť\" a stlačte kombináciu klávesov s aspoň jedným modifikátorom (⌘, ⌥, ⌃, ⇧) na nastavenie skratky.";
-"Files are uploaded to this folder in your Google Drive. Leave empty to use \"macshot\". macshot can only use folders it created itself, so a folder you made in Drive with the same name won't be reused. A new one is created instead. Everything stays private and nothing is shared publicly." = "Súbory sa nahrajú do tohto priečinka na vašom Google Drive. Ak pole necháte prázdne, použije sa \"macshot\". macshot môže používať iba priečinky, ktoré sám vytvoril, takže priečinok s rovnakým názvom, ktorý ste vytvorili na Disku, sa nepoužije, namiesto neho sa vytvorí nový. Všetko zostáva súkromné, nič nie je verejne zdieľané.";
 
 "Pressure" = "Tlak";
 
-/* Added for v4.1.0-beta.3 — video editor, effects, open-video, shortcuts help */
-"Open Video..." = "Otvoriť video...";
-"Choose a video to open in macshot editor" = "Vyberte video na otvorenie v editore macshot";
-"Click to add effects" = "Kliknutím pridáte efekty";
-"Add Zoom" = "Pridať priblíženie";
-"Add Censor" = "Pridať cenzúru";
-"Add Cut" = "Pridať strih";
-"Add Speed" = "Pridať rýchlosť";
-"Add Freeze" = "Pridať zastavený snímok";
-"Add Text" = "Pridať text";
-"Delete Zoom" = "Odstrániť priblíženie";
-"Delete Censor" = "Odstrániť cenzúru";
-"Delete Cut" = "Odstrániť strih";
-"Delete Speed" = "Odstrániť rýchlosť";
-"Delete Freeze" = "Odstrániť zastavený snímok";
-"Delete Text" = "Odstrániť text";
-"Edit Text…" = "Upraviť text…";
-"Huge" = "Obrovský";
-"Bold" = "Tučné";
-"Italic" = "Kurzíva";
-"Alignment" = "Zarovnanie";
-"Left" = "Vľavo";
-"Center" = "Na stred";
-"Right" = "Vpravo";
-"Text Color" = "Farba textu";
-"Background Color" = "Farba pozadia";
-"Rounded" = "Zaoblené";
-"Custom…" = "Vlastné…";
-"Transparent" = "Priehľadná";
-"Black" = "Čierna";
-"White" = "Biela";
-"Yellow" = "Žltá";
-"Red" = "Červená";
-"Green" = "Zelená";
-"Blue" = "Modrá";
+/* Effects and shortcuts */
 "Untitled" = "Bez názvu";
-"Add effect" = "Pridať efekt";
 "Fade" = "Prelínanie";
-"High" = "Vysoká";
-"Low" = "Nízka";
-"Not enough room here" = "Tu nie je dosť miesta";
 "Copied!" = "Skopírované!";
-"Converting to GIF…" = "Konvertovanie na GIF…";
-"GIF conversion failed" = "Konverzia GIF zlyhala";
-"No video track found" = "Nenašla sa žiadna video stopa";
 "Preview:" = "Náhľad:";
 "Copy Screen Info" = "Kopírovať informácie o obrazovke";
 "Copies display and capture diagnostics to clipboard" = "Skopíruje diagnostiku displeja a snímania do schránky";
@@ -699,10 +498,7 @@
 "Show available filename tokens" = "Zobraziť dostupné tokeny názvu súboru";
 "Show supported URL scheme commands" = "Zobraziť podporované príkazy URL schémy";
 "Start area capture" = "Spustiť zachytenie oblasti";
-"Start area recording" = "Spustiť nahrávanie oblasti";
-"Start full-screen recording" = "Spustiť nahrávanie celej obrazovky";
 "Start scroll capture" = "Spustiť zachytenie posunu";
-"Stop the current recording" = "Zastaviť aktuálne nahrávanie";
 "Supported URL Scheme Commands" = "Podporované príkazy URL schémy";
 "The file extension is appended automatically. Slashes and colons in {window} become dashes." = "Prípona súboru sa pridá automaticky. Lomky a dvojbodky v {window} sa zmenia na pomlčky.";
 "Trigger macshot from Raycast, Alfred, Shortcuts, or any tool that opens URLs." = "Spustite macshot z Raycast, Alfred, Shortcuts alebo akéhokoľvek nástroja, ktorý otvára URL.";
@@ -715,7 +511,7 @@
 "Export Settings…" = "Exportovať nastavenia…";
 "Import Settings…" = "Importovať nastavenia…";
 "Reveal Settings File in Finder" = "Zobraziť súbor nastavení vo Finderi";
-"Export your preferences to a file to move them to another Mac or a clean install. Upload credentials, your save folder, and screenshot history are not included. Settings are stored inside macshot's app container." = "Exportujte svoje predvoľby do súboru, aby ste ich preniesli na iný Mac alebo do čistej inštalácie. Prihlasovacie údaje na nahrávanie, priečinok na ukladanie a história snímok obrazovky nie sú zahrnuté. Nastavenia sú uložené v kontajneri aplikácie macshot.";
+"Export your preferences to a file to move them to another Mac or a clean install. Your save folder and screenshot history are not included. Settings are stored inside macshot's app container." = "Exportujte svoje predvoľby do súboru, aby ste ich preniesli na iný Mac alebo do čistej inštalácie. Priečinok na ukladanie a história snímok obrazovky nie sú zahrnuté. Nastavenia sú uložené v kontajneri aplikácie macshot.";
 "Export Settings" = "Exportovať nastavenia";
 "Import Settings" = "Importovať nastavenia";
 "Import failed" = "Import zlyhal";
@@ -725,7 +521,7 @@
 "Later" = "Neskôr";
 "Relaunch Now" = "Reštartovať teraz";
 "Replace your current settings?" = "Nahradiť aktuálne nastavenia?";
-"Importing will replace your current preferences with the ones in this file. Your save folder, upload credentials, and screenshot history are kept. This cannot be undone." = "Import nahradí vaše aktuálne predvoľby tými zo súboru. Priečinok na ukladanie, prihlasovacie údaje na nahrávanie a história snímok obrazovky zostanú zachované. Túto akciu nie je možné vrátiť späť.";
+"Importing will replace your current preferences with the ones in this file. Your save folder and screenshot history are kept. This cannot be undone." = "Import nahradí vaše aktuálne predvoľby tými zo súboru. Priečinok na ukladanie a história snímok obrazovky zostanú zachované. Túto akciu nie je možné vrátiť späť.";
 "%d settings were applied. Relaunch macshot to apply all changes." = "Počet použitých nastavení: %d. Reštartujte macshot, aby sa prejavili všetky zmeny.";
 "A few large items were too big to include. Everything else was saved." = "Niekoľko veľkých položiek bolo príliš veľkých na zahrnutie. Všetko ostatné bolo uložené.";
 "Your custom Beautify background image was too large to include. Everything else was saved." = "Váš vlastný obrázok pozadia Beautify bol príliš veľký na zahrnutie. Všetko ostatné bolo uložené.";
@@ -752,161 +548,10 @@
 
 "Saving..." = "Ukladanie…";
 
-"Show Recordings in Finder" = "Zobraziť nahrávky vo Finderi";
-
-"Cancelled" = "Zrušené";
-
-"Cancelling..." = "Rušenie...";
-"Preparing video..." = "Príprava videa...";
 "History is busy saving. Please try again shortly." = "História sa práve ukladá. Skúste to, prosím, o chvíľu znova.";
 
-// Video editor accessibility
-"Play" = "Prehrať";
-"Mute" = "Stlmiť";
-"Unmute" = "Zapnúť zvuk";
-
-/* Video editor (Studio) */
-"%.1f× · follows pointer" = "%.1f× · sleduje ukazovateľ";
-"Add" = "Pridať";
-"Add Cut Here" = "Pridať strih sem";
-"Add Text Here" = "Pridať text sem";
-"Add Zoom Here" = "Pridať priblíženie sem";
-"Added %d captions" = "Pridané titulky: %d";
-"Added %d zooms" = "Pridané priblíženia: %d";
-"Apply Default Zoom to All" = "Použiť predvolené priblíženie na všetky";
-"Auto" = "Auto";
-"Auto Zoom" = "Automatické priblíženie";
-"Auto Zoom needs pointer data, which macshot records with every new recording. You can still add zooms by double-clicking the zoom lane." = "Automatické priblíženie potrebuje údaje o ukazovateli, ktoré macshot zaznamenáva pri každom novom nahrávaní. Priblíženia môžete stále pridávať dvojklikom na stopu priblíženia.";
-"Background blur" = "Rozostrenie pozadia";
-"Background color" = "Farba pozadia";
-"Background, padding, rounded corners and shadow" = "Pozadie, odsadenie, zaoblené rohy a tieň";
-"Bold Italic" = "Tučná kurzíva";
-"Box" = "Box";
-"Camera" = "Kamera";
-"Caption" = "Titulok";
-"Captions" = "Titulky";
-"Captions are transcribed on this Mac. Nothing is uploaded." = "Titulky sa prepisujú na tomto Macu. Nič sa neodosiela.";
-"Choose Image…" = "Vybrať obrázok…";
-"Click color" = "Farba kliknutia";
-"Clicks" = "Kliknutia";
-"Clip" = "Klip";
-"Colors" = "Farby";
-"Connect nearby zooms" = "Spájať blízke priblíženia";
-"Copy the edited video to the clipboard" = "Skopírovať upravené video do schránky";
-"Corner radius" = "Polomer rohov";
-"Creates zooms that follow the pointer wherever you click or type. Adjust or delete them on the timeline." = "Vytvorí priblíženia, ktoré sledujú ukazovateľ všade, kde kliknete alebo píšete. Na časovej osi ich môžete upraviť alebo vymazať.";
-"Custom color" = "Vlastná farba";
 "Cut" = "Strih";
-"Cuts, speed and freeze frames" = "Strihy, rýchlosť a zastavené snímky";
-"Default zoom" = "Predvolené priblíženie";
-"Dot" = "Bodka";
-"Double-click the text on the preview to edit it." = "Dvojklikom na text v náhľade ho upravíte.";
-"Double-click to add a zoom" = "Dvojklikom pridáte priblíženie";
-"Double-click to add a zoom, or use Auto Zoom" = "Dvojklikom pridáte priblíženie, alebo použite Automatické priblíženie";
-"Drag the frame on the preview to choose where the zoom looks." = "Potiahnutím rámčeka v náhľade zvoľte, kam sa priblíženie pozerá.";
-"Duration" = "Trvanie";
-"Edge highlight" = "Zvýraznenie okraja";
-"Edit Text" = "Upraviť text";
-"Editable pointer, clicks and keystrokes" = "Upraviteľný ukazovateľ, kliknutia a stlačenia klávesov";
-"Edits" = "Úpravy";
-"Export" = "Exportovať";
-"Export Subtitles (.srt)…" = "Exportovať titulky (.srt)…";
-"Fade in" = "Nábeh";
-"Fade out" = "Doznenie";
-"Fit" = "Prispôsobiť";
-"Fixed" = "Pevné";
-"Fixed point" = "Pevný bod";
-"Focus" = "Zameranie";
-"Follow" = "Sledovať";
-"Follow Pointer" = "Sledovať ukazovateľ";
-"Follow pointer" = "Sledovať ukazovateľ";
-"Follow tightness" = "Tesnosť sledovania";
-"Format" = "Formát";
-"Frame" = "Rámček";
-"Frame rate" = "Snímková frekvencia";
-"Frame the recording" = "Zarámovať nahrávku";
-"Freeze Frame" = "Zastavený snímok";
-"Generate Captions" = "Vytvoriť titulky";
-"Gentle" = "Jemný";
-"Gradient" = "Gradient";
-"Hide ordinary typing, show key combinations" = "Skryť bežné písanie, zobraziť kombinácie klávesov";
-"Hide when idle" = "Skryť pri nečinnosti";
-"Hide while typing" = "Skryť pri písaní";
-"Hold Focus" = "Držať zameranie";
-"Idle delay" = "Oneskorenie nečinnosti";
-"Image" = "Obrázok";
-"Keystrokes" = "Stlačenia klávesov";
-"Keystrokes in this recording are part of the video pixels." = "Stlačenia klávesov sú v tejto nahrávke súčasťou obrazu videa.";
-"Light appearance" = "Svetlý vzhľad";
-"Makes looping GIFs seamless" = "Zaistí plynulú slučku GIF";
-"Mirror" = "Zrkadliť";
-"Motion" = "Pohyb";
-"Motion blur" = "Rozmazanie pohybom";
-"Next edit" = "Ďalšia úprava";
-"No clicks or typing found to zoom into" = "Nenašli sa žiadne kliknutia ani písanie na priblíženie";
-"No speech was recognized" = "Nerozpoznala sa žiadna reč";
-"No system wallpapers were found. Choose an image instead." = "Nenašli sa žiadne systémové tapety. Vyberte radšej obrázok.";
-"Off" = "Vyp.";
-"On-device speech recognition isn't available for your language on this Mac." = "Rozpoznávanie reči v zariadení nie je na tomto Macu pre váš jazyk dostupné.";
-"Original" = "Pôvodné";
-"Outline color" = "Farba obrysu";
-"Outline width" = "Šírka obrysu";
-"Overlays" = "Prekrytia";
-"Pan between zooms instead of zooming out" = "Prechádzať medzi priblíženiami namiesto oddialenia";
-"Pill" = "Kapsula";
-"Pointer" = "Ukazovateľ";
-"Position" = "Umiestnenie";
-"Press animation" = "Animácia stlačenia";
-"Previous edit" = "Predchádzajúca úprava";
-"Quality" = "Kvalita";
-"Regenerate Captions" = "Znova vytvoriť titulky";
-"Regular" = "Normálne";
-"Remove Automatic Zooms" = "Odstrániť automatické priblíženia";
-"Remove Captions" = "Odstrániť titulky";
-"Removes %.1f seconds from the video. Drag its edges on the timeline to adjust." = "Odstráni z videa %.1f s. Úpravu vykonáte potiahnutím okrajov na časovej osi.";
-"Return to start at the end" = "Na konci sa vrátiť na začiatok";
-"Ring" = "Krúžok";
-"Ripple" = "Vlnenie";
-"Save As…" = "Uložiť ako…";
-"Shape" = "Tvar";
-"Shortcuts only" = "Len skratky";
-"Show camera" = "Zobraziť kameru";
-"Show captions" = "Zobraziť titulky";
-"Show keystrokes" = "Zobraziť stlačenia klávesov";
-"Show pointer" = "Zobraziť ukazovateľ";
-"Shrink during zooms" = "Zmenšiť pri priblížení";
-"Smoothing" = "Vyhladzovanie";
-"Snappy" = "Svižný";
-"Speech recognition is turned off for macshot in System Settings › Privacy & Security." = "Rozpoznávanie reči je pre macshot vypnuté v Nastaveniach systému › Súkromie a bezpečnosť.";
-"Speed" = "Rýchlosť";
-"Spotlight" = "Reflektor";
-"Square" = "Štvorec";
-"Style" = "Štýl";
-"Tall" = "Na výšku";
-"Text and blur" = "Text a rozostrenie";
-"The recording's audio could not be read." = "Zvuk nahrávky sa nepodarilo prečítať.";
-"This recording already shows the pointer in its pixels, so it can't be restyled. Zooms can still follow it." = "Táto nahrávka už obsahuje ukazovateľ v obraze, takže jeho štýl nemožno zmeniť. Priblíženia ho však môžu sledovať.";
-"This recording has no audio to transcribe." = "Táto nahrávka nemá žiadny zvuk na prepis.";
-"This video has no recorded pointer data. Recordings made with macshot that open in the editor let you restyle, smooth and resize the pointer after recording." = "Toto video neobsahuje zaznamenané údaje ukazovateľa. Nahrávky vytvorené v macshote, ktoré sa otvoria v editore, umožňujú po nahraní meniť štýl, vyhladenie a veľkosť ukazovateľa.";
-"Title" = "Nadpis";
-"Transcribing…" = "Prepisuje sa…";
-"Transition" = "Prechod";
-"Turn on Show Keystrokes before recording. macshot then records them separately so you can style them here." = "Pred nahrávaním zapnite Zobraziť stlačenia klávesov. macshot ich potom zaznamená samostatne, aby ste im tu mohli upraviť štýl.";
-"Turn on the camera before recording. macshot records it separately so you can move, resize, restyle or hide it here, and shrink it during zooms." = "Pred nahrávaním zapnite kameru. macshot ju zaznamená samostatne, takže ju tu môžete presúvať, meniť jej veľkosť a štýl, skryť ju, a zmenšiť ju počas priblížení.";
-"Use Solid to hide sensitive information: blur and pixelation can sometimes be reversed." = "Na skrytie citlivých údajov použite Plná: rozostrenie a pixelovanie sa niekedy dá zvrátiť.";
-"Visibility" = "Viditeľnosť";
-"Wallpaper" = "Tapeta";
-"When recordings open in the editor, the pointer is recorded separately so you can smooth, resize, restyle or hide it, and add zooms that follow it." = "Keď sa nahrávky otvárajú v editore, ukazovateľ sa zaznamenáva samostatne, takže ho môžete vyhladiť, zmeniť jeho veľkosť a štýl, skryť ho a pridať priblíženia, ktoré ho sledujú.";
-"Wide" = "Na šírku";
-"Zoom in" = "Priblíženie";
-"Zoom in timeline" = "Priblížiť časovú os";
-"Zoom level" = "Miera priblíženia";
-"Zoom out" = "Oddialenie";
-"Zoom out timeline" = "Oddialiť časovú os";
-"macOS" = "macOS";
-"Sway" = "Kývanie";
 
-"Snap webcam to corners when moved" = "Prichytiť webkameru k rohom pri presúvaní";
 "Search emoji" = "Hľadať emoji";
 "Hide the bottom toolbar" = "Skryť spodnú lištu nástrojov";
 "Pick tools with their keyboard shortcuts instead." = "Nástroje vyberajte ich klávesovými skratkami.";

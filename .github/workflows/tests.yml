@@ -52,8 +52,7 @@ jobs:
             | { grep -E "Test (Suite|Case|session)|error:|warning: .*(deprecated|unused)|\*\*" || true; }
           exit ${PIPESTATUS[0]}
 
-      # The offline variant is a shipping product with upload code compiled
-      # out, so the suite has to build and pass there too.
+      # Both release variants must pass the same suite.
       - name: Run unit tests (offline variant)
         run: |
           set -o pipefail

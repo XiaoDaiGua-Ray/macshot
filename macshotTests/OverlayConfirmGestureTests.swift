@@ -12,11 +12,11 @@ final class OverlayConfirmGestureTests: XCTestCase {
         "doubleClickToCopy": true,
     ]
 
-    private func makeSelectedOverlay() -> (OverlayView, RecordingOverlayDelegate) {
+    private func makeSelectedOverlay() -> (OverlayView, OverlayDelegateSpy) {
         let view = OverlayView()
         view.frame = NSRect(x: 0, y: 0, width: 400, height: 300)
         view.screenshotImage = ImageProbe.quadrantImage(width: 400, height: 300)
-        let delegate = RecordingOverlayDelegate()
+        let delegate = OverlayDelegateSpy()
         view.overlayDelegate = delegate
         let start = NSPoint(x: 20, y: 20), end = NSPoint(x: 380, y: 280)
         view.mouseDown(with: mouse(.leftMouseDown, at: start))

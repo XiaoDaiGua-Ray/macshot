@@ -12,8 +12,7 @@ class HotkeyManager {
     enum HotkeySlot: Int, CaseIterable {
         case captureArea = 1
         case captureFullScreen = 2
-        case recordArea = 3
-        case recordScreen = 4
+        // Keep the IDs stable. Disabled shortcuts are stored by slot number.
         case historyOverlay = 5
         case captureOCR = 6
         case quickCapture = 7
@@ -22,14 +21,11 @@ class HotkeyManager {
         case captureLastArea = 10
         case pinFromClipboard = 11
         case clearHistory = 12
-        case recordGIF = 13
 
         var keyCodeKey: String {
             switch self {
             case .captureArea: return "hotkeyKeyCode"
             case .captureFullScreen: return "hotkeyFullScreenKeyCode"
-            case .recordArea: return "hotkeyRecordKeyCode"
-            case .recordScreen: return "hotkeyRecordFullScreenKeyCode"
             case .historyOverlay: return "hotkeyHistoryKeyCode"
             case .captureOCR: return "hotkeyOCRKeyCode"
             case .quickCapture: return "hotkeyQuickCaptureKeyCode"
@@ -38,7 +34,6 @@ class HotkeyManager {
             case .captureLastArea: return "hotkeyCaptureLastAreaKeyCode"
             case .pinFromClipboard: return "hotkeyPinClipboardKeyCode"
             case .clearHistory: return "hotkeyClearHistoryKeyCode"
-            case .recordGIF: return "hotkeyRecordGIFKeyCode"
             }
         }
 
@@ -46,8 +41,6 @@ class HotkeyManager {
             switch self {
             case .captureArea: return "hotkeyModifiers"
             case .captureFullScreen: return "hotkeyFullScreenModifiers"
-            case .recordArea: return "hotkeyRecordModifiers"
-            case .recordScreen: return "hotkeyRecordFullScreenModifiers"
             case .historyOverlay: return "hotkeyHistoryModifiers"
             case .captureOCR: return "hotkeyOCRModifiers"
             case .quickCapture: return "hotkeyQuickCaptureModifiers"
@@ -56,7 +49,6 @@ class HotkeyManager {
             case .captureLastArea: return "hotkeyCaptureLastAreaModifiers"
             case .pinFromClipboard: return "hotkeyPinClipboardModifiers"
             case .clearHistory: return "hotkeyClearHistoryModifiers"
-            case .recordGIF: return "hotkeyRecordGIFModifiers"
             }
         }
 
@@ -68,8 +60,6 @@ class HotkeyManager {
             switch self {
             case .captureArea: return L("Capture Area")
             case .captureFullScreen: return L("Capture Screen")
-            case .recordArea: return L("Record Area")
-            case .recordScreen: return L("Record Screen")
             case .historyOverlay: return L("History")
             case .captureOCR: return L("Capture OCR & QR")
             case .quickCapture: return L("Quick Capture")
@@ -78,7 +68,6 @@ class HotkeyManager {
             case .captureLastArea: return L("Capture Last Area")
             case .pinFromClipboard: return L("Pin from Clipboard")
             case .clearHistory: return L("Clear History")
-            case .recordGIF: return "\(L("Record")) \(L("GIF"))"
             }
         }
 
@@ -86,8 +75,6 @@ class HotkeyManager {
             switch self {
             case .captureArea: return UInt32(kVK_ANSI_X)
             case .captureFullScreen: return UInt32(kVK_ANSI_F)
-            case .recordArea: return UInt32(kVK_ANSI_R)
-            case .recordScreen: return 0
             case .historyOverlay: return UInt32(kVK_ANSI_H)
             case .captureOCR: return UInt32(kVK_ANSI_T)
             case .quickCapture: return UInt32(kVK_ANSI_S)
@@ -96,13 +83,12 @@ class HotkeyManager {
             case .captureLastArea: return 0    // no default hotkey
             case .pinFromClipboard: return 0    // no default hotkey
             case .clearHistory: return 0        // no default hotkey
-            case .recordGIF: return 0           // no default hotkey
             }
         }
 
         var defaultModifiers: UInt32 {
             switch self {
-            case .recordScreen, .scrollCapture, .openFromClipboard, .captureLastArea, .pinFromClipboard, .clearHistory, .recordGIF: return 0
+            case .scrollCapture, .openFromClipboard, .captureLastArea, .pinFromClipboard, .clearHistory: return 0
             default: return UInt32(cmdKey | shiftKey)
             }
         }
@@ -145,13 +131,11 @@ class HotkeyManager {
     }
 
     /// Register all hotkeys with their callbacks.
-    func registerAll(captureArea: @escaping () -> Void, captureFullScreen: @escaping () -> Void, recordArea: @escaping () -> Void, recordScreen: @escaping () -> Void, historyOverlay: @escaping () -> Void, captureOCR: @escaping () -> Void, quickCapture: @escaping () -> Void, scrollCapture: @escaping () -> Void, openFromClipboard: @escaping () -> Void, captureLastArea: @escaping () -> Void, pinFromClipboard: @escaping () -> Void, clearHistory: @escaping () -> Void, recordGIF: @escaping () -> Void) {
+    func registerAll(captureArea: @escaping () -> Void, captureFullScreen: @escaping () -> Void, historyOverlay: @escaping () -> Void, captureOCR: @escaping () -> Void, quickCapture: @escaping () -> Void, scrollCapture: @escaping () -> Void, openFromClipboard: @escaping () -> Void, captureLastArea: @escaping () -> Void, pinFromClipboard: @escaping () -> Void, clearHistory: @escaping () -> Void) {
         unregisterAll()
         Self.resolveDuplicateHotkeys()
         register(slot: .captureArea, callback: captureArea)
         register(slot: .captureFullScreen, callback: captureFullScreen)
-        register(slot: .recordArea, callback: recordArea)
-        register(slot: .recordScreen, callback: recordScreen)
         register(slot: .historyOverlay, callback: historyOverlay)
         register(slot: .captureOCR, callback: captureOCR)
         register(slot: .quickCapture, callback: quickCapture)
@@ -160,7 +144,6 @@ class HotkeyManager {
         register(slot: .captureLastArea, callback: captureLastArea)
         register(slot: .pinFromClipboard, callback: pinFromClipboard)
         register(slot: .clearHistory, callback: clearHistory)
-        register(slot: .recordGIF, callback: recordGIF)
     }
 
     private func installEventHandler() {

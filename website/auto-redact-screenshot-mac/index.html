@@ -44,7 +44,7 @@
     },
     {
       "@type": "Question",
-      "name": "Does anything get uploaded?",
+      "name": "Does detection send my screenshot to a server?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Detection runs entirely on your Mac using Apple's Vision framework. Nothing is sent to a server."
@@ -113,7 +113,7 @@
 <p>Auto-redact lays a solid fill over each detected region, so the original pixels are replaced entirely. Unlike a light blur - which can sometimes be reversed - the sensitive content is genuinely gone from the saved image.</p>
 
 <h2>Nothing leaves your Mac</h2>
-<p>Detection runs locally using Apple's Vision framework. Your screenshot and the data in it are never uploaded to a server or third-party service.</p>
+<p>Detection runs locally using Apple's Vision framework. Your screenshot and the text in it stay on your Mac.</p>
 
 <h2>Free, native, and open source</h2>
 <p>macshot is a native Swift and AppKit app, free and open source under the GPLv3 license, with no subscription or account. Prefer to redact by hand? It also has manual <a href="/blur-screenshot-mac">blur, pixelate, fill and erase</a> tools.</p>
@@ -128,7 +128,7 @@
 <details><summary>Can a Mac redact sensitive info in a screenshot automatically?</summary><p>Not with built-in tools - you'd have to find and cover each item by hand. macshot can scan a screenshot, detect personal information automatically, and redact it all in one step.</p></details>
 <details><summary>What kinds of data can it detect?</summary><p>macshot recognises emails, phone numbers, credit card numbers, social security numbers, IP addresses, AWS keys, and bearer tokens, plus faces and people in the image. It uses on-device OCR and pattern matching.</p></details>
 <details><summary>Is the redaction reversible?</summary><p>No. Auto-redaction replaces the detected regions with a solid fill, so the original pixels are gone from the saved image and can't be recovered.</p></details>
-<details><summary>Does anything get uploaded?</summary><p>No. Detection runs entirely on your Mac using Apple's Vision framework. Nothing is sent to a server.</p></details>
+<details><summary>Does detection send my screenshot to a server?</summary><p>No. Detection runs entirely on your Mac using Apple's Vision framework. Nothing is sent to a server.</p></details>
 </div>
 </div>
 </section>

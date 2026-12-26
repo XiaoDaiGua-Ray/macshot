@@ -3,7 +3,7 @@ import AppKit
 extension NSMenuItem {
     /// macOS 27 hides symbol images in menus unless an item asks to keep its
     /// image (#313). Apple's guidance is to use menu icons sparingly, so this is
-    /// for the capture and record actions only, which people find by icon;
+    /// for the capture actions only, which people find by icon;
     /// everything else follows the system default.
     ///
     /// Set through key-value coding: `preferredImageVisibility` exists only in

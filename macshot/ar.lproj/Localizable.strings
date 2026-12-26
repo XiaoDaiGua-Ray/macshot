@@ -11,7 +11,7 @@
  * Keys use the English text. Values should be the translation.
  * Format strings use %@ for strings, %d for integers.
  * Keep keyboard shortcuts (like ⌘C) untranslated.
- * Keep brand names (macshot, Google Drive, imgbb, S3) untranslated.
+ * Keep the name macshot untranslated.
  */
 
 /* Menu Bar */
@@ -24,8 +24,6 @@
 "Capture Delay" = "تأخير الالتقاط";
 "None" = "بدون";
 "%d seconds" = "%d ثوانٍ";
-"Record Area" = "تسجيل منطقة";
-"Record Screen" = "تسجيل الشاشة";
 "Recent Captures" = "الالتقاطات الأخيرة";
 "Show History Panel" = "عرض لوحة السجل";
 "Open Image..." = "فتح صورة...";
@@ -128,7 +126,6 @@
 "OCR" = "OCR";
 "OCR Text" = "نص OCR";
 "OCR (extract text)" = "OCR (استخراج النص)";
-"Upload" = "رفع";
 "Share" = "مشاركة";
 "Undo" = "تراجع";
 "Redo" = "إعادة";
@@ -138,19 +135,9 @@
 "Adjust" = "ضبط";
 "Adjust (Image Effects)" = "ضبط (تأثيرات الصورة)";
 "Invert Colors" = "عكس الألوان";
-"Record" = "تسجيل";
-"Record screen" = "تسجيل الشاشة";
 "Translate" = "ترجمة";
 "Auto-Redact sensitive data" = "إخفاء البيانات الحساسة تلقائيًا";
 "Move Selection" = "نقل التحديد";
-
-/* Toolbar - Recording */
-"Start Recording" = "بدء التسجيل";
-"Cancel Recording" = "إلغاء التسجيل";
-"Highlight Mouse Clicks" = "تمييز نقرات الفأرة";
-"Record System Audio" = "تسجيل صوت النظام";
-"Record Microphone" = "تسجيل الميكروفون";
-"Recording Settings" = "إعدادات التسجيل";
 
 /* Tool Options */
 "Size" = "الحجم";
@@ -170,7 +157,6 @@
 "PII" = "PII";
 "Faces" = "الوجوه";
 "People" = "الأشخاص";
-"Confirm before upload" = "تأكيد قبل الرفع";
 "Flip" = "قلب";
 "Smooth" = "تنعيم";
 "Refined" = "محسّن";
@@ -182,7 +168,6 @@
 "Hold 1 auto-vertical  ·  Hold 2 auto-horizontal" = "اضغط 1 عمودي تلقائي  ·  اضغط 2 أفقي تلقائي";
 "Limit to selection" = "حصر في التحديد";
 "Effect" = "تأثير";
-"Font" = "الخط";
 "System" = "النظام";
 
 /* Overlay / Canvas */
@@ -210,21 +195,14 @@
 "Drag to reposition" = "اسحب لتغيير الموضع";
 
 /* Overlay - Popovers */
-"Format:" = "الصيغة:";
-"FPS:" = "FPS:";
-"When done:" = "عند الانتهاء:";
-"Open editor" = "فتح المحرر";
-"Show in Finder" = "إظهار في Finder";
 "Copy to clipboard" = "نسخ إلى الحافظة";
 
 /* Preferences - General */
 "macshot Preferences" = "تفضيلات macshot";
 "General" = "عام";
 "Tools" = "الأدوات";
-"Recording" = "التسجيل";
 "About" = "حول";
 "Shortcuts" = "الاختصارات";
-"Uploads" = "الرفع";
 "Language" = "اللغة";
 "Language:" = "اللغة:";
 "Restart the app to fully apply the new language." = "أعد تشغيل التطبيق لتطبيق اللغة الجديدة بالكامل.";
@@ -325,15 +303,9 @@
 "Right Toolbar Actions" = "إجراءات شريط الأدوات الأيمن";
 "Hidden actions are removed from the right toolbar." = "الإجراءات المخفية تُزال من شريط الأدوات الأيمن.";
 
-/* Preferences - Recording */
-"Frame rate:" = "معدل الإطارات:";
-"After recording:" = "بعد التسجيل:";
-"Save recording to:" = "حفظ التسجيل في:";
-"Save Recording" = "حفظ التسجيل";
-"Clear" = "مسح";
+/* Preferences - Scroll Capture */
 "Max height:" = "الارتفاع الأقصى:";
 "px (0 = unlimited)" = "px (0 = بلا حدود)";
-"Behavior" = "السلوك";
 "Auto-scroll (sends synthetic scroll events)" = "تمرير تلقائي (يرسل أحداث تمرير اصطناعية)";
 "Detect fixed/sticky headers" = "اكتشاف الرؤوس الثابتة/اللاصقة";
 "Scroll speed:" = "سرعة التمرير:";
@@ -341,61 +313,13 @@
 "Medium" = "متوسط";
 "Fast" = "سريع";
 "Very fast" = "سريع جدًا";
-"5 fps" = "5 fps";
-"10 fps" = "10 fps";
-"15 fps" = "15 fps";
-"24 fps" = "24 fps";
-"30 fps" = "30 fps";
-"60 fps" = "60 fps";
-"120 fps" = "120 fps";
-"MP4 (H.264)" = "MP4 (H.264)";
-"GIF" = "GIF";
-
-/* Preferences - Upload */
-"Upload Service" = "خدمة الرفع";
-"Upload Provider" = "مزود الرفع";
-"Provider:" = "المزود:";
-"Google Drive" = "Google Drive";
-"Google Drive (images + videos)" = "Google Drive (صور + فيديوهات)";
-"imgbb (images only)" = "imgbb (صور فقط)";
-"S3-Compatible (images + videos)" = "S3-Compatible (صور + فيديوهات)";
-"S3-Compatible Storage" = "تخزين متوافق مع S3";
-"Sign In with Google" = "تسجيل الدخول بحساب Google";
-"Sign Out" = "تسجيل الخروج";
-"Signed in" = "تم تسجيل الدخول";
-"Not signed in" = "لم يتم تسجيل الدخول";
-"Account:" = "الحساب:";
-"Folder:" = "المجلد:";
-"Test Connection" = "اختبار الاتصال";
-"Fill in endpoint, bucket, and credentials first" = "أدخل نقطة النهاية والحاوية وبيانات الاعتماد أولًا";
-"Testing..." = "جارٍ الاختبار...";
-"Connection successful!" = "تم الاتصال بنجاح!";
-"Leave empty to use default" = "اتركه فارغًا لاستخدام الافتراضي";
-"Endpoint:" = "نقطة النهاية:";
-"Region:" = "المنطقة:";
-"Bucket:" = "الحاوية:";
-"Access Key:" = "مفتاح الوصول:";
-"Secret Key:" = "المفتاح السري:";
-"Public URL:" = "الرابط العام:";
-"Path Prefix:" = "بادئة المسار:";
-"Make uploads publicly readable" = "جعل الملفات المرفوعة قابلة للقراءة العامة";
-"Sends the public-read ACL so uploaded files are viewable by anyone with the link. Needed for AWS S3, DigitalOcean Spaces, MinIO and Backblaze B2, which store objects privately by default. Leave off for Cloudflare R2, which has no ACLs and rejects the header." = "يرسل ACL بقيمة public-read ليتمكن أي شخص لديه الرابط من عرض الملفات المرفوعة. مطلوب لـ AWS S3 وDigitalOcean Spaces وMinIO وBackblaze B2 التي تخزّن الكائنات بشكل خاص افتراضيًا. اتركه معطلًا لـ Cloudflare R2 الذي لا يدعم ACLs ويرفض الترويسة.";
-"API key:" = "مفتاح API:";
-"Upload History" = "سجل الرفع";
-"No uploads yet." = "لا توجد عمليات رفع بعد.";
-"Base URL for public access. If empty, the S3 endpoint URL is used (may not be publicly accessible)." = "الرابط الأساسي للوصول العام. إذا كان فارغًا، يُستخدم رابط نقطة نهاية S3 (قد لا يكون متاحًا للعامة).";
-"A shared key is included. Get your own free key at imgbb.com/api if you hit rate limits. Images only (no video support)." = "مفتاح مشترك مُضمّن, احصل على مفتاحك المجاني من imgbb.com/api إذا واجهت حدود الاستخدام. صور فقط (بدون دعم للفيديو).";
-"Works with AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2, and other S3-compatible services. Supports images and videos." = "يعمل مع AWS S3 وCloudflare R2 وMinIO وDigitalOcean Spaces وBackblaze B2 وخدمات أخرى متوافقة مع S3. يدعم الصور والفيديوهات.";
-"Configure S3 in Preferences" = "إعداد S3 في التفضيلات";
-"Sign in to Google Drive in Preferences" = "تسجيل الدخول إلى Google Drive في التفضيلات";
-"Video upload requires Google Drive or S3" = "رفع الفيديو يتطلب Google Drive أو S3";
 
 /* Preferences - About */
 "macshot" = "macshot";
 "Version %@ (%@)" = "الإصدار %@ (%@)";
 "Made by" = "من تطوير";
 "Licensed under the GPLv3" = "مرخّص بموجب GPLv3";
-"A free, open-source screenshot & screen recording tool for macOS.\nFully native, built with Swift and AppKit." = "أداة مجانية ومفتوحة المصدر لالتقاط الشاشة وتسجيلها على macOS.\nأصلية بالكامل, مبنية بـ Swift وAppKit.";
+"A free, open-source screenshot tool for macOS.\nFully native, built with Swift and AppKit." = "أداة مجانية ومفتوحة المصدر لالتقاط الشاشة على macOS.\nأصلية بالكامل, مبنية بـ Swift وAppKit.";
 
 /* Alerts */
 "No Image on Clipboard" = "لا توجد صورة في الحافظة";
@@ -408,12 +332,6 @@
 "macshot needs Accessibility permission for scroll capture. Please grant access in System Settings, then try again." = "يحتاج macshot إلى إذن إمكانية الوصول لالتقاط التمرير. يرجى منح الوصول في إعدادات النظام، ثم حاول مرة أخرى.";
 "Open Settings" = "فتح الإعدادات";
 "Cancel" = "إلغاء";
-"Microphone Access Required" = "مطلوب إذن الميكروفون";
-"macshot needs microphone permission to record voice audio. Open System Settings to grant access." = "يحتاج macshot إلى إذن الميكروفون لتسجيل الصوت. افتح إعدادات النظام لمنح الإذن.";
-"Upload to Google Drive?" = "الرفع إلى Google Drive؟";
-"Upload to S3?" = "الرفع إلى S3؟";
-"Upload to imgbb.com?" = "الرفع إلى imgbb.com؟";
-"Your screenshot will be uploaded." = "سيتم رفع لقطة الشاشة.";
 
 /* Permission Onboarding */
 "Welcome to macshot" = "مرحبًا بك في macshot";
@@ -441,31 +359,9 @@
 "Translation" = "الترجمة";
 "(No text detected in the selected area)" = "(لم يتم اكتشاف نص في المنطقة المحددة)";
 
-/* Upload Toast */
-"URL copied to the clipboard" = "تم نسخ الرابط إلى الحافظة";
-"Uploading... %d%%" = "جارٍ الرفع... %d%%";
-"Upload failed: %@" = "فشل الرفع: %@";
-"Uploaded! Link copied." = "تم الرفع! تم نسخ الرابط.";
-"Uploading to %@... %d%%" = "جارٍ الرفع إلى %@... %d%%";
-"Open" = "فتح";
-
-/* Recording Toast */
-"Recording saved" = "تم حفظ التسجيل";
-"%@ • Recording saved" = "%@ • تم حفظ التسجيل";
-"Recording failed: %@" = "فشل التسجيل: %@";
 "Copy Path" = "نسخ المسار";
-"Path copied!" = "تم نسخ المسار!";
 
-/* Video Editor */
-"macshot Video Editor" = "محرر فيديو macshot";
-"%@ selected" = "%@ محدد";
-"Exporting..." = "جارٍ التصدير...";
 "Export failed" = "فشل التصدير";
-"Saved to %@" = "تم الحفظ في %@";
-"Save failed" = "فشل الحفظ";
-
-/* Barcode Detector */
-/* "Open" and "Copy" are shared with other sections */
 
 /* Save Panel */
 "Save As..." = "حفظ باسم...";
@@ -513,48 +409,12 @@
 /* Hotkey Labels */
 "History" = "السجل";
 
-/* Preferences - Shortcuts note */
-"Click \"Record\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "انقر على \"تسجيل\" واضغط مجموعة مفاتيح تحتوي على معدّل واحد على الأقل (⌘، ⌥، ⌃، ⇧) لتعيين اختصار.";
-
-/* Recording — GIF Processing */
-"Processing GIF…" = "جارٍ معالجة GIF…";
-
-/* Recording — Input Monitoring Permission */
-"Input Monitoring Required" = "مطلوب إذن مراقبة الإدخال";
-"macshot needs Input Monitoring permission to highlight mouse clicks or show keystrokes during recording. Please grant access in System Settings, then try again." = "يحتاج macshot إلى إذن مراقبة الإدخال لإبراز نقرات الماوس أو عرض ضغطات المفاتيح أثناء التسجيل. يرجى منح الإذن في إعدادات النظام، ثم المحاولة مجددًا.";
 "macshot needs Accessibility permission to snap to individual interface elements. Please grant access in System Settings, then try again." = "يحتاج macshot إلى إذن إمكانية الوصول للمحاذاة إلى عناصر الواجهة الفردية. يرجى منح الوصول في إعدادات النظام، ثم حاول مرة أخرى.";
 
-/* Recording — Keystroke Overlay */
-"Show Keystrokes" = "عرض ضغطات المفاتيح";
-"Shortcuts Only" = "الاختصارات فقط";
-"All Keystrokes" = "كل ضغطات المفاتيح";
-
-/* Recording — Settings Popover */
-"Delay:" = "التأخير:";
-
-/* Video Editor */
-"Copied to clipboard!" = "تم النسخ إلى الحافظة!";
-
-/* Webcam Overlay */
-"Webcam Overlay" = "طبقة كاميرا الويب";
-"Camera Access Required" = "مطلوب إذن الكاميرا";
-"macshot needs camera permission for the webcam overlay. Open System Settings to grant access." = "يحتاج macshot إلى إذن الكاميرا لطبقة كاميرا الويب. افتح إعدادات النظام لمنح الإذن.";
-"Webcam" = "كاميرا الويب";
 "Bottom Right" = "أسفل اليمين";
 "Bottom Left" = "أسفل اليسار";
 "Top Right" = "أعلى اليمين";
 "Top Left" = "أعلى اليسار";
-"Small" = "صغير";
-"Large" = "كبير";
-"Webcam Size Small" = "صغير";
-"Webcam Size Medium" = "متوسط";
-"Webcam Size Large" = "كبير";
-"Webcam Size Extra Large" = "كبير جدًا";
-"Circle" = "دائرة";
-"Rounded Rectangle" = "مستطيل مستدير";
-"Cam pos:" = "موضع الكام:";
-"Cam size:" = "حجم الكام:";
-"Cam shape:" = "شكل الكام:";
 
 /* New Strings */
 "Settings" = "الإعدادات";
@@ -563,9 +423,6 @@
 "Also open in Editor" = "فتح في المحرر أيضًا";
 "Open in Editor right after selection" = "فتح في المحرر فور التحديد";
 "Close editor after copying" = "إغلاق المحرر بعد النسخ";
-"Hide controls" = "إخفاء عناصر التحكم";
-"Hide recording controls" = "إخفاء عناصر تحكم التسجيل";
-"Stop recording from the menu bar icon instead." = "أوقف التسجيل من أيقونة شريط القوائم بدلًا من ذلك.";
 "Pixelate" = "بكسلة";
 "Blur" = "ضبابية";
 "Solid" = "صلب";
@@ -577,37 +434,21 @@
 "Press..." = "اضغط...";
 "Reset to default" = "إعادة التعيين إلى الافتراضي";
 "Press a single key to assign it as the shortcut for that tool. These work when the overlay or editor is active." = "اضغط على مفتاح واحد لتعيينه كاختصار لتلك الأداة. تعمل هذه الاختصارات عندما تكون الطبقة أو المحرر نشطًا.";
-"Keep Separate" = "إبقاء منفصل";
-"Merge Audio" = "دمج الصوت";
-"Audio Tracks" = "مسارات الصوت";
-"Adjust volume for each audio track:" = "ضبط مستوى الصوت لكل مسار:";
-"Microphone:" = "الميكروفون:";
-"System audio:" = "صوت النظام:";
 "Loupe" = "عدسة مكبرة";
 "Stamp" = "ختم";
 "Unlimited" = "غير محدود";
 
-/* Save Confirmation / Recording / Translation / Upload / Inspector */
+/* Saving and translation */
 "Save changes?" = "حفظ التغييرات؟";
 "Your annotations will be lost if you close without saving." = "ستفقد التعليقات التوضيحية إذا أغلقت بدون حفظ.";
 "Save & Close" = "حفظ وإغلاق";
 "Discard" = "تجاهل";
-"Stop Recording" = "إيقاف التسجيل";
-"Pause" = "إيقاف مؤقت";
-"Resume" = "استئناف";
 "Engine:" = "المحرك:";
 "Google Translate" = "Google Translate";
 "Apple (on-device)" = "Apple (على الجهاز)";
 "Apple translation is faster and works offline. Google Translate supports more languages." = "ترجمة Apple أسرع وتعمل بدون اتصال. Google Translate يدعم لغات أكثر.";
 "Download language packs in System Settings…" = "قم بتنزيل حزم اللغات في إعدادات النظام…";
-"Configure S3 in Settings" = "إعداد S3 في الإعدادات";
-"Sign in to Google Drive in Settings" = "تسجيل الدخول إلى Google Drive في الإعدادات";
-"Offline build: upload and cloud storage integrations are removed. Update checks may still connect to MacShot's update server. Screenshots and recordings stay local unless you share or save them yourself." = "إصدار غير متصل: تمت إزالة عمليات تكامل الرفع والتخزين السحابي. قد لا يزال التحقق من التحديثات يتصل بخادم تحديثات MacShot. تبقى لقطات الشاشة والتسجيلات محلية ما لم تشاركها أو تحفظها بنفسك.";
-"Position:" = "الموضع:";
-"Size:" = "الحجم:";
-"Shape:" = "الشكل:";
 
-"Same as screenshots" = "نفس لقطات الشاشة";
 "  Preview size:" = "  حجم المعاينة:";
 "Fit image in preview (letterbox)" = "ملاءمة الصورة داخل المعاينة (مع أشرطة)";
 "(0 = off)" = "(0 = إيقاف)";
@@ -615,7 +456,6 @@
 "Clear History?" = "مسح السجل؟";
 "This will permanently delete all screenshots from history." = "سيؤدي هذا إلى حذف جميع لقطات الشاشة من السجل نهائيًا.";
 "Click \"Set\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "انقر على \"تعيين\" واضغط على مجموعة مفاتيح تحتوي على معدِّل واحد على الأقل (⌘, ⌥, ⌃, ⇧) لتعيين اختصار.";
-"Files are uploaded to this folder in your Google Drive. Leave empty to use \"macshot\". macshot can only use folders it created itself, so a folder you made in Drive with the same name won't be reused. A new one is created instead. Everything stays private and nothing is shared publicly." = "يتم تحميل الملفات إلى هذا المجلد في Google Drive الخاص بك. اتركه فارغًا لاستخدام \"macshot\". لا يمكن لـ macshot استخدام سوى المجلدات التي أنشأها بنفسه، لذلك لن يُعاد استخدام مجلد أنشأته في Drive بالاسم نفسه, بل سيُنشأ مجلد جديد بدلًا منه. كل شيء يبقى خاصًا, لا يُشارك أي شيء بشكل عام.";
 
 "Pressure" = "الضغط";
 
@@ -627,51 +467,10 @@
 "Units" = "الوحدات";
 "Keep ratio for next captures" = "الاحتفاظ بالنسبة للالتقاطات التالية";
 
-/* Added for v4.1.0-beta.3 — video editor, effects, open-video, shortcuts help */
-"Open Video..." = "فتح فيديو...";
-"Choose a video to open in macshot editor" = "اختر فيديو لفتحه في محرر macshot";
-"Click to add effects" = "انقر لإضافة تأثيرات";
-"Add Zoom" = "إضافة تكبير";
-"Add Censor" = "إضافة تمويه";
-"Add Cut" = "إضافة قطع";
-"Add Speed" = "إضافة سرعة";
-"Add Freeze" = "إضافة تجميد";
-"Add Text" = "إضافة نص";
-"Delete Zoom" = "حذف التكبير";
-"Delete Censor" = "حذف التمويه";
-"Delete Cut" = "حذف القطع";
-"Delete Speed" = "حذف السرعة";
-"Delete Freeze" = "حذف التجميد";
-"Delete Text" = "حذف النص";
-"Edit Text…" = "تحرير النص…";
-"Huge" = "ضخم";
-"Bold" = "عريض";
-"Italic" = "مائل";
-"Alignment" = "المحاذاة";
-"Left" = "يسار";
-"Center" = "وسط";
-"Right" = "يمين";
-"Text Color" = "لون النص";
-"Background Color" = "لون الخلفية";
-"Rounded" = "مدور";
-"Custom…" = "مخصص…";
-"Transparent" = "شفاف";
-"Black" = "أسود";
-"White" = "أبيض";
-"Yellow" = "أصفر";
-"Red" = "أحمر";
-"Green" = "أخضر";
-"Blue" = "أزرق";
+/* Effects and shortcuts */
 "Untitled" = "بدون عنوان";
-"Add effect" = "إضافة تأثير";
 "Fade" = "تلاشي";
-"High" = "عالي";
-"Low" = "منخفض";
-"Not enough room here" = "لا توجد مساحة كافية هنا";
 "Copied!" = "تم النسخ!";
-"Converting to GIF…" = "جارٍ التحويل إلى GIF…";
-"GIF conversion failed" = "فشل التحويل إلى GIF";
-"No video track found" = "لم يتم العثور على مسار فيديو";
 "Preview:" = "المعاينة:";
 "Copy Screen Info" = "نسخ معلومات الشاشة";
 "Copies display and capture diagnostics to clipboard" = "نسخ تشخيصات العرض والالتقاط إلى الحافظة";
@@ -702,10 +501,7 @@
 "Enable macshot:// URL scheme" = "تفعيل مخطط URL الخاص بـ macshot://";
 "Show supported URL scheme commands" = "عرض أوامر مخطط URL المدعومة";
 "Start area capture" = "بدء التقاط منطقة";
-"Start area recording" = "بدء تسجيل منطقة";
-"Start full-screen recording" = "بدء تسجيل الشاشة بالكامل";
 "Start scroll capture" = "بدء التقاط بالتمرير";
-"Stop the current recording" = "إيقاف التسجيل الحالي";
 "Supported URL Scheme Commands" = "أوامر مخطط URL المدعومة";
 "The file extension is appended automatically. Slashes and colons in {window} become dashes." = "يتم إلحاق امتداد الملف تلقائيًا. تتحول الشرطات المائلة والنقطتان في {window} إلى شرطات.";
 "Trigger macshot from Raycast, Alfred, Shortcuts, or any tool that opens URLs." = "شغّل macshot من Raycast أو Alfred أو Shortcuts أو أي أداة تفتح روابط URL.";
@@ -717,7 +513,7 @@
 "Export Settings…" = "تصدير الإعدادات…";
 "Import Settings…" = "استيراد الإعدادات…";
 "Reveal Settings File in Finder" = "إظهار ملف الإعدادات في Finder";
-"Export your preferences to a file to move them to another Mac or a clean install. Upload credentials, your save folder, and screenshot history are not included. Settings are stored inside macshot's app container." = "صدّر تفضيلاتك إلى ملف لنقلها إلى جهاز Mac آخر أو إلى تثبيت نظيف. لا تتضمن بيانات اعتماد الرفع ومجلد الحفظ وسجل لقطات الشاشة. تُخزَّن الإعدادات داخل حاوية تطبيق macshot.";
+"Export your preferences to a file to move them to another Mac or a clean install. Your save folder and screenshot history are not included. Settings are stored inside macshot's app container." = "صدّر تفضيلاتك إلى ملف لنقلها إلى جهاز Mac آخر أو إلى تثبيت نظيف. لا يتضمن الملف مجلد الحفظ وسجل لقطات الشاشة. تُخزَّن الإعدادات داخل حاوية تطبيق macshot.";
 "Export Settings" = "تصدير الإعدادات";
 "Import Settings" = "استيراد الإعدادات";
 "Import failed" = "فشل الاستيراد";
@@ -727,7 +523,7 @@
 "Later" = "لاحقًا";
 "Relaunch Now" = "إعادة التشغيل الآن";
 "Replace your current settings?" = "استبدال إعداداتك الحالية؟";
-"Importing will replace your current preferences with the ones in this file. Your save folder, upload credentials, and screenshot history are kept. This cannot be undone." = "سيؤدي الاستيراد إلى استبدال تفضيلاتك الحالية بالتفضيلات الموجودة في هذا الملف. سيتم الاحتفاظ بمجلد الحفظ وبيانات اعتماد الرفع وسجل لقطات الشاشة. لا يمكن التراجع عن هذا الإجراء.";
+"Importing will replace your current preferences with the ones in this file. Your save folder and screenshot history are kept. This cannot be undone." = "سيؤدي الاستيراد إلى استبدال تفضيلاتك الحالية بالتفضيلات الموجودة في هذا الملف. سيتم الاحتفاظ بمجلد الحفظ وسجل لقطات الشاشة. لا يمكن التراجع عن هذا الإجراء.";
 "%d settings were applied. Relaunch macshot to apply all changes." = "تم تطبيق %d من الإعدادات. أعد تشغيل macshot لتطبيق كل التغييرات.";
 "A few large items were too big to include. Everything else was saved." = "كانت بعض العناصر الكبيرة أكبر من أن تُضمَّن. تم حفظ كل ما عدا ذلك.";
 "Your custom Beautify background image was too large to include. Everything else was saved." = "كانت صورة خلفية Beautify المخصصة أكبر من أن تُضمَّن. تم حفظ كل ما عدا ذلك.";
@@ -754,161 +550,10 @@
 
 "Saving..." = "جارٍ الحفظ…";
 
-"Show Recordings in Finder" = "إظهار التسجيلات في Finder";
-
-"Cancelled" = "تم الإلغاء";
-
-"Cancelling..." = "جارٍ الإلغاء...";
-"Preparing video..." = "جارٍ تجهيز الفيديو...";
 "History is busy saving. Please try again shortly." = "السجل مشغول بالحفظ. يُرجى المحاولة مرة أخرى بعد قليل.";
 
-// Video editor accessibility
-"Play" = "تشغيل";
-"Mute" = "كتم الصوت";
-"Unmute" = "إلغاء كتم الصوت";
-
-/* Video editor (Studio) */
-"%.1f× · follows pointer" = "%.1f× · يتبع المؤشر";
-"Add" = "إضافة";
-"Add Cut Here" = "إضافة قطع هنا";
-"Add Text Here" = "إضافة نص هنا";
-"Add Zoom Here" = "إضافة تكبير هنا";
-"Added %d captions" = "تمت إضافة %d من الترجمات النصية";
-"Added %d zooms" = "تمت إضافة %d من التكبيرات";
-"Apply Default Zoom to All" = "تطبيق التكبير الافتراضي على الكل";
-"Auto" = "تلقائي";
-"Auto Zoom" = "تكبير تلقائي";
-"Auto Zoom needs pointer data, which macshot records with every new recording. You can still add zooms by double-clicking the zoom lane." = "يحتاج التكبير التلقائي إلى بيانات المؤشر، التي يسجّلها macshot مع كل تسجيل جديد. لا يزال بإمكانك إضافة التكبيرات بالنقر المزدوج على مسار التكبير.";
-"Background blur" = "ضبابية الخلفية";
-"Background color" = "لون الخلفية";
-"Background, padding, rounded corners and shadow" = "خلفية وحشوة وزوايا مستديرة وظل";
-"Bold Italic" = "عريض مائل";
-"Box" = "مستطيل";
-"Camera" = "الكاميرا";
-"Caption" = "ترجمة نصية";
-"Captions" = "الترجمات النصية";
-"Captions are transcribed on this Mac. Nothing is uploaded." = "يتم تفريغ الترجمات النصية على هذا الـMac. لا يُرفع أي شيء.";
-"Choose Image…" = "اختيار صورة…";
-"Click color" = "لون النقر";
-"Clicks" = "النقرات";
-"Clip" = "المقطع";
-"Colors" = "الألوان";
-"Connect nearby zooms" = "وصل التكبيرات المتقاربة";
-"Copy the edited video to the clipboard" = "نسخ الفيديو المحرَّر إلى الحافظة";
-"Corner radius" = "نصف قطر الزاوية";
-"Creates zooms that follow the pointer wherever you click or type. Adjust or delete them on the timeline." = "ينشئ تكبيرات تتبع المؤشر أينما تنقر أو تكتب. عدّلها أو احذفها على المخطط الزمني.";
-"Custom color" = "لون مخصص";
 "Cut" = "قطع";
-"Cuts, speed and freeze frames" = "القطع والسرعة والإطارات المجمّدة";
-"Default zoom" = "التكبير الافتراضي";
-"Dot" = "نقطة";
-"Double-click the text on the preview to edit it." = "انقر نقرًا مزدوجًا على النص في المعاينة لتحريره.";
-"Double-click to add a zoom" = "انقر نقرًا مزدوجًا لإضافة تكبير";
-"Double-click to add a zoom, or use Auto Zoom" = "انقر نقرًا مزدوجًا لإضافة تكبير, أو استخدم التكبير التلقائي";
-"Drag the frame on the preview to choose where the zoom looks." = "اسحب الإطار في المعاينة لاختيار المكان الذي يركّز عليه التكبير.";
-"Duration" = "المدة";
-"Edge highlight" = "إبراز الحواف";
-"Edit Text" = "تحرير النص";
-"Editable pointer, clicks and keystrokes" = "مؤشر ونقرات وضغطات مفاتيح قابلة للتحرير";
-"Edits" = "التعديلات";
-"Export" = "تصدير";
-"Export Subtitles (.srt)…" = "تصدير الترجمات (.srt)…";
-"Fade in" = "ظهور تدريجي";
-"Fade out" = "اختفاء تدريجي";
-"Fit" = "ملاءمة";
-"Fixed" = "ثابت";
-"Fixed point" = "نقطة ثابتة";
-"Focus" = "التركيز";
-"Follow" = "تتبّع";
-"Follow Pointer" = "تتبّع المؤشر";
-"Follow pointer" = "تتبّع المؤشر";
-"Follow tightness" = "دقة التتبّع";
-"Format" = "التنسيق";
-"Frame" = "الإطار";
-"Frame rate" = "معدل الإطارات";
-"Frame the recording" = "تأطير التسجيل";
-"Freeze Frame" = "تجميد الإطار";
-"Generate Captions" = "إنشاء الترجمات النصية";
-"Gentle" = "هادئ";
-"Gradient" = "تدرّج";
-"Hide ordinary typing, show key combinations" = "إخفاء الكتابة العادية وعرض اختصارات المفاتيح";
-"Hide when idle" = "إخفاء عند الخمول";
-"Hide while typing" = "إخفاء أثناء الكتابة";
-"Hold Focus" = "تثبيت التركيز";
-"Idle delay" = "مهلة الخمول";
-"Image" = "صورة";
-"Keystrokes" = "ضغطات المفاتيح";
-"Keystrokes in this recording are part of the video pixels." = "ضغطات المفاتيح في هذا التسجيل جزء من بكسلات الفيديو.";
-"Light appearance" = "مظهر فاتح";
-"Makes looping GIFs seamless" = "يجعل تكرار ملفات GIF سلسًا";
-"Mirror" = "عكس";
-"Motion" = "الحركة";
-"Motion blur" = "ضبابية الحركة";
-"Next edit" = "التعديل التالي";
-"No clicks or typing found to zoom into" = "لم يُعثر على نقرات أو كتابة للتكبير عليها";
-"No speech was recognized" = "لم يتم التعرّف على أي كلام";
-"No system wallpapers were found. Choose an image instead." = "لم يُعثر على خلفيات للنظام. اختر صورة بدلًا من ذلك.";
-"Off" = "إيقاف";
-"On-device speech recognition isn't available for your language on this Mac." = "التعرّف على الكلام على الجهاز غير متاح للغتك على هذا الـMac.";
-"Original" = "الأصلي";
-"Outline color" = "لون الحدود";
-"Outline width" = "عرض الحدود";
-"Overlays" = "الطبقات";
-"Pan between zooms instead of zooming out" = "التنقّل بين التكبيرات بدلًا من التصغير";
-"Pill" = "كبسولة";
-"Pointer" = "المؤشر";
-"Position" = "الموضع";
-"Press animation" = "حركة الضغط";
-"Previous edit" = "التعديل السابق";
-"Quality" = "الجودة";
-"Regenerate Captions" = "إعادة إنشاء الترجمات النصية";
-"Regular" = "عادي";
-"Remove Automatic Zooms" = "إزالة التكبيرات التلقائية";
-"Remove Captions" = "إزالة الترجمات النصية";
-"Removes %.1f seconds from the video. Drag its edges on the timeline to adjust." = "يزيل %.1f ثانية من الفيديو. اسحب حوافه على المخطط الزمني لضبطه.";
-"Return to start at the end" = "العودة إلى البداية في النهاية";
-"Ring" = "حلقة";
-"Ripple" = "تموّج";
-"Save As…" = "حفظ باسم…";
-"Shape" = "الشكل";
-"Shortcuts only" = "الاختصارات فقط";
-"Show camera" = "عرض الكاميرا";
-"Show captions" = "عرض الترجمات النصية";
-"Show keystrokes" = "عرض ضغطات المفاتيح";
-"Show pointer" = "عرض المؤشر";
-"Shrink during zooms" = "تصغير أثناء التكبير";
-"Smoothing" = "التنعيم";
-"Snappy" = "سريع";
-"Speech recognition is turned off for macshot in System Settings › Privacy & Security." = "تم إيقاف التعرّف على الكلام لـ macshot في إعدادات النظام › الخصوصية والأمن.";
-"Speed" = "السرعة";
-"Spotlight" = "بقعة ضوء";
-"Square" = "مربع";
-"Style" = "النمط";
-"Tall" = "عمودي";
-"Text and blur" = "نص وضبابية";
-"The recording's audio could not be read." = "تعذّرت قراءة صوت التسجيل.";
-"This recording already shows the pointer in its pixels, so it can't be restyled. Zooms can still follow it." = "يعرض هذا التسجيل المؤشر ضمن بكسلاته بالفعل، لذا لا يمكن تغيير نمطه. لا يزال بإمكان التكبيرات تتبّعه.";
-"This recording has no audio to transcribe." = "لا يحتوي هذا التسجيل على صوت لتفريغه.";
-"This video has no recorded pointer data. Recordings made with macshot that open in the editor let you restyle, smooth and resize the pointer after recording." = "لا يحتوي هذا الفيديو على بيانات مؤشر مسجّلة. تتيح لك التسجيلات التي يُنشئها macshot وتُفتح في المحرر تغيير نمط المؤشر وتنعيمه وتغيير حجمه بعد التسجيل.";
-"Title" = "عنوان";
-"Transcribing…" = "جارٍ التفريغ…";
-"Transition" = "الانتقال";
-"Turn on Show Keystrokes before recording. macshot then records them separately so you can style them here." = "فعّل «عرض ضغطات المفاتيح» قبل التسجيل. سيسجّلها macshot حينها بشكل منفصل لتتمكن من تنسيقها هنا.";
-"Turn on the camera before recording. macshot records it separately so you can move, resize, restyle or hide it here, and shrink it during zooms." = "شغّل الكاميرا قبل التسجيل. يسجّلها macshot بشكل منفصل لتتمكن من نقلها أو تغيير حجمها أو نمطها أو إخفائها هنا, وتصغيرها أثناء التكبير.";
-"Use Solid to hide sensitive information: blur and pixelation can sometimes be reversed." = "استخدم «صلب» لإخفاء المعلومات الحساسة: يمكن أحيانًا عكس الضبابية والبكسلة.";
-"Visibility" = "الظهور";
-"Wallpaper" = "خلفية الشاشة";
-"When recordings open in the editor, the pointer is recorded separately so you can smooth, resize, restyle or hide it, and add zooms that follow it." = "عندما تُفتح التسجيلات في المحرر، يُسجَّل المؤشر بشكل منفصل لتتمكن من تنعيمه أو تغيير حجمه أو نمطه أو إخفائه، وإضافة تكبيرات تتبعه.";
-"Wide" = "أفقي";
-"Zoom in" = "تكبير";
-"Zoom in timeline" = "تكبير المخطط الزمني";
-"Zoom level" = "مستوى التكبير";
-"Zoom out" = "تصغير";
-"Zoom out timeline" = "تصغير المخطط الزمني";
-"macOS" = "macOS";
-"Sway" = "تمايل";
 
-"Snap webcam to corners when moved" = "محاذاة كاميرا الويب إلى الزوايا عند تحريكها";
 "Search emoji" = "ابحث عن رمز تعبيري";
 "Hide the bottom toolbar" = "إخفاء شريط الأدوات السفلي";
 "Pick tools with their keyboard shortcuts instead." = "اختر الأدوات باستخدام اختصارات لوحة المفاتيح بدلاً من ذلك.";

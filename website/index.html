@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>macshot - Free Screenshot & Recording Tool for macOS</title>
-<meta name="description" content="The screenshot tool Apple forgot to make. Annotate, blur, beautify, record, scroll capture, OCR, upload. Premium features, no price tag. Free and open source forever.">
+<title>macshot - Free Screenshot & Annotation Tool for macOS</title>
+<meta name="description" content="The screenshot tool Apple forgot to make. Capture long pages, annotate screenshots, and extract text. Premium features, no price tag. Free and open source forever.">
 <meta name="theme-color" content="#211BEF">
 <link rel="canonical" href="https://macshot.io/">
-<meta property="og:title" content="macshot - Free Screenshot & Recording Tool for macOS">
-<meta property="og:description" content="Capture, annotate, record. Native, fast, free. The screenshot tool Apple should have made.">
+<meta property="og:title" content="macshot - Free Screenshot & Annotation Tool for macOS">
+<meta property="og:description" content="Capture, annotate, and copy. Native, fast, free. The screenshot tool Apple should have made.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://macshot.io/">
 <meta property="og:image" content="https://macshot.io/preview.png">
@@ -20,8 +20,8 @@
   "name": "macshot",
   "operatingSystem": "macOS 12.3+",
   "applicationCategory": "DesignApplication",
-  "applicationSubCategory": "Screenshot & Screen Recording",
-  "description": "Native macOS screenshot and screen recording tool. Annotate, blur, beautify, scroll capture, OCR, and upload. Free and open source.",
+  "applicationSubCategory": "Screenshots & Annotation",
+  "description": "Native macOS screenshot tool with annotations, redaction, scroll capture, and text recognition. Free and open source.",
   "url": "https://macshot.io/",
   "downloadUrl": "https://github.com/sw33tLie/macshot/releases/latest/download/MacShot.dmg",
   "softwareVersion": "4.1.2",
@@ -66,7 +66,7 @@
 <section class="hero">
 <div class="wrap">
 <h1>The screenshot tool<br>Apple forgot to make.</h1>
-<p class="sub">Annotate, blur, beautify, record, scroll capture, OCR, upload.<br>Premium features, no price tag. Free and open source forever.</p>
+<p class="sub">Capture long pages, annotate screenshots, and extract text.<br>Premium features, no price tag. Free and open source forever.</p>
 <div class="actions">
 <a href="https://github.com/sw33tLie/macshot/releases/latest/download/MacShot.dmg" class="btn btn-primary btn-big">
 <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -86,10 +86,6 @@ View on GitHub
 <picture>
 <source srcset="preview.webp" type="image/webp">
 <img src="preview.png" alt="macshot annotation toolbar demonstrating arrows, blur, measurements, numbered callouts, text, emoji, and beautify over a Google search screenshot on macOS" width="700" loading="lazy">
-</picture>
-<picture class="preview-studio">
-<source srcset="/assets/video-editor-mac-studio.webp" type="image/webp">
-<img src="/assets/video-editor-mac-studio.png" alt="macshot Studio, the built-in video editor on macOS: background, pointer, zoom, keystrokes, camera and captions, with a timeline for zooms, cuts and titles" width="700" loading="lazy">
 </picture>
 </div>
 </section>
@@ -134,9 +130,9 @@ View on GitHub
 <p>Select a region and scroll. macshot stitches it into one tall image with Apple Vision. Live preview updates as you scroll.</p>
 </div>
 <div class="feature">
-<div class="icon">&#127916;</div>
-<h3>Screen Recording</h3>
-<p>Record any area as MP4 (up to 120fps) or GIF. System audio, microphone, mouse highlights. Built-in trim editor.</p>
+<div class="icon">&#128193;</div>
+<h3>Editable Projects</h3>
+<p>Save a .macshot project to keep your image, annotations, and effects together. Reopen it later to move an arrow or update a label.</p>
 </div>
 <div class="feature">
 <div class="icon">&#128065;&#8205;&#128488;&#65039;</div>
@@ -154,9 +150,9 @@ View on GitHub
 <p>Extract text with Apple Vision. Auto-detects all languages. Copy to clipboard, translate to 30+ languages, or search with Google AI.</p>
 </div>
 <div class="feature">
-<div class="icon">&#9729;&#65039;</div>
-<h3>Upload Anywhere</h3>
-<p>One-click upload to Google Drive, imgbb, or any S3-compatible service (Cloudflare R2, AWS, MinIO). Link copied instantly.</p>
+<div class="icon">&#128204;</div>
+<h3>Pin to Screen</h3>
+<p>Keep a screenshot in view while you switch apps. Pin a marked-up design for reference or keep a checklist above your work.</p>
 </div>
 <div class="feature">
 <div class="icon">&#9889;</div>
@@ -169,7 +165,7 @@ View on GitHub
 <div class="stat"><div class="num">40</div><div class="label">Languages</div></div>
 <div class="stat"><div class="num">19</div><div class="label">Annotation tools</div></div>
 <div class="stat"><div class="num">30+</div><div class="label">Beautify gradients</div></div>
-<div class="stat"><div class="num">120fps</div><div class="label">Max recording</div></div>
+<div class="stat"><div class="num">5</div><div class="label">Image formats</div></div>
 </div>
 </div>
 </section>
@@ -256,7 +252,7 @@ View on GitHub
 <div class="shortcut"><span>Capture Area</span><kbd>Cmd+Shift+X</kbd></div>
 <div class="shortcut"><span>Quick Save</span><kbd>Cmd+Shift+S</kbd></div>
 <div class="shortcut"><span>Quick OCR</span><kbd>Cmd+Shift+T</kbd></div>
-<div class="shortcut"><span>Record Area</span><kbd>Cmd+Shift+R</kbd></div>
+<div class="shortcut"><span>Capture Full Screen</span><kbd>Cmd+Shift+F</kbd></div>
 <div class="shortcut"><span>History Panel</span><kbd>Cmd+Shift+H</kbd></div>
 <div class="shortcut"><span>Copy Selection</span><kbd>Cmd+C</kbd></div>
 <div class="shortcut"><span>Undo / Redo</span><kbd>Cmd+Z / Cmd+Shift+Z</kbd></div>
@@ -274,10 +270,6 @@ View on GitHub
 <p>Common things people do with macshot.</p>
 </div>
 <div class="tools-strip guides-strip">
-<a class="tool-tag" href="/screen-recorder-mac">Screen recorder for Mac</a>
-<a class="tool-tag" href="/screen-recording-to-gif-mac">Record screen as GIF</a>
-<a class="tool-tag" href="/video-editor-mac">Edit a screen recording</a>
-<a class="tool-tag" href="/highlight-mouse-clicks-mac">Highlight mouse clicks</a>
 <a class="tool-tag" href="/scrolling-screenshot-mac">Scrolling screenshot</a>
 <a class="tool-tag" href="/blur-screenshot-mac">Blur &amp; redact a screenshot</a>
 <a class="tool-tag" href="/auto-redact-screenshot-mac">Auto-redact PII</a>
@@ -288,7 +280,6 @@ View on GitHub
 <a class="tool-tag" href="/remove-background-from-screenshot-mac">Remove the background</a>
 <a class="tool-tag" href="/screenshot-gradient-background-mac">Gradient background</a>
 <a class="tool-tag" href="/color-picker-screenshot-mac">Pick a color on screen</a>
-<a class="tool-tag" href="/screenshot-to-s3-mac">Upload to S3</a>
 </div>
 </div>
 </section>

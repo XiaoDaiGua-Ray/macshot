@@ -9,11 +9,11 @@ import XCTest
 @MainActor
 final class OverlayAutoSelectionTests: XCTestCase {
 
-    private func makeOverlay(width: CGFloat = 400, height: CGFloat = 300) -> (OverlayView, RecordingOverlayDelegate) {
+    private func makeOverlay(width: CGFloat = 400, height: CGFloat = 300) -> (OverlayView, OverlayDelegateSpy) {
         let view = OverlayView()
         view.frame = NSRect(x: 0, y: 0, width: width, height: height)
         view.screenshotImage = ImageProbe.quadrantImage(width: Int(width), height: Int(height))
-        let delegate = RecordingOverlayDelegate()
+        let delegate = OverlayDelegateSpy()
         view.overlayDelegate = delegate
         return (view, delegate)
     }
@@ -160,11 +160,6 @@ final class OverlayAutoSelectionTests: XCTestCase {
             add.autoConfirmMode = true
             anchorSelect(add, from: NSPoint(x: 20, y: 20), to: NSPoint(x: 200, y: 150))
             XCTAssertEqual(addDelegate.confirms, 1)
-
-            let (record, recordDelegate) = makeOverlay()
-            record.autoEnterRecordingMode = true
-            anchorSelect(record, from: NSPoint(x: 20, y: 20), to: NSPoint(x: 200, y: 150))
-            XCTAssertEqual(recordDelegate.enterRecordingRequests, 1)
         }
     }
 
@@ -190,7 +185,7 @@ final class OverlayAutoSelectionTests: XCTestCase {
 
     // MARK: - While OCR runs
 
-    private func recognizingOverlay() -> (OverlayView, RecordingOverlayDelegate) {
+    private func recognizingOverlay() -> (OverlayView, OverlayDelegateSpy) {
         let (view, delegate) = makeOverlay()
         view.applySelection(NSRect(x: 30, y: 40, width: 200, height: 150))
         view.isRecognizingText = true
@@ -292,19 +287,17 @@ final class OverlayAutoSelectionTests: XCTestCase {
 
 /// Counts the delegate calls the auto-selection tests care about.
 @MainActor
-final class RecordingOverlayDelegate: OverlayViewDelegate {
+final class OverlayDelegateSpy: OverlayViewDelegate {
     var ocrRequests = 0
     var quickSaveRequests = 0
     var confirms = 0
     var cancels = 0
-    var enterRecordingRequests = 0
     var scrollCaptureRects: [NSRect] = []
 
     func overlayViewDidRequestOCR() { ocrRequests += 1 }
     func overlayViewDidRequestQuickSave() { quickSaveRequests += 1 }
     func overlayViewDidConfirm() { confirms += 1 }
     func overlayViewDidCancel() { cancels += 1 }
-    func overlayViewDidRequestEnterRecordingMode() { enterRecordingRequests += 1 }
     func overlayViewDidRequestScrollCapture(rect: NSRect) { scrollCaptureRects.append(rect) }
 
     func overlayViewDidFinishSelection(_ rect: NSRect) {}
@@ -314,18 +307,14 @@ final class RecordingOverlayDelegate: OverlayViewDelegate {
     private(set) var pinRequests = 0
     func overlayViewDidRequestPin() { pinRequests += 1 }
     func overlayViewDidRequestFileSave() {}
-    func overlayViewDidRequestUpload() {}
     func overlayViewDidRequestShare(anchorView: NSView?) {}
     @available(macOS 14.0, *)
     func overlayViewDidRequestRemoveBackground() {}
-    func overlayViewDidRequestStartRecording(rect: NSRect) {}
-    func overlayViewDidRequestStopRecording() {}
     func overlayViewDidRequestDetach() {}
     func overlayViewDidRequestStopScrollCapture() {}
     func overlayViewDidRequestCancelScrollCapture() {}
     func overlayViewDidRequestToggleAutoScroll() {}
     func overlayViewDidRequestAccessibilityPermission() {}
-    func overlayViewDidRequestInputMonitoringPermission() {}
     func overlayViewDidBeginSelection() {}
     func overlayViewRemoteSelectionDidChange(_ rect: NSRect) {}
     func overlayViewDidChangeSnapMode() {}

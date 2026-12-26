@@ -45,7 +45,6 @@ final class OpenEditorAfterSelectionTests: XCTestCase {
             ("quick save", { $0.autoQuickSaveMode = true }),
             ("scroll capture", { $0.autoScrollCaptureMode = true }),
             ("add capture", { $0.autoConfirmMode = true }),
-            ("record", { $0.autoEnterRecordingMode = true }),
             ("translate", { $0.autoTranslateOverlayMode = true }),
         ]
         for (name, configure) in modes {
@@ -70,18 +69,13 @@ private final class SelectionDelegate: OverlayViewDelegate {
     func overlayViewDidRequestOCR() {}
     func overlayViewDidRequestQuickSave() {}
     func overlayViewDidRequestFileSave() {}
-    func overlayViewDidRequestUpload() {}
     func overlayViewDidRequestShare(anchorView: NSView?) {}
     func overlayViewDidRequestRemoveBackground() {}
-    func overlayViewDidRequestEnterRecordingMode() {}
-    func overlayViewDidRequestStartRecording(rect: NSRect) {}
-    func overlayViewDidRequestStopRecording() {}
     func overlayViewDidRequestScrollCapture(rect: NSRect) {}
     func overlayViewDidRequestStopScrollCapture() {}
     func overlayViewDidRequestCancelScrollCapture() {}
     func overlayViewDidRequestToggleAutoScroll() {}
     func overlayViewDidRequestAccessibilityPermission() {}
-    func overlayViewDidRequestInputMonitoringPermission() {}
     func overlayViewDidBeginSelection() {}
     func overlayViewRemoteSelectionDidChange(_ rect: NSRect) {}
     func overlayViewDidChangeSnapMode() {}

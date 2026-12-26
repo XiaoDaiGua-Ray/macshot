@@ -794,15 +794,6 @@ extension DetachedEditorWindowController: OverlayViewDelegate {
         }
     }
 
-    func overlayViewDidRequestUpload() {
-        #if !OFFLINE
-        guard let save = captureHistorySave() else { return }
-        playCopySound()
-        (NSApp.delegate as? AppDelegate)?.uploadImage(save.image)
-        autoSaveToHistoryIfNeeded(save)
-        #endif
-    }
-
     func overlayViewDidRequestShare(anchorView: NSView?) {
         guard let save = captureHistorySave(), let imageData = ImageEncoder.encode(save.image) else { return }
         let tempURL = TmpScratchDirectory.makeURL(filename: FilenameFormatter.defaultImageFilename())
@@ -845,16 +836,12 @@ extension DetachedEditorWindowController: OverlayViewDelegate {
         }
     }
 
-    func overlayViewDidRequestEnterRecordingMode() {}
-    func overlayViewDidRequestStartRecording(rect: NSRect) {}
-    func overlayViewDidRequestStopRecording() {}
     func overlayViewDidRequestDetach() {}
     func overlayViewDidRequestScrollCapture(rect: NSRect) {}
     func overlayViewDidRequestStopScrollCapture() {}
     func overlayViewDidRequestCancelScrollCapture() {}
     func overlayViewDidRequestToggleAutoScroll() {}
     func overlayViewDidRequestAccessibilityPermission() {}
-    func overlayViewDidRequestInputMonitoringPermission() {}
     func overlayViewDidChangeSnapMode() {}  // Not applicable in editor mode
 
     func overlayViewDidRequestAddCapture() {
@@ -960,15 +947,11 @@ private class AddCaptureOverlayHandler: NSObject, OverlayWindowControllerDelegat
         onCapture?(image)
     }
     func overlayDidRequestOCR(_ controller: OverlayWindowController, result: OCRScanResult, image: NSImage?) {}
-    func overlayDidRequestUpload(_ controller: OverlayWindowController, image: NSImage, annotationData: CaptureAnnotationData?) {}
-    func overlayDidRequestStartRecording(_ controller: OverlayWindowController, rect: NSRect, screen: NSScreen) {}
-    func overlayDidRequestStopRecording(_ controller: OverlayWindowController) {}
     func overlayDidRequestScrollCapture(_ controller: OverlayWindowController, rect: NSRect, screen: NSScreen) {}
     func overlayDidRequestStopScrollCapture(_ controller: OverlayWindowController) {}
     func overlayDidRequestCancelScrollCapture(_ controller: OverlayWindowController) {}
     func overlayDidRequestToggleAutoScroll(_ controller: OverlayWindowController) {}
     func overlayDidRequestAccessibilityPermission(_ controller: OverlayWindowController) {}
-    func overlayDidRequestInputMonitoringPermission(_ controller: OverlayWindowController) {}
     func overlayDidBeginSelection(_ controller: OverlayWindowController) {
         // Clear selections on other overlays
         for other in overlayControllers where other !== controller {

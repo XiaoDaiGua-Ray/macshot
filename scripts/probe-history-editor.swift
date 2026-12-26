@@ -8,7 +8,7 @@ func historyProbeDirectory() -> URL {
 }
 
 /// Installed as main.swift only in the launcher's private source copy.
-/// No capture permissions, hotkeys, uploads, or the real AppDelegate startup.
+/// No capture permissions, hotkeys, or the real AppDelegate startup.
 @MainActor
 final class HistoryEditorProbeDelegate: NSObject, NSApplicationDelegate {
     private var controls: NSWindow?

@@ -158,16 +158,10 @@ jobs:
           expected_bundle_id = "com.sw33tlie.macshot.offline"
           expected_feed_url = "https://raw.githubusercontent.com/sw33tLie/macshot/main/appcast-offline.xml"
           plist["SUFeedURL"] = expected_feed_url
-          plist["CFBundleURLTypes"] = [
-              item for item in plist.get("CFBundleURLTypes", [])
-              if item.get("CFBundleURLName") != "Google OAuth"
-          ]
           if plist.get("CFBundleIdentifier") != expected_bundle_id:
               raise SystemExit(f"Offline bundle id mismatch: {plist.get('CFBundleIdentifier')}")
           if plist.get("SUFeedURL") != expected_feed_url:
               raise SystemExit(f"Offline Sparkle feed mismatch: {plist.get('SUFeedURL')}")
-          if any(item.get("CFBundleURLName") == "Google OAuth" for item in plist.get("CFBundleURLTypes", [])):
-              raise SystemExit("Offline build still contains Google OAuth URL scheme")
           plist_path.write_bytes(plistlib.dumps(plist))
           PYEOF
 
@@ -681,7 +675,7 @@ jobs:
 
             url "https://github.com/sw33tLie/macshot/releases/download/v#{version}/MacShot-Offline.dmg"
             name "macshot Offline"
-            desc "Native screenshot tool without upload integrations"
+            desc "Native screenshot tool inspired by Flameshot"
             homepage "https://github.com/sw33tLie/macshot"
 
             livecheck do

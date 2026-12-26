@@ -24,24 +24,14 @@ enum ToolbarButtonAction {
     case moveSelection
     case adjustSelection
     case delayCapture
-    case upload
     case share
     case removeBackground
     case invertColors
     case loupe
     case translate
-    case record  // enters recording mode (shows recording toolbar)
-    case startRecord  // actually starts recording
-    case stopRecord
-    case mouseHighlight
-    case systemAudio
-    case micAudio
     case detach
     case scrollCapture
     case addCapture  // editor only: capture a new region and append to the canvas
-    case showKeystrokes
-    case webcam
-    case recordSettings  // recording mode: open format/FPS/when-done popover
     case effects  // image effects (CIFilter adjustments + presets)
 }
 
@@ -56,10 +46,8 @@ struct ToolbarButton {
     var hasContextMenu: Bool = false  // draw small corner triangle to indicate right-click options
 }
 
-enum ToolbarCustomAction: Int {
-    #if !OFFLINE
-    case upload = 1001
-    #endif
+// Raw values are stored in preferences. Keep gaps for retired actions.
+enum ToolbarCustomAction: Int, CaseIterable {
     case pin = 1002
     case ocr = 1003
     case beautify = 1004
@@ -67,35 +55,17 @@ enum ToolbarCustomAction: Int {
     case autoRedact = 1006
     case reserved1007 = 1007
     case translate = 1008
-    case record = 1009
     case scrollCapture = 1010
     case invertColors = 1011
     case share = 1012
     case effects = 1013
-
-    static var allKnownActions: [ToolbarCustomAction] {
-        var actions: [ToolbarCustomAction] = []
-        #if !OFFLINE
-        actions.append(.upload)
-        #endif
-        actions.append(contentsOf: [
-            .pin, .ocr, .beautify, .removeBackground, .autoRedact, .reserved1007,
-            .translate, .record, .scrollCapture, .invertColors, .share, .effects,
-        ])
-        return actions
-    }
 
     static var bottomToolbarActions: [ToolbarCustomAction] {
         [.invertColors, .effects, .beautify, .removeBackground]
     }
 
     static var rightToolbarActions: [ToolbarCustomAction] {
-        var actions: [ToolbarCustomAction] = [.share]
-        #if !OFFLINE
-        actions.append(.upload)
-        #endif
-        actions.append(contentsOf: [.pin, .ocr, .translate, .scrollCapture, .record])
-        return actions
+        [.share, .pin, .ocr, .translate, .scrollCapture]
     }
 
     static var bottomSettingsActions: [ToolbarCustomAction] {
@@ -103,19 +73,11 @@ enum ToolbarCustomAction: Int {
     }
 
     static var rightSettingsActions: [ToolbarCustomAction] {
-        var actions: [ToolbarCustomAction] = []
-        #if !OFFLINE
-        actions.append(.upload)
-        #endif
-        actions.append(contentsOf: [.pin, .ocr, .autoRedact, .translate, .record, .scrollCapture, .share])
-        return actions
+        [.pin, .ocr, .autoRedact, .translate, .scrollCapture, .share]
     }
 
     var settingsLabel: String {
         switch self {
-        #if !OFFLINE
-        case .upload: return L("Upload")
-        #endif
         case .pin: return L("Pin (floating window)")
         case .ocr: return L("OCR & QR")
         case .beautify: return L("Beautify")
@@ -123,7 +85,6 @@ enum ToolbarCustomAction: Int {
         case .autoRedact: return L("Auto-Redact sensitive data")
         case .reserved1007: return ""
         case .translate: return L("Translate")
-        case .record: return L("Record screen")
         case .scrollCapture: return L("Scroll Capture")
         case .invertColors: return L("Invert Colors")
         case .share: return L("Share")
@@ -135,16 +96,9 @@ enum ToolbarCustomAction: Int {
         beautifyEnabled: Bool = false,
         translateEnabled: Bool = false,
         effectsActive: Bool = false,
-        isRecording: Bool = false,
         isEditorMode: Bool = false
     ) -> ToolbarButton? {
         switch self {
-        #if !OFFLINE
-        case .upload:
-            var button = ToolbarButton(action: .upload, sfSymbol: "icloud.and.arrow.up", tooltip: L("Upload"))
-            button.hasContextMenu = true
-            return button
-        #endif
         case .pin:
             return ToolbarButton(action: .pin, sfSymbol: "pin.fill", tooltip: L("Pin"))
         case .ocr:
@@ -173,13 +127,8 @@ enum ToolbarCustomAction: Int {
             button.isSelected = translateEnabled
             button.hasContextMenu = true
             return button
-        case .record:
-            guard !isEditorMode else { return nil }
-            var button = ToolbarButton(action: .record, sfSymbol: "video.fill", tooltip: L("Record"))
-            button.tintColor = ToolbarLayout.iconColor
-            return button
         case .scrollCapture:
-            guard !isRecording && !isEditorMode else { return nil }
+            guard !isEditorMode else { return nil }
             return ToolbarButton(action: .scrollCapture, sfSymbol: "scroll", tooltip: L("Scroll Capture"))
         case .invertColors:
             return ToolbarButton(
@@ -204,7 +153,7 @@ enum ToolbarActionPreferences {
     static let knownDefaultsKey = "knownActionTags"
 
     static var allKnownRawValues: [Int] {
-        ToolbarCustomAction.allKnownActions.map(\.rawValue)
+        ToolbarCustomAction.allCases.map(\.rawValue)
     }
 
     static var defaultEnabledRawValues: [Int] {
@@ -403,12 +352,9 @@ class ToolbarLayout {
     // Bottom toolbar items (drawing tools + colors + undo/redo + processing actions)
     static func bottomButtons(
         selectedTool: AnnotationTool?, selectedColor: NSColor, beautifyEnabled: Bool = false,
-        beautifyStyleIndex: Int = 0, hasAnnotations: Bool = false, isRecording: Bool = false,
+        beautifyStyleIndex: Int = 0, hasAnnotations: Bool = false,
         effectsActive: Bool = false
     ) -> [ToolbarButton] {
-        // Hide the bottom bar entirely while recording
-        if isRecording { return [] }
-
         var buttons: [ToolbarButton] = []
 
         // Get enabled tools from UserDefaults — migrate: only add tools that are brand-new.
@@ -489,8 +435,7 @@ class ToolbarLayout {
             guard ToolbarActionPreferences.isEnabled(action, in: enabledActions) else { continue }
             if let button = action.makeToolbarButton(
                 beautifyEnabled: beautifyEnabled,
-                effectsActive: effectsActive,
-                isRecording: isRecording
+                effectsActive: effectsActive
             ) {
                 buttons.append(button)
             }
@@ -502,76 +447,10 @@ class ToolbarLayout {
     // Right toolbar items (output actions + cancel + delay)
     static func rightButtons(
         beautifyEnabled: Bool = false, beautifyStyleIndex: Int = 0, hasAnnotations: Bool = false,
-        translateEnabled: Bool = false, isRecording: Bool = false,
+        translateEnabled: Bool = false,
         isEditorMode: Bool = false
     ) -> [ToolbarButton] {
         var buttons: [ToolbarButton] = []
-
-        // Recording setup mode — show start button + toggles, then return early
-        if isRecording {
-            var startBtn = ToolbarButton(
-                action: .startRecord, sfSymbol: "record.circle", tooltip: L("Start Recording"))
-            startBtn.tintColor = .systemRed
-            buttons.append(startBtn)
-
-            // Stop/cancel button to exit recording mode without starting
-            buttons.append(
-                ToolbarButton(action: .stopRecord, sfSymbol: "xmark", tooltip: L("Cancel Recording")))
-
-            let mouseHighlightOn = UserDefaults.standard.bool(forKey: "recordMouseHighlight")
-            var mouseBtn = ToolbarButton(
-                action: .mouseHighlight, sfSymbol: "cursorarrow.click.2", tooltip: L("Highlight Mouse Clicks"))
-            mouseBtn.isSelected = mouseHighlightOn
-            buttons.append(mouseBtn)
-
-            let keystrokesOn = UserDefaults.standard.bool(forKey: "recordKeystroke")
-            var keystrokeBtn = ToolbarButton(
-                action: .showKeystrokes, sfSymbol: "keyboard", tooltip: L("Show Keystrokes"))
-            keystrokeBtn.isSelected = keystrokesOn
-            keystrokeBtn.hasContextMenu = true
-            buttons.append(keystrokeBtn)
-
-            let audioOn = UserDefaults.standard.bool(forKey: "recordSystemAudio")
-            var audioBtn = ToolbarButton(
-                action: .systemAudio, sfSymbol: audioOn ? "speaker.wave.2.fill" : "speaker.slash",
-                tooltip: L("Record System Audio"))
-            audioBtn.isSelected = audioOn
-            buttons.append(audioBtn)
-
-            let micOn = UserDefaults.standard.bool(forKey: "recordMicAudio")
-            var micBtn = ToolbarButton(
-                action: .micAudio, sfSymbol: micOn ? "mic.fill" : "mic.slash", tooltip: L("Record Microphone"))
-            micBtn.isSelected = micOn
-            micBtn.hasContextMenu = true
-            buttons.append(micBtn)
-
-            let webcamOn = UserDefaults.standard.bool(forKey: "recordWebcam")
-            let webcamSymbol: String = {
-                if #available(macOS 14.0, *) {
-                    return webcamOn ? "web.camera.fill" : "web.camera"
-                }
-                return webcamOn ? "camera.fill" : "camera"
-            }()
-            var webcamBtn = ToolbarButton(
-                action: .webcam, sfSymbol: webcamSymbol, tooltip: L("Webcam Overlay"))
-            webcamBtn.isSelected = webcamOn
-            webcamBtn.hasContextMenu = true
-            buttons.append(webcamBtn)
-
-            // Recording settings gear
-            buttons.append(
-                ToolbarButton(
-                    action: .recordSettings, sfSymbol: "gearshape",
-                    tooltip: L("Recording Settings")))
-
-            // Allow moving the selection before starting
-            buttons.append(
-                ToolbarButton(
-                    action: .moveSelection, sfSymbol: "arrow.up.and.down.and.arrow.left.and.right",
-                    tooltip: L("Move Selection")))
-
-            return buttons
-        }
 
         let enabledActions = ToolbarActionPreferences.enabledRawValuesAfterMigration()
 
@@ -610,7 +489,6 @@ class ToolbarLayout {
             guard ToolbarActionPreferences.isEnabled(action, in: enabledActions) else { continue }
             if let button = action.makeToolbarButton(
                 translateEnabled: translateEnabled,
-                isRecording: isRecording,
                 isEditorMode: isEditorMode
             ) {
                 buttons.append(button)

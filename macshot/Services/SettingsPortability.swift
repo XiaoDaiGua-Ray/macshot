@@ -50,7 +50,6 @@ enum SettingsPortability {
     static let excludedKeys: Set<String> = [
         // Save directories: paths + security-scoped bookmarks are machine-specific.
         "saveDirectory", "saveDirectoryBookmark",
-        "recordingSaveDirectory", "recordingSaveDirectoryBookmark",
         // Selection geometry / last-used resolution: tied to this machine's displays.
         "lastSelectionRect", "lastSelectionScreenFrame",
         "preSelectionResolutionPresetKind", "preSelectionResolutionPresetAspect",
@@ -62,9 +61,15 @@ enum SettingsPortability {
         "knownToolRawValues", "knownActionTags",
         "suppressMoveToApplications", "useWindowTitleInFilename",
         RelaunchHandoff.pidKey, RelaunchHandoff.dateKey,
-        // Account PII / history that isn't credential-named but shouldn't leave the machine.
-        "gdriveUserEmail",
-        "imgbbUploads",   // uploaded image links + delete URLs
+        // Preferences left by older builds, including disabled flags for retired hotkey slots.
+        "hideRecordingHUD", "keystrokeShowAll", "gifExportFPS", "lastExportQuality", "lastExportScale",
+        "hotkeyDisabled_3", "hotkeyDisabled_4", "hotkeyDisabled_13",
+    ]
+
+    /// Old installs and backup files can still contain account details, private links
+    /// and obsolete preferences. Ignore them in both directions without erasing local data.
+    private static let retiredPrefixes = [
+        "gdrive", "googleDrive", "imgbb", "upload", "record", "hotkeyRecord", "webcam", "video",
     ]
 
     /// Prefixes of OS/framework key families macOS injects into every app's domain. Stable —
@@ -118,6 +123,7 @@ enum SettingsPortability {
     static func isPortable(_ key: String) -> Bool {
         // Machine-specific / migration macshot keys that would otherwise pass the shape rule.
         if excludedKeys.contains(key) { return false }
+        if retiredPrefixes.contains(where: { key.hasPrefix($0) }) { return false }
         // Secrets (fails closed) — checked before the allow-list so a secret can't be forced in.
         if looksSecret(key) { return false }
         // Explicitly-allowed macshot keys that don't match the lowercase shape rule.
@@ -133,6 +139,17 @@ enum SettingsPortability {
     /// state ("replace portable" semantics).
     static func portableKeysPresentInDefaults() -> [String] {
         UserDefaults.standard.dictionaryRepresentation().keys.filter(isPortable)
+    }
+
+    /// Preserve the user's active choices when an older set includes retired action IDs.
+    private static func portableValue(_ value: Any, for key: String) -> Any {
+        if key == ToolShortcutManager.defaultsKey, let shortcuts = value as? [String: String] {
+            return shortcuts.filter { ToolShortcutManager.Action(rawValue: $0.key) != nil }
+        }
+        if key == ToolbarActionPreferences.enabledDefaultsKey, let actions = value as? [Int] {
+            return actions.filter { ToolbarCustomAction(rawValue: $0) != nil }
+        }
+        return value
     }
 
     // MARK: - JSON value coding
@@ -194,7 +211,7 @@ enum SettingsPortability {
         var skipped: [String] = []
 
         for (key, value) in all where isPortable(key) {
-            if let encoded = jsonEncode(value, key: key, skipped: &skipped) {
+            if let encoded = jsonEncode(portableValue(value, for: key), key: key, skipped: &skipped) {
                 settings[key] = encoded
             }
         }
@@ -258,7 +275,7 @@ enum SettingsPortability {
         var skipped: [String] = []
         for (key, jsonValue) in settings {
             guard isPortable(key) else { skipped.append(key); continue }
-            toWrite[key] = jsonDecode(jsonValue)
+            toWrite[key] = portableValue(jsonDecode(jsonValue), for: key)
         }
 
         let defaults = UserDefaults.standard

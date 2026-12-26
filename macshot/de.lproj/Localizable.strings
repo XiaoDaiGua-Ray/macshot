@@ -11,7 +11,7 @@
  * Keys use the English text. Values should be the translation.
  * Format strings use %@ for strings, %d for integers.
  * Keep keyboard shortcuts (like ⌘C) untranslated.
- * Keep brand names (macshot, Google Drive, imgbb, S3) untranslated.
+ * Keep the name macshot untranslated.
  */
 
 /* Menu Bar */
@@ -26,8 +26,6 @@
 "Capture Delay" = "Aufnahmeverzögerung";
 "None" = "Keine";
 "%d seconds" = "%d Sekunden";
-"Record Area" = "Bereich aufzeichnen";
-"Record Screen" = "Bildschirm aufzeichnen";
 "Recent Captures" = "Letzte Aufnahmen";
 "Show History Panel" = "Verlaufspanel anzeigen";
 "Open Image..." = "Bild öffnen ...";
@@ -129,7 +127,6 @@
 "Text & QR Recognition" = "Text- & QR-Erkennung";
 "QR Code" = "QR-Code";
 "QR Codes" = "QR-Codes";
-"Upload" = "Hochladen";
 "Share" = "Teilen";
 "Open With" = "Öffnen mit";
 "Open Link" = "Link öffnen";
@@ -143,19 +140,9 @@
 "Adjust" = "Anpassen";
 "Adjust (Image Effects)" = "Anpassen (Bildeffekte)";
 "Invert Colors" = "Farben umkehren";
-"Record" = "Aufzeichnen";
-"Record screen" = "Bildschirm aufzeichnen";
 "Translate" = "Übersetzen";
 "Auto-Redact sensitive data" = "Sensible Daten automatisch schwärzen";
 "Move Selection" = "Auswahl verschieben";
-
-/* Toolbar - Recording */
-"Start Recording" = "Aufzeichnung starten";
-"Cancel Recording" = "Aufzeichnung abbrechen";
-"Highlight Mouse Clicks" = "Mausklicks hervorheben";
-"Record System Audio" = "Systemaudio aufzeichnen";
-"Record Microphone" = "Mikrofon aufzeichnen";
-"Recording Settings" = "Aufzeichnungseinstellungen";
 
 /* Tool Options */
 "Size" = "Größe";
@@ -175,7 +162,6 @@
 "PII" = "PII";
 "Faces" = "Gesichter";
 "People" = "Personen";
-"Confirm before upload" = "Vor dem Hochladen bestätigen";
 "Flip" = "Spiegeln";
 "Smooth" = "Glätten";
 "Refined" = "Verfeinert";
@@ -187,7 +173,6 @@
 "Hold 1 auto-vertical  ·  Hold 2 auto-horizontal" = "1 halten: auto-vertikal  ·  2 halten: auto-horizontal";
 "Limit to selection" = "Auf Auswahl begrenzen";
 "Effect" = "Effekt";
-"Font" = "Schrift";
 "System" = "System";
 
 /* Overlay / Canvas */
@@ -213,21 +198,14 @@
 "Drag to reposition" = "Ziehen zum Neupositionieren";
 
 /* Overlay - Popovers */
-"Format:" = "Format:";
-"FPS:" = "FPS:";
-"When done:" = "Danach:";
-"Open editor" = "Editor öffnen";
-"Show in Finder" = "Im Finder anzeigen";
 "Copy to clipboard" = "In Zwischenablage kopieren";
 
 /* Preferences - General */
 "macshot Preferences" = "macshot Einstellungen";
 "General" = "Allgemein";
 "Tools" = "Werkzeuge";
-"Recording" = "Aufzeichnung";
 "About" = "Über";
 "Shortcuts" = "Kurzbefehle";
-"Uploads" = "Uploads";
 "Language" = "Sprache";
 "Language:" = "Sprache:";
 "Restart the app to fully apply the new language." = "Starten Sie die App neu, um die neue Sprache vollständig zu übernehmen.";
@@ -321,14 +299,9 @@
 "Right Toolbar Actions" = "Aktionen der rechten Leiste";
 "Hidden actions are removed from the right toolbar." = "Ausgeblendete Aktionen werden aus der rechten Leiste entfernt.";
 
-/* Preferences - Recording */
-"Frame rate:" = "Bildrate:";
-"After recording:" = "Nach der Aufzeichnung:";
-"Save recording to:" = "Aufzeichnung sichern in:";
-"Clear" = "Leeren";
+/* Preferences - Scroll Capture */
 "Max height:" = "Max. Höhe:";
 "px (0 = unlimited)" = "px (0 = unbegrenzt)";
-"Behavior" = "Verhalten";
 "Auto-scroll (sends synthetic scroll events)" = "Automatisches Scrollen (sendet synthetische Scroll-Ereignisse)";
 "Detect fixed/sticky headers" = "Fixierte/klebende Kopfzeilen erkennen";
 "Scroll speed:" = "Scrollgeschwindigkeit:";
@@ -336,61 +309,13 @@
 "Medium" = "Mittel";
 "Fast" = "Schnell";
 "Very fast" = "Sehr schnell";
-"5 fps" = "5 fps";
-"10 fps" = "10 fps";
-"15 fps" = "15 fps";
-"24 fps" = "24 fps";
-"30 fps" = "30 fps";
-"60 fps" = "60 fps";
-"120 fps" = "120 fps";
-"MP4 (H.264)" = "MP4 (H.264)";
-"GIF" = "GIF";
-
-/* Preferences - Upload */
-"Upload Service" = "Upload-Dienst";
-"Upload Provider" = "Upload-Anbieter";
-"Provider:" = "Anbieter:";
-"Google Drive" = "Google Drive";
-"Google Drive (images + videos)" = "Google Drive (Bilder + Videos)";
-"imgbb (images only)" = "imgbb (nur Bilder)";
-"S3-Compatible (images + videos)" = "S3-kompatibel (Bilder + Videos)";
-"S3-Compatible Storage" = "S3-kompatibler Speicher";
-"Sign In with Google" = "Mit Google anmelden";
-"Sign Out" = "Abmelden";
-"Signed in" = "Angemeldet";
-"Not signed in" = "Nicht angemeldet";
-"Account:" = "Konto:";
-"Folder:" = "Ordner:";
-"Test Connection" = "Verbindung testen";
-"Fill in endpoint, bucket, and credentials first" = "Geben Sie zuerst Endpunkt, Bucket und Anmeldedaten ein";
-"Testing..." = "Teste ...";
-"Connection successful!" = "Verbindung erfolgreich!";
-"Leave empty to use default" = "Leer lassen für Standardwert";
-"Endpoint:" = "Endpunkt:";
-"Region:" = "Region:";
-"Bucket:" = "Bucket:";
-"Access Key:" = "Zugriffsschlüssel:";
-"Secret Key:" = "Geheimer Schlüssel:";
-"Public URL:" = "Öffentliche URL:";
-"Path Prefix:" = "Pfad-Präfix:";
-"Make uploads publicly readable" = "Uploads öffentlich lesbar machen";
-"Sends the public-read ACL so uploaded files are viewable by anyone with the link. Needed for AWS S3, DigitalOcean Spaces, MinIO and Backblaze B2, which store objects privately by default. Leave off for Cloudflare R2, which has no ACLs and rejects the header." = "Sendet die public-read ACL, sodass hochgeladene Dateien für jeden mit dem Link sichtbar sind. Erforderlich für AWS S3, DigitalOcean Spaces, MinIO und Backblaze B2, die Objekte standardmäßig privat speichern. Für Cloudflare R2 deaktiviert lassen, da dort keine ACLs unterstützt werden und der Header abgelehnt wird.";
-"API key:" = "API-Schlüssel:";
-"Upload History" = "Upload-Verlauf";
-"No uploads yet." = "Noch keine Uploads.";
-"Base URL for public access. If empty, the S3 endpoint URL is used (may not be publicly accessible)." = "Basis-URL für öffentlichen Zugriff. Wenn leer, wird die S3-Endpunkt-URL verwendet (möglicherweise nicht öffentlich zugänglich).";
-"A shared key is included. Get your own free key at imgbb.com/api if you hit rate limits. Images only (no video support)." = "Ein gemeinsamer Schlüssel ist enthalten, holen Sie sich einen eigenen kostenlosen Schlüssel auf imgbb.com/api, falls Sie Ratenlimits erreichen. Nur Bilder (keine Videounterstützung).";
-"Works with AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2, and other S3-compatible services. Supports images and videos." = "Funktioniert mit AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2 und anderen S3-kompatiblen Diensten. Unterstützt Bilder und Videos.";
-"Configure S3 in Preferences" = "S3 in den Einstellungen konfigurieren";
-"Sign in to Google Drive in Preferences" = "In den Einstellungen bei Google Drive anmelden";
-"Video upload requires Google Drive or S3" = "Video-Upload erfordert Google Drive oder S3";
 
 /* Preferences - About */
 "macshot" = "macshot";
 "Version %@ (%@)" = "Version %@ (%@)";
 "Made by" = "Entwickelt von";
 "Licensed under the GPLv3" = "Lizenziert unter der GPLv3";
-"A free, open-source screenshot & screen recording tool for macOS.\nFully native, built with Swift and AppKit." = "Ein kostenloses Open-Source-Werkzeug für Screenshots und Bildschirmaufzeichnung unter macOS.\nVollständig nativ, entwickelt mit Swift und AppKit.";
+"A free, open-source screenshot tool for macOS.\nFully native, built with Swift and AppKit." = "Ein kostenloses Open-Source-Werkzeug für Screenshots unter macOS.\nVollständig nativ, entwickelt mit Swift und AppKit.";
 
 /* Alerts */
 "No Image on Clipboard" = "Kein Bild in der Zwischenablage";
@@ -403,12 +328,6 @@
 "macshot needs Accessibility permission for scroll capture. Please grant access in System Settings, then try again." = "macshot benötigt die Bedienungshilfen-Berechtigung für Scroll-Aufnahmen. Bitte gewähren Sie den Zugriff in den Systemeinstellungen und versuchen Sie es erneut.";
 "Open Settings" = "Einstellungen öffnen";
 "Cancel" = "Abbrechen";
-"Microphone Access Required" = "Mikrofonzugriff erforderlich";
-"macshot needs microphone permission to record voice audio. Open System Settings to grant access." = "macshot benötigt die Mikrofonberechtigung zur Sprachaufzeichnung. Öffnen Sie die Systemeinstellungen, um den Zugriff zu gewähren.";
-"Upload to Google Drive?" = "Auf Google Drive hochladen?";
-"Upload to S3?" = "Auf S3 hochladen?";
-"Upload to imgbb.com?" = "Auf imgbb.com hochladen?";
-"Your screenshot will be uploaded." = "Ihr Screenshot wird hochgeladen.";
 
 /* Permission Onboarding */
 "Welcome to macshot" = "Willkommen bei macshot";
@@ -436,35 +355,12 @@
 "Translation" = "Übersetzung";
 "(No text detected in the selected area)" = "(Kein Text im ausgewählten Bereich erkannt)";
 
-/* Upload Toast */
-"URL copied to the clipboard" = "URL in die Zwischenablage kopiert";
-"Uploading... %d%%" = "Hochladen … %d%%";
-"Upload failed: %@" = "Hochladen fehlgeschlagen: %@";
-"Uploaded! Link copied." = "Hochgeladen! Link kopiert.";
-"Uploading to %@... %d%%" = "Hochladen auf %@ … %d%%";
-"Open" = "Öffnen";
-
-/* Recording Toast */
-"Recording saved" = "Aufzeichnung gesichert";
-"%@ • Recording saved" = "%@ · Aufzeichnung gesichert";
-"Recording failed: %@" = "Aufzeichnung fehlgeschlagen: %@";
 "Copy Path" = "Pfad kopieren";
-"Path copied!" = "Pfad kopiert!";
 
-/* Video Editor */
-"macshot Video Editor" = "macshot Video-Editor";
-"%@ selected" = "%@ ausgewählt";
-"Exporting..." = "Exportieren …";
 "Export failed" = "Export fehlgeschlagen";
-"Saved to %@" = "Gesichert in %@";
-"Save failed" = "Sichern fehlgeschlagen";
-
-/* Barcode Detector */
-/* "Open" and "Copy" are shared with other sections */
 
 /* Save Panel */
 "Save As..." = "Sichern unter …";
-"Save Recording" = "Aufzeichnung sichern";
 "Choose a folder" = "Ordner auswählen";
 "Save All to Folder…" = "Alle in Ordner sichern …";
 "Could not encode the screenshot." = "Der Screenshot konnte nicht codiert werden.";
@@ -509,48 +405,12 @@
 /* Hotkey Labels */
 "History" = "Verlauf";
 
-/* Preferences - Shortcuts note */
-"Click \"Record\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "Klicken Sie auf \"Aufzeichnen\" und drücken Sie eine Tastenkombination mit mindestens einem Modifikator (⌘, ⌥, ⌃, ⇧), um einen Kurzbefehl festzulegen.";
-
-/* Recording — GIF Processing */
-"Processing GIF…" = "GIF wird verarbeitet …";
-
-/* Recording — Input Monitoring Permission */
-"Input Monitoring Required" = "Eingabeüberwachung erforderlich";
-"macshot needs Input Monitoring permission to highlight mouse clicks or show keystrokes during recording. Please grant access in System Settings, then try again." = "macshot benötigt die Berechtigung zur Eingabeüberwachung, um Mausklicks hervorzuheben oder Tastenanschläge während der Aufnahme anzuzeigen. Erlaube den Zugriff in den Systemeinstellungen und versuche es erneut.";
 "macshot needs Accessibility permission to snap to individual interface elements. Please grant access in System Settings, then try again." = "macshot benötigt die Bedienungshilfen-Berechtigung, um an einzelnen Oberflächenelementen einzurasten. Bitte gewähren Sie den Zugriff in den Systemeinstellungen und versuchen Sie es erneut.";
 
-/* Recording — Keystroke Overlay */
-"Show Keystrokes" = "Tastenanschläge anzeigen";
-"Shortcuts Only" = "Nur Kurzbefehle";
-"All Keystrokes" = "Alle Tastenanschläge";
-
-/* Recording — Settings Popover */
-"Delay:" = "Verzögerung:";
-
-/* Video Editor */
-"Copied to clipboard!" = "In die Zwischenablage kopiert!";
-
-/* Webcam Overlay */
-"Webcam Overlay" = "Webcam-Einblendung";
-"Camera Access Required" = "Kamerazugriff erforderlich";
-"macshot needs camera permission for the webcam overlay. Open System Settings to grant access." = "macshot benötigt die Kameraberechtigung für die Webcam-Einblendung. Öffnen Sie die Systemeinstellungen, um den Zugriff zu gewähren.";
-"Webcam" = "Webcam";
 "Bottom Right" = "Unten rechts";
 "Bottom Left" = "Unten links";
 "Top Right" = "Oben rechts";
 "Top Left" = "Oben links";
-"Small" = "Klein";
-"Large" = "Groß";
-"Webcam Size Small" = "Klein";
-"Webcam Size Medium" = "Mittel";
-"Webcam Size Large" = "Groß";
-"Webcam Size Extra Large" = "Sehr groß";
-"Circle" = "Kreis";
-"Rounded Rectangle" = "Abgerundetes Rechteck";
-"Cam pos:" = "Kam.-Pos.:";
-"Cam size:" = "Kam.-Größe:";
-"Cam shape:" = "Kam.-Form:";
 
 /* New strings */
 "Settings" = "Einstellungen";
@@ -559,9 +419,6 @@
 "Also open in Editor" = "Auch im Editor öffnen";
 "Open in Editor right after selection" = "Direkt nach der Auswahl im Editor öffnen";
 "Close editor after copying" = "Editor nach dem Kopieren schließen";
-"Hide controls" = "Steuerung ausblenden";
-"Hide recording controls" = "Aufzeichnungssteuerung ausblenden";
-"Stop recording from the menu bar icon instead." = "Aufzeichnung stattdessen über das Menüleistensymbol beenden.";
 "Pixelate" = "Verpixeln";
 "Blur" = "Weichzeichnen";
 "Solid" = "Vollton";
@@ -573,12 +430,6 @@
 "Press..." = "Drücken ...";
 "Reset to default" = "Auf Standard zurücksetzen";
 "Press a single key to assign it as the shortcut for that tool. These work when the overlay or editor is active." = "Drücken Sie eine einzelne Taste, um sie als Kurzbefehl für dieses Werkzeug zuzuweisen. Diese funktionieren, wenn das Overlay oder der Editor aktiv ist.";
-"Keep Separate" = "Getrennt lassen";
-"Merge Audio" = "Audio zusammenführen";
-"Audio Tracks" = "Audiospuren";
-"Adjust volume for each audio track:" = "Lautstärke für jede Audiospur anpassen:";
-"Microphone:" = "Mikrofon:";
-"System audio:" = "Systemaudio:";
 "Loupe" = "Lupe";
 "Stamp" = "Stempel";
 "Unlimited" = "Unbegrenzt";
@@ -586,22 +437,12 @@
 "Your annotations will be lost if you close without saving." = "Ihre Anmerkungen gehen verloren, wenn Sie ohne Sichern schließen.";
 "Save & Close" = "Sichern & Schließen";
 "Discard" = "Verwerfen";
-"Stop Recording" = "Aufzeichnung beenden";
-"Pause" = "Pause";
-"Resume" = "Fortsetzen";
 "Engine:" = "Engine:";
 "Google Translate" = "Google Translate";
 "Apple (on-device)" = "Apple (auf dem Gerät)";
 "Apple translation is faster and works offline. Google Translate supports more languages." = "Apple-Übersetzung ist schneller und funktioniert offline. Google Translate unterstützt mehr Sprachen.";
 "Download language packs in System Settings…" = "Sprachpakete in den Systemeinstellungen laden …";
-"Configure S3 in Settings" = "S3 in den Einstellungen konfigurieren";
-"Sign in to Google Drive in Settings" = "In den Einstellungen bei Google Drive anmelden";
-"Offline build: upload and cloud storage integrations are removed. Update checks may still connect to MacShot's update server. Screenshots and recordings stay local unless you share or save them yourself." = "Offline-Build: Upload- und Cloud-Speicher-Integrationen sind entfernt. Updateprüfungen können weiterhin eine Verbindung zum Updateserver von MacShot herstellen. Screenshots und Aufnahmen bleiben lokal, sofern du sie nicht selbst teilst oder speicherst.";
-"Position:" = "Position:";
-"Size:" = "Größe:";
-"Shape:" = "Form:";
 
-"Same as screenshots" = "Wie Screenshots";
 "  Preview size:" = "  Vorschaugröße:";
 "Fit image in preview (letterbox)" = "Bild in Vorschau einpassen (Letterbox)";
 "(0 = off)" = "(0 = aus)";
@@ -609,7 +450,6 @@
 "Clear History?" = "Verlauf löschen?";
 "This will permanently delete all screenshots from history." = "Dadurch werden alle Screenshots dauerhaft aus dem Verlauf gelöscht.";
 "Click \"Set\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "Klicke auf \"Festlegen\" und drücke eine Tastenkombination mit mindestens einem Sonderzeichen (⌘, ⌥, ⌃, ⇧), um ein Kürzel festzulegen.";
-"Files are uploaded to this folder in your Google Drive. Leave empty to use \"macshot\". macshot can only use folders it created itself, so a folder you made in Drive with the same name won't be reused. A new one is created instead. Everything stays private and nothing is shared publicly." = "Dateien werden in diesen Ordner in deinem Google Drive hochgeladen. Leer lassen, um \"macshot\" zu verwenden. macshot kann nur Ordner verwenden, die es selbst erstellt hat. Ein von dir in Drive angelegter Ordner mit demselben Namen wird daher nicht wiederverwendet, stattdessen wird ein neuer erstellt. Alles bleibt privat, nichts wird öffentlich geteilt.";
 
 "Pressure" = "Druck";
 
@@ -622,51 +462,10 @@
 "Units" = "Einheiten";
 "Keep ratio for next captures" = "Verhältnis für nächste Aufnahmen beibehalten";
 
-/* Added for v4.1.0-beta.3 — video editor, effects, open-video, shortcuts help */
-"Open Video..." = "Video öffnen ...";
-"Choose a video to open in macshot editor" = "Video auswählen, um es im macshot-Editor zu öffnen";
-"Click to add effects" = "Klicken, um Effekte hinzuzufügen";
-"Add Zoom" = "Zoom hinzufügen";
-"Add Censor" = "Zensur hinzufügen";
-"Add Cut" = "Schnitt hinzufügen";
-"Add Speed" = "Geschwindigkeit hinzufügen";
-"Add Freeze" = "Standbild hinzufügen";
-"Add Text" = "Text hinzufügen";
-"Delete Zoom" = "Zoom löschen";
-"Delete Censor" = "Zensur löschen";
-"Delete Cut" = "Schnitt löschen";
-"Delete Speed" = "Geschwindigkeit löschen";
-"Delete Freeze" = "Standbild löschen";
-"Delete Text" = "Text löschen";
-"Edit Text…" = "Text bearbeiten…";
-"Huge" = "Riesig";
-"Bold" = "Fett";
-"Italic" = "Kursiv";
-"Alignment" = "Ausrichtung";
-"Left" = "Links";
-"Center" = "Zentriert";
-"Right" = "Rechts";
-"Text Color" = "Textfarbe";
-"Background Color" = "Hintergrundfarbe";
-"Rounded" = "Abgerundet";
-"Custom…" = "Eigene…";
-"Transparent" = "Transparent";
-"Black" = "Schwarz";
-"White" = "Weiß";
-"Yellow" = "Gelb";
-"Red" = "Rot";
-"Green" = "Grün";
-"Blue" = "Blau";
+/* Effects and shortcuts */
 "Untitled" = "Ohne Titel";
-"Add effect" = "Effekt hinzufügen";
 "Fade" = "Überblenden";
-"High" = "Hoch";
-"Low" = "Niedrig";
-"Not enough room here" = "Hier ist nicht genug Platz";
 "Copied!" = "Kopiert!";
-"Converting to GIF…" = "Konvertiere zu GIF …";
-"GIF conversion failed" = "GIF-Konvertierung fehlgeschlagen";
-"No video track found" = "Keine Videospur gefunden";
 "Preview:" = "Vorschau:";
 "Copy Screen Info" = "Bildschirminfo kopieren";
 "Copies display and capture diagnostics to clipboard" = "Kopiert Anzeige- und Aufnahmediagnose in die Zwischenablage";
@@ -697,10 +496,7 @@
 "Show supported URL scheme commands" = "Unterstützte URL-Schema-Befehle anzeigen";
 "Enable macshot:// URL scheme" = "macshot:// URL-Schema aktivieren";
 "Start area capture" = "Bereichsaufnahme starten";
-"Start area recording" = "Bereichsaufzeichnung starten";
-"Start full-screen recording" = "Vollbildaufzeichnung starten";
 "Start scroll capture" = "Scroll-Aufnahme starten";
-"Stop the current recording" = "Aktuelle Aufzeichnung beenden";
 "Supported URL Scheme Commands" = "Unterstützte URL-Schema-Befehle";
 "The file extension is appended automatically. Slashes and colons in {window} become dashes." = "Die Dateiendung wird automatisch angehängt. Schrägstriche und Doppelpunkte in {window} werden zu Bindestrichen.";
 "Trigger macshot from Raycast, Alfred, Shortcuts, or any tool that opens URLs." = "macshot aus Raycast, Alfred, Shortcuts oder jedem Tool, das URLs öffnet, auslösen.";
@@ -715,7 +511,7 @@
 "Export Settings…" = "Einstellungen exportieren…";
 "Import Settings…" = "Einstellungen importieren…";
 "Reveal Settings File in Finder" = "Einstellungsdatei im Finder anzeigen";
-"Export your preferences to a file to move them to another Mac or a clean install. Upload credentials, your save folder, and screenshot history are not included. Settings are stored inside macshot's app container." = "Exportiere deine Einstellungen in eine Datei, um sie auf einen anderen Mac oder eine Neuinstallation zu übertragen. Upload-Zugangsdaten, dein Speicherordner und der Screenshot-Verlauf sind nicht enthalten. Die Einstellungen werden im App-Container von macshot gespeichert.";
+"Export your preferences to a file to move them to another Mac or a clean install. Your save folder and screenshot history are not included. Settings are stored inside macshot's app container." = "Exportiere deine Einstellungen in eine Datei, um sie auf einen anderen Mac oder eine Neuinstallation zu übertragen. Dein Speicherordner und der Screenshot-Verlauf sind nicht enthalten. Die Einstellungen werden im App-Container von macshot gespeichert.";
 "Export Settings" = "Einstellungen exportieren";
 "Import Settings" = "Einstellungen importieren";
 "Import failed" = "Import fehlgeschlagen";
@@ -725,7 +521,7 @@
 "Later" = "Später";
 "Relaunch Now" = "Jetzt neu starten";
 "Replace your current settings?" = "Aktuelle Einstellungen ersetzen?";
-"Importing will replace your current preferences with the ones in this file. Your save folder, upload credentials, and screenshot history are kept. This cannot be undone." = "Beim Importieren werden deine aktuellen Einstellungen durch die in dieser Datei ersetzt. Dein Speicherordner, deine Upload-Zugangsdaten und dein Screenshot-Verlauf bleiben erhalten. Dies kann nicht rückgängig gemacht werden.";
+"Importing will replace your current preferences with the ones in this file. Your save folder and screenshot history are kept. This cannot be undone." = "Beim Importieren werden deine aktuellen Einstellungen durch die in dieser Datei ersetzt. Dein Speicherordner und dein Screenshot-Verlauf bleiben erhalten. Dies kann nicht rückgängig gemacht werden.";
 "%d settings were applied. Relaunch macshot to apply all changes." = "%d Einstellungen wurden übernommen. Starte macshot neu, um alle Änderungen anzuwenden.";
 "A few large items were too big to include. Everything else was saved." = "Einige große Objekte waren zu groß, um sie einzuschließen. Alles andere wurde gespeichert.";
 "Your custom Beautify background image was too large to include. Everything else was saved." = "Dein eigenes Beautify-Hintergrundbild war zu groß, um es einzuschließen. Alles andere wurde gespeichert.";
@@ -752,161 +548,10 @@
 
 "Saving..." = "Speichern…";
 
-"Show Recordings in Finder" = "Aufnahmen im Finder anzeigen";
-
-"Cancelled" = "Abgebrochen";
-
-"Cancelling..." = "Wird abgebrochen...";
-"Preparing video..." = "Video wird vorbereitet...";
 "History is busy saving. Please try again shortly." = "Der Verlauf wird gerade gespeichert. Bitte versuche es gleich noch einmal.";
 
-// Video editor accessibility
-"Play" = "Wiedergeben";
-"Mute" = "Stummschalten";
-"Unmute" = "Ton einschalten";
-
-/* Video editor (Studio) */
-"%.1f× · follows pointer" = "%.1f× · folgt dem Zeiger";
-"Add" = "Hinzufügen";
-"Add Cut Here" = "Schnitt hier hinzufügen";
-"Add Text Here" = "Text hier hinzufügen";
-"Add Zoom Here" = "Zoom hier hinzufügen";
-"Added %d captions" = "%d Untertitel hinzugefügt";
-"Added %d zooms" = "%d Zooms hinzugefügt";
-"Apply Default Zoom to All" = "Standardzoom auf alle anwenden";
-"Auto" = "Auto";
-"Auto Zoom" = "Auto-Zoom";
-"Auto Zoom needs pointer data, which macshot records with every new recording. You can still add zooms by double-clicking the zoom lane." = "Auto-Zoom benötigt Zeigerdaten, die macshot bei jeder neuen Aufnahme aufzeichnet. Sie können Zooms weiterhin per Doppelklick auf die Zoom-Spur hinzufügen.";
-"Background blur" = "Hintergrundunschärfe";
-"Background color" = "Hintergrundfarbe";
-"Background, padding, rounded corners and shadow" = "Hintergrund, Abstand, abgerundete Ecken und Schatten";
-"Bold Italic" = "Fett kursiv";
-"Box" = "Box";
-"Camera" = "Kamera";
-"Caption" = "Untertitel";
-"Captions" = "Untertitel";
-"Captions are transcribed on this Mac. Nothing is uploaded." = "Untertitel werden auf diesem Mac transkribiert. Es wird nichts hochgeladen.";
-"Choose Image…" = "Bild auswählen…";
-"Click color" = "Klickfarbe";
-"Clicks" = "Klicks";
-"Clip" = "Clip";
-"Colors" = "Farben";
-"Connect nearby zooms" = "Nahe Zooms verbinden";
-"Copy the edited video to the clipboard" = "Bearbeitetes Video in die Zwischenablage kopieren";
-"Corner radius" = "Eckenradius";
-"Creates zooms that follow the pointer wherever you click or type. Adjust or delete them on the timeline." = "Erstellt Zooms, die dem Zeiger folgen, wo immer Sie klicken oder tippen. Passen Sie sie auf der Zeitleiste an oder löschen Sie sie.";
-"Custom color" = "Eigene Farbe";
 "Cut" = "Schnitt";
-"Cuts, speed and freeze frames" = "Schnitte, Tempo und Standbilder";
-"Default zoom" = "Standardzoom";
-"Dot" = "Punkt";
-"Double-click the text on the preview to edit it." = "Doppelklicken Sie auf den Text in der Vorschau, um ihn zu bearbeiten.";
-"Double-click to add a zoom" = "Doppelklicken, um einen Zoom hinzuzufügen";
-"Double-click to add a zoom, or use Auto Zoom" = "Doppelklicken, um einen Zoom hinzuzufügen, oder Auto-Zoom verwenden";
-"Drag the frame on the preview to choose where the zoom looks." = "Ziehen Sie den Rahmen in der Vorschau, um festzulegen, wohin der Zoom zeigt.";
-"Duration" = "Dauer";
-"Edge highlight" = "Randlicht";
-"Edit Text" = "Text bearbeiten";
-"Editable pointer, clicks and keystrokes" = "Bearbeitbarer Zeiger, Klicks und Tastenanschläge";
-"Edits" = "Bearbeitungen";
-"Export" = "Exportieren";
-"Export Subtitles (.srt)…" = "Untertitel exportieren (.srt)…";
-"Fade in" = "Einblenden";
-"Fade out" = "Ausblenden";
-"Fit" = "Einpassen";
-"Fixed" = "Fest";
-"Fixed point" = "Fester Punkt";
-"Focus" = "Fokus";
-"Follow" = "Folgen";
-"Follow Pointer" = "Zeiger folgen";
-"Follow pointer" = "Zeiger folgen";
-"Follow tightness" = "Folgegenauigkeit";
-"Format" = "Format";
-"Frame" = "Rahmen";
-"Frame rate" = "Bildrate";
-"Frame the recording" = "Aufnahme einrahmen";
-"Freeze Frame" = "Standbild";
-"Generate Captions" = "Untertitel erstellen";
-"Gentle" = "Sanft";
-"Gradient" = "Verlauf";
-"Hide ordinary typing, show key combinations" = "Normales Tippen ausblenden, Tastenkombinationen anzeigen";
-"Hide when idle" = "Bei Inaktivität ausblenden";
-"Hide while typing" = "Beim Tippen ausblenden";
-"Hold Focus" = "Fokus halten";
-"Idle delay" = "Inaktivitätsverzögerung";
-"Image" = "Bild";
-"Keystrokes" = "Tastenanschläge";
-"Keystrokes in this recording are part of the video pixels." = "Die Tastenanschläge in dieser Aufnahme sind Teil der Videopixel.";
-"Light appearance" = "Helles Erscheinungsbild";
-"Makes looping GIFs seamless" = "Macht GIF-Schleifen nahtlos";
-"Mirror" = "Spiegeln";
-"Motion" = "Bewegung";
-"Motion blur" = "Bewegungsunschärfe";
-"Next edit" = "Nächste Bearbeitung";
-"No clicks or typing found to zoom into" = "Keine Klicks oder Eingaben zum Zoomen gefunden";
-"No speech was recognized" = "Es wurde keine Sprache erkannt";
-"No system wallpapers were found. Choose an image instead." = "Keine Systemhintergrundbilder gefunden. Wählen Sie stattdessen ein Bild aus.";
-"Off" = "Aus";
-"On-device speech recognition isn't available for your language on this Mac." = "Die Spracherkennung auf dem Gerät ist auf diesem Mac für Ihre Sprache nicht verfügbar.";
-"Original" = "Original";
-"Outline color" = "Konturfarbe";
-"Outline width" = "Konturbreite";
-"Overlays" = "Overlays";
-"Pan between zooms instead of zooming out" = "Zwischen Zooms schwenken statt herauszuzoomen";
-"Pill" = "Pille";
-"Pointer" = "Zeiger";
-"Position" = "Position";
-"Press animation" = "Klickanimation";
-"Previous edit" = "Vorherige Bearbeitung";
-"Quality" = "Qualität";
-"Regenerate Captions" = "Untertitel neu erstellen";
-"Regular" = "Normal";
-"Remove Automatic Zooms" = "Automatische Zooms entfernen";
-"Remove Captions" = "Untertitel entfernen";
-"Removes %.1f seconds from the video. Drag its edges on the timeline to adjust." = "Entfernt %.1f Sekunden aus dem Video. Ziehen Sie die Ränder auf der Zeitleiste, um es anzupassen.";
-"Return to start at the end" = "Am Ende zum Anfang zurückkehren";
-"Ring" = "Ring";
-"Ripple" = "Welle";
-"Save As…" = "Sichern unter…";
-"Shape" = "Form";
-"Shortcuts only" = "Nur Kurzbefehle";
-"Show camera" = "Kamera anzeigen";
-"Show captions" = "Untertitel anzeigen";
-"Show keystrokes" = "Tastenanschläge anzeigen";
-"Show pointer" = "Zeiger anzeigen";
-"Shrink during zooms" = "Bei Zooms verkleinern";
-"Smoothing" = "Glättung";
-"Snappy" = "Zackig";
-"Speech recognition is turned off for macshot in System Settings › Privacy & Security." = "Die Spracherkennung ist für macshot unter Systemeinstellungen › Datenschutz & Sicherheit deaktiviert.";
-"Speed" = "Geschwindigkeit";
-"Spotlight" = "Spotlight";
-"Square" = "Quadrat";
-"Style" = "Stil";
-"Tall" = "Hoch";
-"Text and blur" = "Text und Unschärfe";
-"The recording's audio could not be read." = "Der Ton der Aufnahme konnte nicht gelesen werden.";
-"This recording already shows the pointer in its pixels, so it can't be restyled. Zooms can still follow it." = "Diese Aufnahme enthält den Zeiger bereits in ihren Pixeln, daher kann er nicht umgestaltet werden. Zooms können ihm trotzdem folgen.";
-"This recording has no audio to transcribe." = "Diese Aufnahme enthält keinen Ton zum Transkribieren.";
-"This video has no recorded pointer data. Recordings made with macshot that open in the editor let you restyle, smooth and resize the pointer after recording." = "Dieses Video enthält keine aufgezeichneten Zeigerdaten. Bei macshot-Aufnahmen, die im Editor geöffnet werden, können Sie den Zeiger nach der Aufnahme umgestalten, glätten und in der Größe ändern.";
-"Title" = "Titel";
-"Transcribing…" = "Transkribieren…";
-"Transition" = "Übergang";
-"Turn on Show Keystrokes before recording. macshot then records them separately so you can style them here." = "Aktivieren Sie vor der Aufnahme „Tastenanschläge anzeigen“. macshot zeichnet sie dann separat auf, sodass Sie sie hier gestalten können.";
-"Turn on the camera before recording. macshot records it separately so you can move, resize, restyle or hide it here, and shrink it during zooms." = "Schalten Sie die Kamera vor der Aufnahme ein. macshot zeichnet sie separat auf, sodass Sie sie hier verschieben, skalieren, umgestalten oder ausblenden können, und bei Zooms verkleinern.";
-"Use Solid to hide sensitive information: blur and pixelation can sometimes be reversed." = "Verwenden Sie „Vollton“, um sensible Informationen zu verbergen: Weichzeichnen und Verpixeln lassen sich manchmal rückgängig machen.";
-"Visibility" = "Sichtbarkeit";
-"Wallpaper" = "Hintergrundbild";
-"When recordings open in the editor, the pointer is recorded separately so you can smooth, resize, restyle or hide it, and add zooms that follow it." = "Wenn Aufnahmen im Editor geöffnet werden, wird der Zeiger separat aufgezeichnet, sodass Sie ihn glätten, skalieren, umgestalten oder ausblenden und Zooms hinzufügen können, die ihm folgen.";
-"Wide" = "Breit";
-"Zoom in" = "Einzoomen";
-"Zoom in timeline" = "Zeitleiste vergrößern";
-"Zoom level" = "Zoomstufe";
-"Zoom out" = "Auszoomen";
-"Zoom out timeline" = "Zeitleiste verkleinern";
-"macOS" = "macOS";
-"Sway" = "Schwingen";
 
-"Snap webcam to corners when moved" = "Webcam beim Verschieben an Ecken einrasten lassen";
 "Search emoji" = "Emoji suchen";
 "Hide the bottom toolbar" = "Untere Werkzeugleiste ausblenden";
 "Pick tools with their keyboard shortcuts instead." = "Werkzeuge stattdessen über ihre Tastaturkurzbefehle wählen.";

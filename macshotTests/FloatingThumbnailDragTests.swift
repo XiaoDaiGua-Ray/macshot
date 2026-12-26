@@ -65,6 +65,16 @@ final class FloatingThumbnailDragTests: XCTestCase {
         return view
     }
 
+    func testBottomRightCornerClickUsesTheThumbnailBodyAction() throws {
+        let view = try makeHoveredThumbnail()
+        var bodyClicks = 0
+        view.onBodyClick = { bodyClicks += 1 }
+        let point = NSPoint(x: view.bounds.maxX - view.editBtnRect.midX, y: view.editBtnRect.midY)
+        view.mouseDown(with: try makeMouseEvent(.leftMouseDown, at: point))
+        view.mouseUp(with: try makeMouseEvent(.leftMouseUp, at: point))
+        XCTAssertEqual(bodyClicks, 1)
+    }
+
     func testDragOutFromCopySaveAndEditButtonsStartsFileDragWithoutTriggeringButton() throws {
         let view = try makeHoveredThumbnail(dismissesTowardLeft: true)
         var dragStarts = 0

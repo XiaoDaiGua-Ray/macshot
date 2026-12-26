@@ -66,15 +66,15 @@ The repo lives at `/Users/sw33tlie/Documents/GitHub/macshot`.
    - The exact locale paths it owns.
    - The precise missing keys per locale (copied from the Python output).
    - Context for each key: what the string means in the UI (use your
-     knowledge of the macshot codebase — effects menu, video editor,
+     knowledge of the macshot codebase — effects menu, image editor,
      settings, etc.). Keep the explanation tight: one sentence per
      key is usually enough.
    - Style rules: match the verb form and casing of the semantically-
-     closest existing entries in each file (e.g. if adding "Add Freeze"
-     and the file already has "Add Speed" = "Aggiungi velocità", use
-     "Aggiungi fermo immagine"). Preserve `%@` / `%d` format
+     closest existing entries in each file (e.g. if adding "Add Label"
+     and the file already has "Add Color" = "Aggiungi colore", use
+     "Aggiungi etichetta"). Preserve `%@` / `%d` format
      specifiers and surrounding whitespace exactly. Keep brand names
-     (macshot, GIF, imgbb, S3, etc.) untranslated.
+     (macshot, WebP, etc.) untranslated.
    - Instruction to insert each new key near semantically-related
      existing entries (e.g. new "Add X" goes near other "Add …" keys),
      not appended blindly to the end. Agents should Read each file

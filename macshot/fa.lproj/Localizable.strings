@@ -11,7 +11,7 @@
  * Keys use the English text. Values should be the translation.
  * Format strings use %@ for strings, %d for integers.
  * Keep keyboard shortcuts (like ⌘C) untranslated.
- * Keep brand names (macshot, Google Drive, imgbb, S3) untranslated.
+ * Keep the name macshot untranslated.
  */
 
 /* Menu Bar */
@@ -24,8 +24,6 @@
 "Capture Delay" = "تاخیر ضبط";
 "None" = "هیچ";
 "%d seconds" = "%d ثانیه";
-"Record Area" = "ضبط ویدیوی ناحیه";
-"Record Screen" = "ضبط ویدیوی صفحه";
 "Recent Captures" = "ضبط‌های اخیر";
 "Show History Panel" = "نمایش پنل تاریخچه";
 "Open Image..." = "باز کردن تصویر...";
@@ -128,7 +126,6 @@
 "OCR" = "OCR";
 "OCR Text" = "متن OCR";
 "OCR (extract text)" = "OCR (استخراج متن)";
-"Upload" = "بارگذاری";
 "Share" = "اشتراک‌گذاری";
 "Undo" = "برگردان";
 "Redo" = "بازانجام";
@@ -138,19 +135,9 @@
 "Adjust" = "تنظیم";
 "Adjust (Image Effects)" = "تنظیم (افکت‌های تصویر)";
 "Invert Colors" = "معکوس کردن رنگ‌ها";
-"Record" = "ضبط ویدیو";
-"Record screen" = "ضبط ویدیوی صفحه";
 "Translate" = "ترجمه";
 "Auto-Redact sensitive data" = "سانسور خودکار داده‌های حساس";
 "Move Selection" = "جابجایی انتخاب";
-
-/* Toolbar - Recording */
-"Start Recording" = "شروع ضبط ویدیو";
-"Cancel Recording" = "لغو ضبط ویدیو";
-"Highlight Mouse Clicks" = "برجسته‌سازی کلیک‌های موس";
-"Record System Audio" = "ضبط صدای سیستم";
-"Record Microphone" = "ضبط میکروفون";
-"Recording Settings" = "تنظیمات ضبط ویدیو";
 
 /* Tool Options */
 "Size" = "اندازه";
@@ -170,7 +157,6 @@
 "PII" = "PII";
 "Faces" = "چهره‌ها";
 "People" = "افراد";
-"Confirm before upload" = "تایید قبل از بارگذاری";
 "Flip" = "وارونه";
 "Smooth" = "هموار";
 "Refined" = "پالایش‌شده";
@@ -182,7 +168,6 @@
 "Hold 1 auto-vertical  ·  Hold 2 auto-horizontal" = "نگه‌داشتن 1 عمودی خودکار  ·  نگه‌داشتن 2 افقی خودکار";
 "Limit to selection" = "محدود به انتخاب";
 "Effect" = "جلوه";
-"Font" = "قلم";
 "System" = "سیستم";
 
 /* Overlay / Canvas */
@@ -210,21 +195,14 @@
 "Drag to reposition" = "بکشید برای جابجایی";
 
 /* Overlay - Popovers */
-"Format:" = "فرمت:";
-"FPS:" = "FPS:";
-"When done:" = "پس از اتمام:";
-"Open editor" = "باز کردن ویرایشگر";
-"Show in Finder" = "نمایش در Finder";
 "Copy to clipboard" = "کپی به کلیپ‌بورد";
 
 /* Preferences - General */
 "macshot Preferences" = "تنظیمات macshot";
 "General" = "عمومی";
 "Tools" = "ابزارها";
-"Recording" = "ضبط ویدیو";
 "About" = "درباره";
 "Shortcuts" = "میانبرها";
-"Uploads" = "بارگذاری‌ها";
 "Language" = "زبان";
 "Language:" = "زبان:";
 "Restart the app to fully apply the new language." = "برنامه را مجددا راه‌اندازی کنید تا زبان جدید به طور کامل اعمال شود.";
@@ -325,15 +303,9 @@
 "Right Toolbar Actions" = "عملکردهای نوار ابزار راست";
 "Hidden actions are removed from the right toolbar." = "عملکردهای پنهان از نوار ابزار راست حذف می‌شوند.";
 
-/* Preferences - Recording */
-"Frame rate:" = "نرخ فریم:";
-"After recording:" = "پس از ضبط ویدیو:";
-"Save recording to:" = "ذخیره ضبط ویدیو در:";
-"Save Recording" = "ذخیره ضبط";
-"Clear" = "پاک کردن";
+/* Preferences - Scroll Capture */
 "Max height:" = "حداکثر ارتفاع:";
 "px (0 = unlimited)" = "px (0 = نامحدود)";
-"Behavior" = "رفتار";
 "Auto-scroll (sends synthetic scroll events)" = "پیمایش خودکار (ارسال رویدادهای پیمایش مصنوعی)";
 "Detect fixed/sticky headers" = "تشخیص سربرگ‌های ثابت/چسبنده";
 "Scroll speed:" = "سرعت پیمایش:";
@@ -341,61 +313,13 @@
 "Medium" = "متوسط";
 "Fast" = "سریع";
 "Very fast" = "خیلی سریع";
-"5 fps" = "5 fps";
-"10 fps" = "10 fps";
-"15 fps" = "15 fps";
-"24 fps" = "24 fps";
-"30 fps" = "30 fps";
-"60 fps" = "60 fps";
-"120 fps" = "120 fps";
-"MP4 (H.264)" = "MP4 (H.264)";
-"GIF" = "GIF";
-
-/* Preferences - Upload */
-"Upload Service" = "سرویس بارگذاری";
-"Upload Provider" = "ارائه‌دهنده بارگذاری";
-"Provider:" = "ارائه‌دهنده:";
-"Google Drive" = "Google Drive";
-"Google Drive (images + videos)" = "Google Drive (تصاویر + ویدیوها)";
-"imgbb (images only)" = "imgbb (فقط تصاویر)";
-"S3-Compatible (images + videos)" = "S3-Compatible (تصاویر + ویدیوها)";
-"S3-Compatible Storage" = "فضای ذخیره‌سازی S3-Compatible";
-"Sign In with Google" = "ورود با Google";
-"Sign Out" = "خروج از حساب";
-"Signed in" = "وارد شده";
-"Not signed in" = "وارد نشده";
-"Account:" = "حساب کاربری:";
-"Folder:" = "پوشه:";
-"Test Connection" = "تست اتصال";
-"Fill in endpoint, bucket, and credentials first" = "ابتدا آدرس، باکت و اطلاعات ورود را پر کنید";
-"Testing..." = "در حال تست...";
-"Connection successful!" = "اتصال موفقیت‌آمیز بود!";
-"Leave empty to use default" = "برای استفاده از پیش‌فرض خالی بگذارید";
-"Endpoint:" = "آدرس:";
-"Region:" = "منطقه:";
-"Bucket:" = "باکت:";
-"Access Key:" = "کلید دسترسی:";
-"Secret Key:" = "کلید محرمانه:";
-"Public URL:" = "آدرس عمومی:";
-"Path Prefix:" = "پیشوند مسیر:";
-"Make uploads publicly readable" = "قابل خواندن عمومی کردن بارگذاری‌ها";
-"Sends the public-read ACL so uploaded files are viewable by anyone with the link. Needed for AWS S3, DigitalOcean Spaces, MinIO and Backblaze B2, which store objects privately by default. Leave off for Cloudflare R2, which has no ACLs and rejects the header." = "ACL از نوع public-read ارسال می‌کند تا فایل‌های بارگذاری‌شده برای هر کسی که لینک را دارد قابل مشاهده باشند. برای AWS S3، DigitalOcean Spaces، MinIO و Backblaze B2 که اشیاء را به صورت خصوصی ذخیره می‌کنند لازم است. برای Cloudflare R2 که ACLs ندارد و هدر را رد می‌کند، خاموش بگذارید.";
-"API key:" = "کلید API:";
-"Upload History" = "تاریخچه بارگذاری";
-"No uploads yet." = "هنوز بارگذاری‌ای انجام نشده.";
-"Base URL for public access. If empty, the S3 endpoint URL is used (may not be publicly accessible)." = "آدرس پایه برای دسترسی عمومی. اگر خالی باشد، آدرس S3 استفاده می‌شود (ممکن است به صورت عمومی قابل دسترسی نباشد).";
-"A shared key is included. Get your own free key at imgbb.com/api if you hit rate limits. Images only (no video support)." = "یک کلید مشترک موجود است, اگر به محدودیت نرخ رسیدید، کلید رایگان خود را از imgbb.com/api دریافت کنید. فقط تصاویر (بدون پشتیبانی ویدیو).";
-"Works with AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2, and other S3-compatible services. Supports images and videos." = "با AWS S3، Cloudflare R2، MinIO، DigitalOcean Spaces، Backblaze B2 و سایر سرویس‌های سازگار با S3 کار می‌کند. از تصاویر و ویدیوها پشتیبانی می‌کند.";
-"Configure S3 in Preferences" = "پیکربندی S3 در تنظیمات";
-"Sign in to Google Drive in Preferences" = "ورود به Google Drive در تنظیمات";
-"Video upload requires Google Drive or S3" = "بارگذاری ویدیو نیاز به Google Drive یا S3 دارد";
 
 /* Preferences - About */
 "macshot" = "macshot";
 "Version %@ (%@)" = "نسخه %@ (%@)";
 "Made by" = "ساخته شده توسط";
 "Licensed under the GPLv3" = "تحت مجوز GPLv3";
-"A free, open-source screenshot & screen recording tool for macOS.\nFully native, built with Swift and AppKit." = "ابزار رایگان و متن‌باز تصویربرداری و ضبط ویدیو از صفحه برای macOS.\nکاملا بومی, ساخته شده با Swift و AppKit.";
+"A free, open-source screenshot tool for macOS.\nFully native, built with Swift and AppKit." = "ابزار رایگان و متن‌باز تصویربرداری از صفحه برای macOS.\nکاملا بومی, ساخته شده با Swift و AppKit.";
 
 /* Alerts */
 "No Image on Clipboard" = "تصویری در کلیپ‌بورد نیست";
@@ -408,12 +332,6 @@
 "macshot needs Accessibility permission for scroll capture. Please grant access in System Settings, then try again." = "macshot برای ثبت پیمایشی به مجوز دسترس‌پذیری نیاز دارد. لطفاً در تنظیمات سیستم دسترسی بدهید و دوباره امتحان کنید.";
 "Open Settings" = "باز کردن تنظیمات";
 "Cancel" = "لغو";
-"Microphone Access Required" = "دسترسی به میکروفون لازم است";
-"macshot needs microphone permission to record voice audio. Open System Settings to grant access." = "macshot برای ضبط صدای میکروفون به مجوز میکروفون نیاز دارد. تنظیمات سیستم را باز کنید تا دسترسی اعطا شود.";
-"Upload to Google Drive?" = "بارگذاری به Google Drive؟";
-"Upload to S3?" = "بارگذاری به S3؟";
-"Upload to imgbb.com?" = "بارگذاری به imgbb.com؟";
-"Your screenshot will be uploaded." = "تصویر صفحه شما بارگذاری خواهد شد.";
 
 /* Permission Onboarding */
 "Welcome to macshot" = "به macshot خوش آمدید";
@@ -441,31 +359,9 @@
 "Translation" = "ترجمه";
 "(No text detected in the selected area)" = "(متنی در ناحیه انتخابی شناسایی نشد)";
 
-/* Upload Toast */
-"URL copied to the clipboard" = "آدرس به کلیپ‌بورد کپی شد";
-"Uploading... %d%%" = "در حال بارگذاری... %d%%";
-"Upload failed: %@" = "بارگذاری ناموفق: %@";
-"Uploaded! Link copied." = "بارگذاری شد! لینک کپی شد.";
-"Uploading to %@... %d%%" = "در حال بارگذاری به %@... %d%%";
-"Open" = "باز کردن";
-
-/* Recording Toast */
-"Recording saved" = "ضبط ویدیو ذخیره شد";
-"%@ • Recording saved" = "%@ • ضبط ویدیو ذخیره شد";
-"Recording failed: %@" = "ضبط ویدیو ناموفق: %@";
 "Copy Path" = "کپی مسیر";
-"Path copied!" = "مسیر کپی شد!";
 
-/* Video Editor */
-"macshot Video Editor" = "ویرایشگر ویدیوی macshot";
-"%@ selected" = "%@ انتخاب شده";
-"Exporting..." = "در حال خروجی گرفتن...";
 "Export failed" = "خروجی گرفتن ناموفق بود";
-"Saved to %@" = "ذخیره شد در %@";
-"Save failed" = "ذخیره ناموفق بود";
-
-/* Barcode Detector */
-/* "Open" and "Copy" are shared with other sections */
 
 /* Save Panel */
 "Save As..." = "ذخیره به عنوان...";
@@ -513,48 +409,12 @@
 /* Hotkey Labels */
 "History" = "تاریخچه";
 
-/* Preferences - Shortcuts note */
-"Click \"Record\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "روی \"ضبط ویدیو\" کلیک کنید و ترکیب کلیدی با حداقل یک کلید تغییردهنده (⌘، ⌥، ⌃، ⇧) فشار دهید تا میانبر تنظیم شود.";
-
-/* Recording — GIF Processing */
-"Processing GIF…" = "در حال پردازش GIF…";
-
-/* Recording — Input Monitoring Permission */
-"Input Monitoring Required" = "نظارت بر ورودی لازم است";
-"macshot needs Input Monitoring permission to highlight mouse clicks or show keystrokes during recording. Please grant access in System Settings, then try again." = "macshot برای برجسته کردن کلیک‌های ماوس یا نمایش کلیدهای فشرده‌شده هنگام ضبط به مجوز نظارت بر ورودی نیاز دارد. لطفاً دسترسی را در تنظیمات سیستم اعطا کنید و دوباره تلاش کنید.";
 "macshot needs Accessibility permission to snap to individual interface elements. Please grant access in System Settings, then try again." = "macshot برای چسبیدن به عناصر جداگانهٔ رابط کاربری به مجوز دسترس‌پذیری نیاز دارد. لطفاً در تنظیمات سیستم دسترسی بدهید و دوباره امتحان کنید.";
 
-/* Recording — Keystroke Overlay */
-"Show Keystrokes" = "نمایش کلیدهای فشرده‌شده";
-"Shortcuts Only" = "فقط میانبرها";
-"All Keystrokes" = "همه کلیدها";
-
-/* Recording — Settings Popover */
-"Delay:" = "تاخیر:";
-
-/* Video Editor */
-"Copied to clipboard!" = "به کلیپ‌بورد کپی شد!";
-
-/* Webcam Overlay */
-"Webcam Overlay" = "همپوشانی وب‌کم";
-"Camera Access Required" = "دسترسی به دوربین لازم است";
-"macshot needs camera permission for the webcam overlay. Open System Settings to grant access." = "macshot برای همپوشانی وب‌کم به مجوز دوربین نیاز دارد. تنظیمات سیستم را باز کنید تا دسترسی اعطا شود.";
-"Webcam" = "وب‌کم";
 "Bottom Right" = "پایین راست";
 "Bottom Left" = "پایین چپ";
 "Top Right" = "بالا راست";
 "Top Left" = "بالا چپ";
-"Small" = "کوچک";
-"Large" = "بزرگ";
-"Webcam Size Small" = "کوچک";
-"Webcam Size Medium" = "متوسط";
-"Webcam Size Large" = "بزرگ";
-"Webcam Size Extra Large" = "خیلی بزرگ";
-"Circle" = "دایره";
-"Rounded Rectangle" = "مستطیل گردشده";
-"Cam pos:" = "موقعیت دوربین:";
-"Cam size:" = "اندازه دوربین:";
-"Cam shape:" = "شکل دوربین:";
 
 /* Settings */
 "Settings..." = "تنظیمات...";
@@ -562,9 +422,6 @@
 "Also open in Editor" = "باز کردن در ویرایشگر نیز";
 "Open in Editor right after selection" = "باز کردن در ویرایشگر بلافاصله پس از انتخاب";
 "Close editor after copying" = "بستن ویرایشگر پس از کپی";
-"Hide controls" = "پنهان کردن کنترل‌ها";
-"Hide recording controls" = "پنهان کردن کنترل‌های ضبط ویدیو";
-"Stop recording from the menu bar icon instead." = "به جای آن، ضبط ویدیو را از آیکون نوار منو متوقف کنید.";
 "Pixelate" = "پیکسلی";
 "Blur" = "تار";
 "Solid" = "توپر";
@@ -576,36 +433,21 @@
 "Press..." = "فشار دهید...";
 "Reset to default" = "بازنشانی به پیش‌فرض";
 "Press a single key to assign it as the shortcut for that tool. These work when the overlay or editor is active." = "یک کلید را فشار دهید تا به عنوان میانبر آن ابزار تنظیم شود. این میانبرها زمانی کار می‌کنند که همپوشانی یا ویرایشگر فعال باشد.";
-"Keep Separate" = "جداگانه نگه دار";
-"Merge Audio" = "ادغام صدا";
-"Audio Tracks" = "تراک‌های صوتی";
-"Adjust volume for each audio track:" = "تنظیم صدا برای هر تراک صوتی:";
-"Microphone:" = "میکروفون:";
-"System audio:" = "صدای سیستم:";
 "Loupe" = "ذره‌بین";
 "Stamp" = "مهر";
 "Unlimited" = "نامحدود";
 
-/* Save/Discard, Recording, Translation Engine, Upload, Inspector */
+/* Saving and translation */
 "Save changes?" = "تغییرات ذخیره شود؟";
 "Your annotations will be lost if you close without saving." = "حاشیه‌نویسی‌های شما در صورت بستن بدون ذخیره از دست خواهند رفت.";
 "Save & Close" = "ذخیره و بستن";
 "Discard" = "صرف‌نظر";
-"Stop Recording" = "توقف ضبط ویدیو";
-"Pause" = "مکث";
-"Resume" = "ادامه";
 "Engine:" = "موتور:";
 "Google Translate" = "Google Translate";
 "Apple (on-device)" = "Apple (روی دستگاه)";
 "Apple translation is faster and works offline. Google Translate supports more languages." = "ترجمه Apple سریع‌تر است و بدون اینترنت کار می‌کند. Google Translate از زبان‌های بیشتری پشتیبانی می‌کند.";
 "Download language packs in System Settings…" = "بسته‌های زبان را در تنظیمات سیستم دانلود کنید…";
-"Configure S3 in Settings" = "پیکربندی S3 در تنظیمات";
-"Sign in to Google Drive in Settings" = "ورود به Google Drive در تنظیمات";
-"Position:" = "موقعیت:";
-"Size:" = "اندازه:";
-"Shape:" = "شکل:";
 
-"Same as screenshots" = "مشابه اسکرین‌شات‌ها";
 "  Preview size:" = "  اندازه پیش‌نمایش:";
 "Fit image in preview (letterbox)" = "جا دادن تصویر در پیش‌نمایش (با نوار)";
 "(0 = off)" = "(0 = خاموش)";
@@ -613,7 +455,6 @@
 "Clear History?" = "پاک کردن تاریخچه؟";
 "This will permanently delete all screenshots from history." = "این کار تمام اسکرین‌شات‌ها را به‌طور دائمی از تاریخچه حذف می‌کند.";
 "Click \"Set\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "روی \"تنظیم\" کلیک کنید و یک ترکیب کلید با حداقل یک کلید تغییردهنده (⌘, ⌥, ⌃, ⇧) را برای تعیین میانبر فشار دهید.";
-"Files are uploaded to this folder in your Google Drive. Leave empty to use \"macshot\". macshot can only use folders it created itself, so a folder you made in Drive with the same name won't be reused. A new one is created instead. Everything stays private and nothing is shared publicly." = "فایل‌ها در این پوشه در Google Drive شما بارگذاری می‌شوند. برای استفاده از \"macshot\" خالی بگذارید. macshot فقط می‌تواند از پوشه‌هایی استفاده کند که خودش ساخته است، بنابراین پوشه‌ای که خودتان با همین نام در Drive ساخته‌اید دوباره استفاده نمی‌شود, به‌جای آن یک پوشهٔ جدید ساخته می‌شود. همه چیز خصوصی می‌ماند, هیچ چیز به‌صورت عمومی به اشتراک گذاشته نمی‌شود.";
 
 "Pressure" = "فشار";
 
@@ -625,51 +466,10 @@
 "Units" = "واحدها";
 "Keep ratio for next captures" = "حفظ نسبت برای ضبط‌های بعدی";
 
-/* Added for v4.1.0-beta.3 — video editor, effects, open-video, shortcuts help */
-"Open Video..." = "باز کردن ویدیو...";
-"Choose a video to open in macshot editor" = "ویدیویی را برای باز کردن در ویرایشگر macshot انتخاب کنید";
-"Click to add effects" = "برای افزودن افکت کلیک کنید";
-"Add Zoom" = "افزودن زوم";
-"Add Censor" = "افزودن سانسور";
-"Add Cut" = "افزودن برش";
-"Add Speed" = "افزودن سرعت";
-"Add Freeze" = "افزودن فریز";
-"Add Text" = "افزودن متن";
-"Delete Zoom" = "حذف زوم";
-"Delete Censor" = "حذف سانسور";
-"Delete Cut" = "حذف برش";
-"Delete Speed" = "حذف سرعت";
-"Delete Freeze" = "حذف فریز";
-"Delete Text" = "حذف متن";
-"Edit Text…" = "ویرایش متن…";
-"Huge" = "بسیار بزرگ";
-"Bold" = "توپر";
-"Italic" = "مورب";
-"Alignment" = "ترازبندی";
-"Left" = "چپ";
-"Center" = "وسط";
-"Right" = "راست";
-"Text Color" = "رنگ متن";
-"Background Color" = "رنگ پس‌زمینه";
-"Rounded" = "گرد";
-"Custom…" = "سفارشی…";
-"Transparent" = "شفاف";
-"Black" = "مشکی";
-"White" = "سفید";
-"Yellow" = "زرد";
-"Red" = "قرمز";
-"Green" = "سبز";
-"Blue" = "آبی";
+/* Effects and shortcuts */
 "Untitled" = "بدون عنوان";
-"Add effect" = "افزودن افکت";
 "Fade" = "محو";
-"High" = "زیاد";
-"Low" = "کم";
-"Not enough room here" = "فضای کافی اینجا نیست";
 "Copied!" = "کپی شد!";
-"Converting to GIF…" = "در حال تبدیل به GIF…";
-"GIF conversion failed" = "تبدیل GIF ناموفق بود";
-"No video track found" = "هیچ تراک ویدیویی یافت نشد";
 "Preview:" = "پیش‌نمایش:";
 "Copy Screen Info" = "کپی اطلاعات صفحه";
 "Copies display and capture diagnostics to clipboard" = "اطلاعات تشخیصی نمایشگر و ضبط را در کلیپ‌بورد کپی می‌کند";
@@ -700,24 +500,20 @@
 "Enable macshot:// URL scheme" = "فعال‌سازی طرح URL با macshot://";
 "Show supported URL scheme commands" = "نمایش دستورات پشتیبانی‌شده طرح URL";
 "Start area capture" = "شروع ضبط ناحیه";
-"Start area recording" = "شروع ضبط ویدیوی ناحیه";
-"Start full-screen recording" = "شروع ضبط ویدیوی تمام صفحه";
 "Start scroll capture" = "شروع ضبط پیمایشی";
-"Stop the current recording" = "توقف ضبط ویدیوی جاری";
 "Supported URL Scheme Commands" = "دستورات پشتیبانی‌شده طرح URL";
 "The file extension is appended automatically. Slashes and colons in {window} become dashes." = "پسوند فایل به طور خودکار افزوده می‌شود. اسلش و دونقطه در {window} به خط تیره تبدیل می‌شوند.";
 "Trigger macshot from Raycast, Alfred, Shortcuts, or any tool that opens URLs." = "macshot را از Raycast، Alfred، Shortcuts یا هر ابزاری که URL باز می‌کند فعال کنید.";
 "URL scheme info" = "اطلاعات طرح URL";
 "sec (0 = never)" = "ثانیه (0 = هرگز)";
 "Settings" = "تنظیمات";
-"Offline build: upload and cloud storage integrations are removed. Update checks may still connect to MacShot's update server. Screenshots and recordings stay local unless you share or save them yourself." = "نسخهٔ آفلاین: یکپارچه‌سازی‌های بارگذاری و فضای ابری حذف شده‌اند. بررسی به‌روزرسانی‌ها ممکن است همچنان به سرور به‌روزرسانی MacShot متصل شود. اسکرین‌شات‌ها و ضبط‌ها محلی می‌مانند مگر اینکه خودتان آن‌ها را به اشتراک بگذارید یا ذخیره کنید.";
 
 /* Settings import/export (issues #265, #280) */
 "Settings Backup" = "پشتیبان‌گیری تنظیمات";
 "Export Settings…" = "برون‌بری تنظیمات…";
 "Import Settings…" = "درون‌ری تنظیمات…";
 "Reveal Settings File in Finder" = "نمایش فایل تنظیمات در Finder";
-"Export your preferences to a file to move them to another Mac or a clean install. Upload credentials, your save folder, and screenshot history are not included. Settings are stored inside macshot's app container." = "ترجیحات خود را به یک فایل برون‌بری کنید تا آن‌ها را به Mac دیگری یا یک نصب تازه منتقل کنید. اطلاعات ورود بارگذاری، پوشه‌ی ذخیره و تاریخچه‌ی اسکرین‌شات‌ها گنجانده نمی‌شوند. تنظیمات درون کانتینر برنامه‌ی macshot ذخیره می‌شوند.";
+"Export your preferences to a file to move them to another Mac or a clean install. Your save folder and screenshot history are not included. Settings are stored inside macshot's app container." = "ترجیحات خود را به یک فایل برون‌بری کنید تا آن‌ها را به Mac دیگری یا یک نصب تازه منتقل کنید. پوشه‌ی ذخیره و تاریخچه‌ی اسکرین‌شات‌ها گنجانده نمی‌شوند. تنظیمات درون کانتینر برنامه‌ی macshot ذخیره می‌شوند.";
 "Export Settings" = "برون‌بری تنظیمات";
 "Import Settings" = "درون‌ری تنظیمات";
 "Import failed" = "درون‌ری ناموفق بود";
@@ -727,7 +523,7 @@
 "Later" = "بعداً";
 "Relaunch Now" = "اکنون راه‌اندازی مجدد";
 "Replace your current settings?" = "تنظیمات فعلی خود را جایگزین می‌کنید؟";
-"Importing will replace your current preferences with the ones in this file. Your save folder, upload credentials, and screenshot history are kept. This cannot be undone." = "درون‌ری، ترجیحات فعلی شما را با ترجیحات موجود در این فایل جایگزین می‌کند. پوشه‌ی ذخیره، اطلاعات ورود بارگذاری و تاریخچه‌ی اسکرین‌شات‌های شما حفظ می‌شوند. این عمل قابل بازگردانی نیست.";
+"Importing will replace your current preferences with the ones in this file. Your save folder and screenshot history are kept. This cannot be undone." = "درون‌ری، ترجیحات فعلی شما را با ترجیحات موجود در این فایل جایگزین می‌کند. پوشه‌ی ذخیره و تاریخچه‌ی اسکرین‌شات‌های شما حفظ می‌شوند. این عمل قابل بازگردانی نیست.";
 "%d settings were applied. Relaunch macshot to apply all changes." = "%d تنظیم اعمال شد. برای اعمال همه‌ی تغییرات، macshot را دوباره راه‌اندازی کنید.";
 "A few large items were too big to include. Everything else was saved." = "چند مورد حجیم برای گنجاندن بسیار بزرگ بودند. باقی موارد ذخیره شدند.";
 "Your custom Beautify background image was too large to include. Everything else was saved." = "تصویر پس‌زمینه‌ی سفارشی Beautify شما برای گنجاندن بسیار بزرگ بود. باقی موارد ذخیره شدند.";
@@ -754,161 +550,10 @@
 
 "Saving..." = "در حال ذخیره…";
 
-"Show Recordings in Finder" = "نمایش ضبط‌ها در Finder";
-
-"Cancelled" = "لغو شد";
-
-"Cancelling..." = "در حال لغو...";
-"Preparing video..." = "در حال آماده‌سازی ویدیو...";
 "History is busy saving. Please try again shortly." = "تاریخچه در حال ذخیره شدن است. لطفاً کمی بعد دوباره تلاش کنید.";
 
-// Video editor accessibility
-"Play" = "پخش";
-"Mute" = "بی‌صدا کردن";
-"Unmute" = "فعال کردن صدا";
-
-/* Video editor (Studio) */
-"%.1f× · follows pointer" = "%.1f× · دنبال‌کردن نشانگر";
-"Add" = "افزودن";
-"Add Cut Here" = "افزودن برش در اینجا";
-"Add Text Here" = "افزودن متن در اینجا";
-"Add Zoom Here" = "افزودن بزرگ‌نمایی در اینجا";
-"Added %d captions" = "%d زیرنویس اضافه شد";
-"Added %d zooms" = "%d بزرگ‌نمایی اضافه شد";
-"Apply Default Zoom to All" = "اعمال بزرگ‌نمایی پیش‌فرض بر همه";
-"Auto" = "خودکار";
-"Auto Zoom" = "بزرگ‌نمایی خودکار";
-"Auto Zoom needs pointer data, which macshot records with every new recording. You can still add zooms by double-clicking the zoom lane." = "بزرگ‌نمایی خودکار به داده‌های نشانگر نیاز دارد که macshot در هر ضبط جدید ثبت می‌کند. همچنان می‌توانید با دوبار کلیک روی مسیر بزرگ‌نمایی، بزرگ‌نمایی اضافه کنید.";
-"Background blur" = "تاری پس‌زمینه";
-"Background color" = "رنگ پس‌زمینه";
-"Background, padding, rounded corners and shadow" = "پس‌زمینه، فاصله داخلی، گوشه‌های گرد و سایه";
-"Bold Italic" = "توپر مورب";
-"Box" = "جعبه";
-"Camera" = "دوربین";
-"Caption" = "زیرنویس";
-"Captions" = "زیرنویس‌ها";
-"Captions are transcribed on this Mac. Nothing is uploaded." = "زیرنویس‌ها روی همین Mac رونویسی می‌شوند. هیچ چیزی بارگذاری نمی‌شود.";
-"Choose Image…" = "انتخاب تصویر…";
-"Click color" = "رنگ کلیک";
-"Clicks" = "کلیک‌ها";
-"Clip" = "کلیپ";
-"Colors" = "رنگ‌ها";
-"Connect nearby zooms" = "اتصال بزرگ‌نمایی‌های نزدیک";
-"Copy the edited video to the clipboard" = "کپی ویدیوی ویرایش‌شده در کلیپ‌بورد";
-"Corner radius" = "شعاع گوشه";
-"Creates zooms that follow the pointer wherever you click or type. Adjust or delete them on the timeline." = "بزرگ‌نمایی‌هایی می‌سازد که نشانگر را هر جا کلیک یا تایپ کنید دنبال می‌کنند. آن‌ها را در خط زمانی تنظیم یا حذف کنید.";
-"Custom color" = "رنگ سفارشی";
 "Cut" = "برش";
-"Cuts, speed and freeze frames" = "برش‌ها، سرعت و فریم‌های ثابت";
-"Default zoom" = "بزرگ‌نمایی پیش‌فرض";
-"Dot" = "نقطه";
-"Double-click the text on the preview to edit it." = "برای ویرایش متن، روی آن در پیش‌نمایش دوبار کلیک کنید.";
-"Double-click to add a zoom" = "برای افزودن بزرگ‌نمایی دوبار کلیک کنید";
-"Double-click to add a zoom, or use Auto Zoom" = "برای افزودن بزرگ‌نمایی دوبار کلیک کنید, یا از بزرگ‌نمایی خودکار استفاده کنید";
-"Drag the frame on the preview to choose where the zoom looks." = "کادر را در پیش‌نمایش بکشید تا نقطه‌ای را که بزرگ‌نمایی به آن نگاه می‌کند انتخاب کنید.";
-"Duration" = "مدت";
-"Edge highlight" = "برجسته‌سازی لبه";
-"Edit Text" = "ویرایش متن";
-"Editable pointer, clicks and keystrokes" = "نشانگر، کلیک‌ها و کلیدهای قابل ویرایش";
-"Edits" = "ویرایش‌ها";
-"Export" = "خروجی";
-"Export Subtitles (.srt)…" = "خروجی زیرنویس (.srt)…";
-"Fade in" = "محو شدن ورودی";
-"Fade out" = "محو شدن خروجی";
-"Fit" = "متناسب‌سازی";
-"Fixed" = "ثابت";
-"Fixed point" = "نقطه ثابت";
-"Focus" = "تمرکز";
-"Follow" = "دنبال‌کردن";
-"Follow Pointer" = "دنبال‌کردن نشانگر";
-"Follow pointer" = "دنبال‌کردن نشانگر";
-"Follow tightness" = "دقت دنبال‌کردن";
-"Format" = "قالب";
-"Frame" = "قاب";
-"Frame rate" = "نرخ فریم";
-"Frame the recording" = "قاب‌بندی ضبط";
-"Freeze Frame" = "فریم ثابت";
-"Generate Captions" = "ساخت زیرنویس";
-"Gentle" = "ملایم";
-"Gradient" = "گرادیان";
-"Hide ordinary typing, show key combinations" = "پنهان کردن تایپ عادی، نمایش ترکیب کلیدها";
-"Hide when idle" = "پنهان کردن هنگام بیکاری";
-"Hide while typing" = "پنهان کردن هنگام تایپ";
-"Hold Focus" = "حفظ تمرکز";
-"Idle delay" = "تأخیر بیکاری";
-"Image" = "تصویر";
-"Keystrokes" = "کلیدهای فشرده‌شده";
-"Keystrokes in this recording are part of the video pixels." = "کلیدهای فشرده‌شده در این ضبط بخشی از پیکسل‌های ویدیو هستند.";
-"Light appearance" = "ظاهر روشن";
-"Makes looping GIFs seamless" = "تکرار GIFها را یکپارچه می‌کند";
-"Mirror" = "قرینه";
-"Motion" = "حرکت";
-"Motion blur" = "تاری حرکت";
-"Next edit" = "ویرایش بعدی";
-"No clicks or typing found to zoom into" = "هیچ کلیک یا تایپی برای بزرگ‌نمایی پیدا نشد";
-"No speech was recognized" = "هیچ گفتاری تشخیص داده نشد";
-"No system wallpapers were found. Choose an image instead." = "هیچ تصویر زمینه سیستمی پیدا نشد. به جای آن یک تصویر انتخاب کنید.";
-"Off" = "خاموش";
-"On-device speech recognition isn't available for your language on this Mac." = "تشخیص گفتار روی دستگاه برای زبان شما روی این Mac در دسترس نیست.";
-"Original" = "اصلی";
-"Outline color" = "رنگ حاشیه";
-"Outline width" = "ضخامت حاشیه";
-"Overlays" = "لایه‌ها";
-"Pan between zooms instead of zooming out" = "جابه‌جایی بین بزرگ‌نمایی‌ها به جای کوچک‌نمایی";
-"Pill" = "کپسولی";
-"Pointer" = "نشانگر";
-"Position" = "موقعیت";
-"Press animation" = "انیمیشن فشار";
-"Previous edit" = "ویرایش قبلی";
-"Quality" = "کیفیت";
-"Regenerate Captions" = "ساخت دوباره زیرنویس";
-"Regular" = "معمولی";
-"Remove Automatic Zooms" = "حذف بزرگ‌نمایی‌های خودکار";
-"Remove Captions" = "حذف زیرنویس‌ها";
-"Removes %.1f seconds from the video. Drag its edges on the timeline to adjust." = "%.1f ثانیه از ویدیو حذف می‌کند. برای تنظیم، لبه‌های آن را در خط زمانی بکشید.";
-"Return to start at the end" = "بازگشت به ابتدا در پایان";
-"Ring" = "حلقه";
-"Ripple" = "موج";
-"Save As…" = "ذخیره با نام…";
-"Shape" = "شکل";
-"Shortcuts only" = "فقط میان‌برها";
-"Show camera" = "نمایش دوربین";
-"Show captions" = "نمایش زیرنویس‌ها";
-"Show keystrokes" = "نمایش کلیدهای فشرده‌شده";
-"Show pointer" = "نمایش نشانگر";
-"Shrink during zooms" = "کوچک شدن هنگام بزرگ‌نمایی";
-"Smoothing" = "هموارسازی";
-"Snappy" = "سریع";
-"Speech recognition is turned off for macshot in System Settings › Privacy & Security." = "تشخیص گفتار برای macshot در تنظیمات سیستم › حریم خصوصی و امنیت خاموش است.";
-"Speed" = "سرعت";
-"Spotlight" = "نورافکن";
-"Square" = "مربع";
-"Style" = "سبک";
-"Tall" = "عمودی";
-"Text and blur" = "متن و تاری";
-"The recording's audio could not be read." = "صدای ضبط خوانده نشد.";
-"This recording already shows the pointer in its pixels, so it can't be restyled. Zooms can still follow it." = "این ضبط از قبل نشانگر را در پیکسل‌های خود دارد، بنابراین سبک آن قابل تغییر نیست. بزرگ‌نمایی‌ها همچنان می‌توانند آن را دنبال کنند.";
-"This recording has no audio to transcribe." = "این ضبط صدایی برای رونویسی ندارد.";
-"This video has no recorded pointer data. Recordings made with macshot that open in the editor let you restyle, smooth and resize the pointer after recording." = "این ویدیو داده‌ی ضبط‌شده‌ی نشانگر ندارد. ضبط‌هایی که با macshot انجام شده و در ویرایشگر باز می‌شوند، امکان تغییر سبک، هموارسازی و تغییر اندازه نشانگر را پس از ضبط فراهم می‌کنند.";
-"Title" = "عنوان";
-"Transcribing…" = "در حال رونویسی…";
-"Transition" = "گذار";
-"Turn on Show Keystrokes before recording. macshot then records them separately so you can style them here." = "پیش از ضبط «نمایش کلیدهای فشرده‌شده» را روشن کنید. سپس macshot آن‌ها را جداگانه ضبط می‌کند تا بتوانید در اینجا سبکشان را تنظیم کنید.";
-"Turn on the camera before recording. macshot records it separately so you can move, resize, restyle or hide it here, and shrink it during zooms." = "پیش از ضبط دوربین را روشن کنید. macshot آن را جداگانه ضبط می‌کند تا بتوانید آن را در اینجا جابه‌جا کنید، اندازه یا سبکش را تغییر دهید یا پنهانش کنید, و هنگام بزرگ‌نمایی کوچکش کنید.";
-"Use Solid to hide sensitive information: blur and pixelation can sometimes be reversed." = "برای پنهان کردن اطلاعات حساس از «توپر» استفاده کنید: تاری و پیکسلی کردن گاهی قابل بازگردانی هستند.";
-"Visibility" = "نمایان بودن";
-"Wallpaper" = "تصویر زمینه";
-"When recordings open in the editor, the pointer is recorded separately so you can smooth, resize, restyle or hide it, and add zooms that follow it." = "وقتی ضبط‌ها در ویرایشگر باز می‌شوند، نشانگر جداگانه ضبط می‌شود تا بتوانید آن را هموار کنید، اندازه یا سبکش را تغییر دهید یا پنهانش کنید، و بزرگ‌نمایی‌هایی اضافه کنید که آن را دنبال می‌کنند.";
-"Wide" = "افقی";
-"Zoom in" = "بزرگ‌نمایی";
-"Zoom in timeline" = "بزرگ‌نمایی خط زمانی";
-"Zoom level" = "سطح بزرگ‌نمایی";
-"Zoom out" = "کوچک‌نمایی";
-"Zoom out timeline" = "کوچک‌نمایی خط زمانی";
-"macOS" = "macOS";
-"Sway" = "تاب‌خوردن";
 
-"Snap webcam to corners when moved" = "چسباندن وب‌کم به گوشه‌ها هنگام جابه‌جایی";
 "Search emoji" = "جستجوی ایموجی";
 "Hide the bottom toolbar" = "پنهان کردن نوار ابزار پایین";
 "Pick tools with their keyboard shortcuts instead." = "به‌جای آن، ابزارها را با میانبرهای صفحه‌کلید انتخاب کنید.";

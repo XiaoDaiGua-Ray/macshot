@@ -11,7 +11,7 @@
  * Keys use the English text. Values should be the translation.
  * Format strings use %@ for strings, %d for integers.
  * Keep keyboard shortcuts (like ⌘C) untranslated.
- * Keep brand names (macshot, Google Drive, imgbb, S3) untranslated.
+ * Keep the name macshot untranslated.
  */
 
 /* Menu Bar */
@@ -24,8 +24,6 @@
 "Capture Delay" = "Gecikmeli Yakalama";
 "None" = "Yok";
 "%d seconds" = "%d saniye";
-"Record Area" = "Alan Kaydet";
-"Record Screen" = "Ekran Kaydet";
 "Recent Captures" = "Son Yakalamalar";
 "Show History Panel" = "Geçmiş Panelini Göster";
 "Open Image..." = "Görsel Aç...";
@@ -128,7 +126,6 @@
 "OCR" = "OCR";
 "OCR Text" = "OCR Metin";
 "OCR (extract text)" = "OCR (metin çıkar)";
-"Upload" = "Yükle";
 "Share" = "Paylaş";
 "Undo" = "Geri Al";
 "Redo" = "Yinele";
@@ -138,19 +135,9 @@
 "Adjust" = "Ayarla";
 "Adjust (Image Effects)" = "Ayarla (Görsel Efektler)";
 "Invert Colors" = "Renkleri Ters Çevir";
-"Record" = "Kayıt";
-"Record screen" = "Ekran kaydet";
 "Translate" = "Çevir";
 "Auto-Redact sensitive data" = "Hassas verileri otomatik gizle";
 "Move Selection" = "Seçimi Taşı";
-
-/* Toolbar - Recording */
-"Start Recording" = "Kaydı Başlat";
-"Cancel Recording" = "Kaydı İptal Et";
-"Highlight Mouse Clicks" = "Fare Tıklamalarını Vurgula";
-"Record System Audio" = "Sistem Sesini Kaydet";
-"Record Microphone" = "Mikrofonu Kaydet";
-"Recording Settings" = "Kayıt Ayarları";
 
 /* Tool Options */
 "Size" = "Boyut";
@@ -170,7 +157,6 @@
 "PII" = "Kişisel Veri";
 "Faces" = "Yüzler";
 "People" = "Kişiler";
-"Confirm before upload" = "Yüklemeden önce onayla";
 "Flip" = "Çevir";
 "Smooth" = "Yumuşat";
 "Refined" = "İnce";
@@ -182,7 +168,6 @@
 "Hold 1 auto-vertical  ·  Hold 2 auto-horizontal" = "1 basılı tut: otomatik dikey  ·  2 basılı tut: otomatik yatay";
 "Limit to selection" = "Seçimle sınırla";
 "Effect" = "Efekt";
-"Font" = "Yazı tipi";
 "System" = "Sistem";
 
 /* Overlay / Canvas */
@@ -210,21 +195,14 @@
 "Drag to reposition" = "Yeniden konumlandırmak için sürükleyin";
 
 /* Overlay - Popovers */
-"Format:" = "Biçim:";
-"FPS:" = "FPS:";
-"When done:" = "Tamamlandığında:";
-"Open editor" = "Düzenleyiciyi aç";
-"Show in Finder" = "Finder'da Göster";
 "Copy to clipboard" = "Panoya kopyala";
 
 /* Preferences - General */
 "macshot Preferences" = "macshot Tercihleri";
 "General" = "Genel";
 "Tools" = "Araçlar";
-"Recording" = "Kayıt";
 "About" = "Hakkında";
 "Shortcuts" = "Kısayollar";
-"Uploads" = "Yüklemeler";
 "Language" = "Dil";
 "Language:" = "Dil:";
 "Restart the app to fully apply the new language." = "Yeni dili tamamen uygulamak için uygulamayı yeniden başlatın.";
@@ -325,15 +303,9 @@
 "Right Toolbar Actions" = "Sağ Araç Çubuğu Eylemleri";
 "Hidden actions are removed from the right toolbar." = "Gizli eylemler sağ araç çubuğundan kaldırılır.";
 
-/* Preferences - Recording */
-"Frame rate:" = "Kare hızı:";
-"After recording:" = "Kayıttan sonra:";
-"Save recording to:" = "Kaydı şuraya kaydet:";
-"Save Recording" = "Kaydı Kaydet";
-"Clear" = "Temizle";
+/* Preferences - Scroll Capture */
 "Max height:" = "Maks. yükseklik:";
 "px (0 = unlimited)" = "px (0 = sınırsız)";
-"Behavior" = "Davranış";
 "Auto-scroll (sends synthetic scroll events)" = "Otomatik kaydır (yapay kaydırma olayları gönderir)";
 "Detect fixed/sticky headers" = "Sabit/yapışkan üst bilgileri algıla";
 "Scroll speed:" = "Kaydırma hızı:";
@@ -341,61 +313,13 @@
 "Medium" = "Orta";
 "Fast" = "Hızlı";
 "Very fast" = "Çok hızlı";
-"5 fps" = "5 fps";
-"10 fps" = "10 fps";
-"15 fps" = "15 fps";
-"24 fps" = "24 fps";
-"30 fps" = "30 fps";
-"60 fps" = "60 fps";
-"120 fps" = "120 fps";
-"MP4 (H.264)" = "MP4 (H.264)";
-"GIF" = "GIF";
-
-/* Preferences - Upload */
-"Upload Service" = "Yükleme Servisi";
-"Upload Provider" = "Yükleme Sağlayıcısı";
-"Provider:" = "Sağlayıcı:";
-"Google Drive" = "Google Drive";
-"Google Drive (images + videos)" = "Google Drive (görseller + videolar)";
-"imgbb (images only)" = "imgbb (yalnızca görseller)";
-"S3-Compatible (images + videos)" = "S3 Uyumlu (görseller + videolar)";
-"S3-Compatible Storage" = "S3 Uyumlu Depolama";
-"Sign In with Google" = "Google ile Giriş Yap";
-"Sign Out" = "Çıkış Yap";
-"Signed in" = "Giriş yapıldı";
-"Not signed in" = "Giriş yapılmadı";
-"Account:" = "Hesap:";
-"Folder:" = "Klasör:";
-"Test Connection" = "Bağlantıyı Test Et";
-"Fill in endpoint, bucket, and credentials first" = "Önce uç nokta, kova ve kimlik bilgilerini doldurun";
-"Testing..." = "Test ediliyor...";
-"Connection successful!" = "Bağlantı başarılı!";
-"Leave empty to use default" = "Varsayılanı kullanmak için boş bırakın";
-"Endpoint:" = "Uç Nokta:";
-"Region:" = "Bölge:";
-"Bucket:" = "Kova:";
-"Access Key:" = "Erişim Anahtarı:";
-"Secret Key:" = "Gizli Anahtar:";
-"Public URL:" = "Genel URL:";
-"Path Prefix:" = "Yol Ön Eki:";
-"Make uploads publicly readable" = "Yüklemeleri herkese açık yap";
-"Sends the public-read ACL so uploaded files are viewable by anyone with the link. Needed for AWS S3, DigitalOcean Spaces, MinIO and Backblaze B2, which store objects privately by default. Leave off for Cloudflare R2, which has no ACLs and rejects the header." = "Yüklenen dosyaların bağlantıya sahip herkes tarafından görüntülenebilmesi için public-read ACL gönderir. Nesneleri varsayılan olarak gizli saklayan AWS S3, DigitalOcean Spaces, MinIO ve Backblaze B2 için gereklidir. ACL desteklemeyen ve başlığı reddeden Cloudflare R2 için kapalı bırakın.";
-"API key:" = "API anahtarı:";
-"Upload History" = "Yükleme Geçmişi";
-"No uploads yet." = "Henüz yükleme yok.";
-"Base URL for public access. If empty, the S3 endpoint URL is used (may not be publicly accessible)." = "Genel erişim için temel URL. Boşsa S3 uç nokta URL'si kullanılır (herkese açık olmayabilir).";
-"A shared key is included. Get your own free key at imgbb.com/api if you hit rate limits. Images only (no video support)." = "Paylaşımlı bir anahtar dahildir, hız sınırına ulaşırsanız imgbb.com/api adresinden kendi ücretsiz anahtarınızı alın. Yalnızca görseller (video desteği yok).";
-"Works with AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2, and other S3-compatible services. Supports images and videos." = "AWS S3, Cloudflare R2, MinIO, DigitalOcean Spaces, Backblaze B2 ve diğer S3 uyumlu servislerle çalışır. Görselleri ve videoları destekler.";
-"Configure S3 in Preferences" = "Tercihlerde S3'ü yapılandırın";
-"Sign in to Google Drive in Preferences" = "Tercihlerde Google Drive'a giriş yapın";
-"Video upload requires Google Drive or S3" = "Video yüklemek için Google Drive veya S3 gereklidir";
 
 /* Preferences - About */
 "macshot" = "macshot";
 "Version %@ (%@)" = "Sürüm %@ (%@)";
 "Made by" = "Yapımcı";
 "Licensed under the GPLv3" = "GPLv3 lisansı altında";
-"A free, open-source screenshot & screen recording tool for macOS.\nFully native, built with Swift and AppKit." = "macOS için ücretsiz, açık kaynaklı ekran görüntüsü ve ekran kaydı aracı.\nTamamen yerel, Swift ve AppKit ile geliştirilmiştir.";
+"A free, open-source screenshot tool for macOS.\nFully native, built with Swift and AppKit." = "macOS için ücretsiz, açık kaynaklı ekran görüntüsü aracı.\nTamamen yerel, Swift ve AppKit ile geliştirilmiştir.";
 
 /* Alerts */
 "No Image on Clipboard" = "Panoda Görsel Yok";
@@ -408,12 +332,6 @@
 "macshot needs Accessibility permission for scroll capture. Please grant access in System Settings, then try again." = "macshot, kaydırmalı yakalama için Erişilebilirlik iznine ihtiyaç duyuyor. Lütfen Sistem Ayarları'ndan erişim verin ve tekrar deneyin.";
 "Open Settings" = "Ayarları Aç";
 "Cancel" = "İptal";
-"Microphone Access Required" = "Mikrofon Erişimi Gerekli";
-"macshot needs microphone permission to record voice audio. Open System Settings to grant access." = "macshot, ses kaydetmek için mikrofon iznine ihtiyaç duyar. İzin vermek için Sistem Ayarları'nı açın.";
-"Upload to Google Drive?" = "Google Drive'a yüklensin mi?";
-"Upload to S3?" = "S3'e yüklensin mi?";
-"Upload to imgbb.com?" = "imgbb.com'a yüklensin mi?";
-"Your screenshot will be uploaded." = "Ekran görüntünüz yüklenecek.";
 
 /* Permission Onboarding */
 "Welcome to macshot" = "macshot'a Hoş Geldiniz";
@@ -441,31 +359,9 @@
 "Translation" = "Çeviri";
 "(No text detected in the selected area)" = "(Seçili alanda metin algılanamadı)";
 
-/* Upload Toast */
-"URL copied to the clipboard" = "URL panoya kopyalandı";
-"Uploading... %d%%" = "Yükleniyor... %%%d";
-"Upload failed: %@" = "Yükleme başarısız: %@";
-"Uploaded! Link copied." = "Yüklendi! Bağlantı kopyalandı.";
-"Uploading to %@... %d%%" = "%@ hizmetine yükleniyor... %%%d";
-"Open" = "Aç";
-
-/* Recording Toast */
-"Recording saved" = "Kayıt kaydedildi";
-"%@ • Recording saved" = "%@ • Kayıt kaydedildi";
-"Recording failed: %@" = "Kayıt başarısız: %@";
 "Copy Path" = "Yolu Kopyala";
-"Path copied!" = "Yol kopyalandı!";
 
-/* Video Editor */
-"macshot Video Editor" = "macshot Video Düzenleyici";
-"%@ selected" = "%@ seçili";
-"Exporting..." = "Dışa aktarılıyor...";
 "Export failed" = "Dışa aktarma başarısız";
-"Saved to %@" = "%@ konumuna kaydedildi";
-"Save failed" = "Kaydetme başarısız";
-
-/* Barcode Detector */
-/* "Open" and "Copy" are shared with other sections */
 
 /* Save Panel */
 "Save As..." = "Farklı Kaydet...";
@@ -513,48 +409,12 @@
 /* Hotkey Labels */
 "History" = "Geçmiş";
 
-/* Preferences - Shortcuts note */
-"Click \"Record\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "Bir kısayol ayarlamak için \"Kayıt\" düğmesine tıklayın ve en az bir değiştirici tuş (⌘, ⌥, ⌃, ⇧) içeren bir tuş kombinasyonuna basın.";
-
-/* Recording — GIF Processing */
-"Processing GIF…" = "GIF işleniyor…";
-
-/* Recording — Input Monitoring Permission */
-"Input Monitoring Required" = "Giriş İzleme Gerekli";
-"macshot needs Input Monitoring permission to highlight mouse clicks or show keystrokes during recording. Please grant access in System Settings, then try again." = "macshot, kayıt sırasında fare tıklamalarını vurgulamak veya tuş vuruşlarını göstermek için Giriş İzleme iznine ihtiyaç duyar. Sistem Ayarları'ndan erişim izni verin ve tekrar deneyin.";
 "macshot needs Accessibility permission to snap to individual interface elements. Please grant access in System Settings, then try again." = "macshot, tek tek arayüz öğelerine hizalanmak için Erişilebilirlik iznine ihtiyaç duyuyor. Lütfen Sistem Ayarları'ndan erişim verin ve tekrar deneyin.";
 
-/* Recording — Keystroke Overlay */
-"Show Keystrokes" = "Tuş Vuruşlarını Göster";
-"Shortcuts Only" = "Yalnızca Kısayollar";
-"All Keystrokes" = "Tüm Tuş Vuruşları";
-
-/* Recording — Settings Popover */
-"Delay:" = "Gecikme:";
-
-/* Video Editor */
-"Copied to clipboard!" = "Panoya kopyalandı!";
-
-/* Webcam Overlay */
-"Webcam Overlay" = "Web Kamerası Katmanı";
-"Camera Access Required" = "Kamera Erişimi Gerekli";
-"macshot needs camera permission for the webcam overlay. Open System Settings to grant access." = "macshot, web kamerası katmanı için kamera iznine ihtiyaç duyar. İzin vermek için Sistem Ayarları'nı açın.";
-"Webcam" = "Web Kamerası";
 "Bottom Right" = "Sağ Alt";
 "Bottom Left" = "Sol Alt";
 "Top Right" = "Sağ Üst";
 "Top Left" = "Sol Üst";
-"Small" = "Küçük";
-"Large" = "Büyük";
-"Webcam Size Small" = "Küçük";
-"Webcam Size Medium" = "Orta";
-"Webcam Size Large" = "Büyük";
-"Webcam Size Extra Large" = "Çok Büyük";
-"Circle" = "Daire";
-"Rounded Rectangle" = "Yuvarlatılmış Dikdörtgen";
-"Cam pos:" = "Kam. konum:";
-"Cam size:" = "Kam. boyut:";
-"Cam shape:" = "Kam. şekil:";
 
 /* New Strings */
 "Settings" = "Ayarlar";
@@ -563,9 +423,6 @@
 "Also open in Editor" = "Düzenleyicide de aç";
 "Open in Editor right after selection" = "Seçimden hemen sonra düzenleyicide aç";
 "Close editor after copying" = "Kopyaladıktan sonra düzenleyiciyi kapat";
-"Hide controls" = "Kontrolleri gizle";
-"Hide recording controls" = "Kayıt kontrollerini gizle";
-"Stop recording from the menu bar icon instead." = "Bunun yerine menü çubuğu simgesinden kaydı durdurun.";
 "Pixelate" = "Pikselleştir";
 "Blur" = "Bulanıklaştır";
 "Solid" = "Düz";
@@ -577,37 +434,21 @@
 "Press..." = "Basın...";
 "Reset to default" = "Varsayılana sıfırla";
 "Press a single key to assign it as the shortcut for that tool. These work when the overlay or editor is active." = "Bir tuşa basarak o aracın kısayolunu atayın. Kaplama veya düzenleyici etkinken çalışırlar.";
-"Keep Separate" = "Ayrı Tut";
-"Merge Audio" = "Sesi Birleştir";
-"Audio Tracks" = "Ses İzleri";
-"Adjust volume for each audio track:" = "Her ses izi için ses seviyesini ayarlayın:";
-"Microphone:" = "Mikrofon:";
-"System audio:" = "Sistem sesi:";
 "Loupe" = "Büyüteç";
 "Stamp" = "Damga";
 "Unlimited" = "Sınırsız";
 
-/* Save Confirmation / Recording / Translation / Upload / Inspector */
+/* Saving and translation */
 "Save changes?" = "Değişiklikler kaydedilsin mi?";
 "Your annotations will be lost if you close without saving." = "Kaydetmeden kapatırsanız açıklamalarınız kaybolacak.";
 "Save & Close" = "Kaydet ve Kapat";
 "Discard" = "Vazgeç";
-"Stop Recording" = "Kaydı Durdur";
-"Pause" = "Duraklat";
-"Resume" = "Devam Et";
 "Engine:" = "Motor:";
 "Google Translate" = "Google Translate";
 "Apple (on-device)" = "Apple (cihaz üzerinde)";
 "Apple translation is faster and works offline. Google Translate supports more languages." = "Apple çevirisi daha hızlıdır ve çevrimdışı çalışır. Google Translate daha fazla dili destekler.";
 "Download language packs in System Settings…" = "Sistem Ayarları'ndan dil paketlerini indirin…";
-"Configure S3 in Settings" = "Ayarlar'da S3'ü yapılandırın";
-"Sign in to Google Drive in Settings" = "Ayarlar'da Google Drive'a giriş yapın";
-"Offline build: upload and cloud storage integrations are removed. Update checks may still connect to MacShot's update server. Screenshots and recordings stay local unless you share or save them yourself." = "Çevrimdışı sürüm: yükleme ve bulut depolama entegrasyonları kaldırıldı. Güncelleme denetimleri yine de MacShot'ın güncelleme sunucusuna bağlanabilir. Ekran görüntüleri ve kayıtlar, siz kendiniz paylaşmadıkça veya kaydetmedikçe yerel kalır.";
-"Position:" = "Konum:";
-"Size:" = "Boyut:";
-"Shape:" = "Şekil:";
 
-"Same as screenshots" = "Ekran görüntüleriyle aynı";
 "  Preview size:" = "  Önizleme boyutu:";
 "Fit image in preview (letterbox)" = "Görüntüyü önizlemeye sığdır (sinemaskop)";
 "(0 = off)" = "(0 = kapalı)";
@@ -615,7 +456,6 @@
 "Clear History?" = "Geçmiş Temizlensin mi?";
 "This will permanently delete all screenshots from history." = "Bu işlem, geçmişteki tüm ekran görüntülerini kalıcı olarak siler.";
 "Click \"Set\" and press a key combination with at least one modifier (⌘, ⌥, ⌃, ⇧) to set a shortcut." = "\"Ayarla\"ya tıklayın ve kısayol atamak için en az bir değiştirici tuş (⌘, ⌥, ⌃, ⇧) içeren bir tuş kombinasyonuna basın.";
-"Files are uploaded to this folder in your Google Drive. Leave empty to use \"macshot\". macshot can only use folders it created itself, so a folder you made in Drive with the same name won't be reused. A new one is created instead. Everything stays private and nothing is shared publicly." = "Dosyalar, Google Drive'ınızdaki bu klasöre yüklenir. \"macshot\" kullanmak için boş bırakın. macshot yalnızca kendi oluşturduğu klasörleri kullanabilir; bu nedenle Drive'da aynı adla oluşturduğunuz bir klasör yeniden kullanılmaz, bunun yerine yeni bir klasör oluşturulur. Her şey gizli kalır, hiçbir şey herkesle paylaşılmaz.";
 
 "Pressure" = "Basınç";
 
@@ -627,51 +467,10 @@
 "Units" = "Birimler";
 "Keep ratio for next captures" = "Sonraki yakalamalar için oranı koru";
 
-/* Added for v4.1.0-beta.3 — video editor, effects, open-video, shortcuts help */
-"Open Video..." = "Video Aç...";
-"Choose a video to open in macshot editor" = "macshot düzenleyicisinde açmak için bir video seçin";
-"Click to add effects" = "Efekt eklemek için tıklayın";
-"Add Zoom" = "Yakınlaştırma Ekle";
-"Add Censor" = "Sansür Ekle";
-"Add Cut" = "Kesim Ekle";
-"Add Speed" = "Hız Ekle";
-"Add Freeze" = "Dondurma Ekle";
-"Add Text" = "Metin Ekle";
-"Delete Zoom" = "Yakınlaştırmayı Sil";
-"Delete Censor" = "Sansürü Sil";
-"Delete Cut" = "Kesimi Sil";
-"Delete Speed" = "Hızı Sil";
-"Delete Freeze" = "Dondurmayı Sil";
-"Delete Text" = "Metni Sil";
-"Edit Text…" = "Metni Düzenle…";
-"Huge" = "Çok Büyük";
-"Bold" = "Kalın";
-"Italic" = "İtalik";
-"Alignment" = "Hizalama";
-"Left" = "Sol";
-"Center" = "Orta";
-"Right" = "Sağ";
-"Text Color" = "Metin Rengi";
-"Background Color" = "Arka Plan Rengi";
-"Rounded" = "Yuvarlak";
-"Custom…" = "Özel…";
-"Transparent" = "Saydam";
-"Black" = "Siyah";
-"White" = "Beyaz";
-"Yellow" = "Sarı";
-"Red" = "Kırmızı";
-"Green" = "Yeşil";
-"Blue" = "Mavi";
+/* Effects and shortcuts */
 "Untitled" = "Adsız";
-"Add effect" = "Efekt ekle";
 "Fade" = "Solma";
-"High" = "Yüksek";
-"Low" = "Düşük";
-"Not enough room here" = "Burada yeterli alan yok";
 "Copied!" = "Kopyalandı!";
-"Converting to GIF…" = "GIF'e dönüştürülüyor…";
-"GIF conversion failed" = "GIF dönüştürme başarısız";
-"No video track found" = "Video izi bulunamadı";
 "Preview:" = "Önizleme:";
 "Copy Screen Info" = "Ekran Bilgilerini Kopyala";
 "Copies display and capture diagnostics to clipboard" = "Ekran ve yakalama tanılama bilgilerini panoya kopyalar";
@@ -702,10 +501,7 @@
 "Enable macshot:// URL scheme" = "macshot:// URL şemasını etkinleştir";
 "Show supported URL scheme commands" = "Desteklenen URL şeması komutlarını göster";
 "Start area capture" = "Alan yakalamayı başlat";
-"Start area recording" = "Alan kaydını başlat";
-"Start full-screen recording" = "Tam ekran kaydını başlat";
 "Start scroll capture" = "Kaydırmalı yakalamayı başlat";
-"Stop the current recording" = "Geçerli kaydı durdur";
 "Supported URL Scheme Commands" = "Desteklenen URL Şeması Komutları";
 "The file extension is appended automatically. Slashes and colons in {window} become dashes." = "Dosya uzantısı otomatik olarak eklenir. {window} içindeki eğik çizgiler ve iki nokta tire olur.";
 "Trigger macshot from Raycast, Alfred, Shortcuts, or any tool that opens URLs." = "macshot'u Raycast, Alfred, Shortcuts veya URL açan herhangi bir araçtan tetikleyin.";
@@ -717,7 +513,7 @@
 "Export Settings…" = "Ayarları Dışa Aktar…";
 "Import Settings…" = "Ayarları İçe Aktar…";
 "Reveal Settings File in Finder" = "Ayar Dosyasını Finder'da Göster";
-"Export your preferences to a file to move them to another Mac or a clean install. Upload credentials, your save folder, and screenshot history are not included. Settings are stored inside macshot's app container." = "Tercihlerinizi başka bir Mac'e ya da temiz bir kuruluma taşımak için bir dosyaya dışa aktarın. Yükleme kimlik bilgileri, kayıt klasörünüz ve ekran görüntüsü geçmişi dahil edilmez. Ayarlar macshot'un uygulama kapsayıcısında saklanır.";
+"Export your preferences to a file to move them to another Mac or a clean install. Your save folder and screenshot history are not included. Settings are stored inside macshot's app container." = "Tercihlerinizi başka bir Mac'e ya da temiz bir kuruluma taşımak için bir dosyaya dışa aktarın. Kayıt klasörünüz ve ekran görüntüsü geçmişi dahil edilmez. Ayarlar macshot'un uygulama kapsayıcısında saklanır.";
 "Export Settings" = "Ayarları Dışa Aktar";
 "Import Settings" = "Ayarları İçe Aktar";
 "Import failed" = "İçe aktarma başarısız oldu";
@@ -727,7 +523,7 @@
 "Later" = "Daha Sonra";
 "Relaunch Now" = "Şimdi Yeniden Başlat";
 "Replace your current settings?" = "Mevcut ayarlarınız değiştirilsin mi?";
-"Importing will replace your current preferences with the ones in this file. Your save folder, upload credentials, and screenshot history are kept. This cannot be undone." = "İçe aktarma, mevcut tercihlerinizi bu dosyadakilerle değiştirir. Kayıt klasörünüz, yükleme kimlik bilgileriniz ve ekran görüntüsü geçmişiniz korunur. Bu işlem geri alınamaz.";
+"Importing will replace your current preferences with the ones in this file. Your save folder and screenshot history are kept. This cannot be undone." = "İçe aktarma, mevcut tercihlerinizi bu dosyadakilerle değiştirir. Kayıt klasörünüz ve ekran görüntüsü geçmişiniz korunur. Bu işlem geri alınamaz.";
 "%d settings were applied. Relaunch macshot to apply all changes." = "%d ayar uygulandı. Tüm değişiklikleri uygulamak için macshot'u yeniden başlatın.";
 "A few large items were too big to include. Everything else was saved." = "Birkaç büyük öğe dahil edilemeyecek kadar büyüktü. Diğer her şey kaydedildi.";
 "Your custom Beautify background image was too large to include. Everything else was saved." = "Özel Beautify arka plan görüntünüz dahil edilemeyecek kadar büyüktü. Diğer her şey kaydedildi.";
@@ -754,161 +550,10 @@
 
 "Saving..." = "Kaydediliyor…";
 
-"Show Recordings in Finder" = "Kayıtları Finder’da Göster";
-
-"Cancelled" = "İptal edildi";
-
-"Cancelling..." = "İptal ediliyor...";
-"Preparing video..." = "Video hazırlanıyor...";
 "History is busy saving. Please try again shortly." = "Geçmiş kaydediliyor. Lütfen biraz sonra tekrar deneyin.";
 
-// Video editor accessibility
-"Play" = "Oynat";
-"Mute" = "Sesi kapat";
-"Unmute" = "Sesi aç";
-
-/* Video editor (Studio) */
-"%.1f× · follows pointer" = "%.1f× · imleci izler";
-"Add" = "Ekle";
-"Add Cut Here" = "Buraya Kesme Ekle";
-"Add Text Here" = "Buraya Metin Ekle";
-"Add Zoom Here" = "Buraya Yakınlaştırma Ekle";
-"Added %d captions" = "%d altyazı eklendi";
-"Added %d zooms" = "%d yakınlaştırma eklendi";
-"Apply Default Zoom to All" = "Varsayılan Yakınlaştırmayı Tümüne Uygula";
-"Auto" = "Otomatik";
-"Auto Zoom" = "Otomatik Yakınlaştırma";
-"Auto Zoom needs pointer data, which macshot records with every new recording. You can still add zooms by double-clicking the zoom lane." = "Otomatik Yakınlaştırma, macshot'ın her yeni kayıtta kaydettiği imleç verilerine ihtiyaç duyar. Yakınlaştırma şeridine çift tıklayarak yine de yakınlaştırma ekleyebilirsiniz.";
-"Background blur" = "Arka plan bulanıklığı";
-"Background color" = "Arka plan rengi";
-"Background, padding, rounded corners and shadow" = "Arka plan, dolgu, yuvarlatılmış köşeler ve gölge";
-"Bold Italic" = "Kalın İtalik";
-"Box" = "Kutu";
-"Camera" = "Kamera";
-"Caption" = "Altyazı";
-"Captions" = "Altyazılar";
-"Captions are transcribed on this Mac. Nothing is uploaded." = "Altyazılar bu Mac'te yazıya dökülür. Hiçbir şey yüklenmez.";
-"Choose Image…" = "Görüntü Seç…";
-"Click color" = "Tıklama rengi";
-"Clicks" = "Tıklamalar";
-"Clip" = "Klip";
-"Colors" = "Renkler";
-"Connect nearby zooms" = "Yakın yakınlaştırmaları birleştir";
-"Copy the edited video to the clipboard" = "Düzenlenmiş videoyu panoya kopyala";
-"Corner radius" = "Köşe yarıçapı";
-"Creates zooms that follow the pointer wherever you click or type. Adjust or delete them on the timeline." = "Tıkladığınız veya yazdığınız her yerde imleci izleyen yakınlaştırmalar oluşturur. Bunları zaman çizelgesinde ayarlayın veya silin.";
-"Custom color" = "Özel renk";
 "Cut" = "Kesme";
-"Cuts, speed and freeze frames" = "Kesmeler, hız ve dondurulmuş kareler";
-"Default zoom" = "Varsayılan yakınlaştırma";
-"Dot" = "Nokta";
-"Double-click the text on the preview to edit it." = "Düzenlemek için önizlemedeki metne çift tıklayın.";
-"Double-click to add a zoom" = "Yakınlaştırma eklemek için çift tıklayın";
-"Double-click to add a zoom, or use Auto Zoom" = "Yakınlaştırma eklemek için çift tıklayın, veya Otomatik Yakınlaştırma'yı kullanın";
-"Drag the frame on the preview to choose where the zoom looks." = "Yakınlaştırmanın nereye bakacağını seçmek için önizlemedeki çerçeveyi sürükleyin.";
-"Duration" = "Süre";
-"Edge highlight" = "Kenar vurgusu";
-"Edit Text" = "Metni Düzenle";
-"Editable pointer, clicks and keystrokes" = "Düzenlenebilir imleç, tıklamalar ve tuş vuruşları";
-"Edits" = "Düzenlemeler";
-"Export" = "Dışa Aktar";
-"Export Subtitles (.srt)…" = "Altyazıları Dışa Aktar (.srt)…";
-"Fade in" = "Belirme";
-"Fade out" = "Kaybolma";
-"Fit" = "Sığdır";
-"Fixed" = "Sabit";
-"Fixed point" = "Sabit nokta";
-"Focus" = "Odak";
-"Follow" = "İzle";
-"Follow Pointer" = "İmleci İzle";
-"Follow pointer" = "İmleci izle";
-"Follow tightness" = "İzleme sıkılığı";
-"Format" = "Biçim";
-"Frame" = "Çerçeve";
-"Frame rate" = "Kare hızı";
-"Frame the recording" = "Kaydı çerçevele";
-"Freeze Frame" = "Kareyi Dondur";
-"Generate Captions" = "Altyazı Oluştur";
-"Gentle" = "Yumuşak";
-"Gradient" = "Gradyan";
-"Hide ordinary typing, show key combinations" = "Sıradan yazmayı gizle, tuş kombinasyonlarını göster";
-"Hide when idle" = "Boştayken gizle";
-"Hide while typing" = "Yazarken gizle";
-"Hold Focus" = "Odağı Sabitle";
-"Idle delay" = "Boşta bekleme süresi";
-"Image" = "Görüntü";
-"Keystrokes" = "Tuş vuruşları";
-"Keystrokes in this recording are part of the video pixels." = "Bu kayıttaki tuş vuruşları video piksellerinin bir parçasıdır.";
-"Light appearance" = "Açık görünüm";
-"Makes looping GIFs seamless" = "Döngüdeki GIF'leri kesintisiz yapar";
-"Mirror" = "Aynala";
-"Motion" = "Hareket";
-"Motion blur" = "Hareket bulanıklığı";
-"Next edit" = "Sonraki düzenleme";
-"No clicks or typing found to zoom into" = "Yakınlaştırılacak tıklama veya yazma bulunamadı";
-"No speech was recognized" = "Konuşma tanınmadı";
-"No system wallpapers were found. Choose an image instead." = "Sistem duvar kağıdı bulunamadı. Bunun yerine bir görüntü seçin.";
-"Off" = "Kapalı";
-"On-device speech recognition isn't available for your language on this Mac." = "Cihaz üzerinde konuşma tanıma bu Mac'te dilinizde kullanılamıyor.";
-"Original" = "Orijinal";
-"Outline color" = "Dış çizgi rengi";
-"Outline width" = "Dış çizgi kalınlığı";
-"Overlays" = "Katmanlar";
-"Pan between zooms instead of zooming out" = "Uzaklaştırmak yerine yakınlaştırmalar arasında kaydır";
-"Pill" = "Hap";
-"Pointer" = "İmleç";
-"Position" = "Konum";
-"Press animation" = "Basma animasyonu";
-"Previous edit" = "Önceki düzenleme";
-"Quality" = "Kalite";
-"Regenerate Captions" = "Altyazıları Yeniden Oluştur";
-"Regular" = "Normal";
-"Remove Automatic Zooms" = "Otomatik Yakınlaştırmaları Kaldır";
-"Remove Captions" = "Altyazıları Kaldır";
-"Removes %.1f seconds from the video. Drag its edges on the timeline to adjust." = "Videodan %.1f saniye kaldırır. Ayarlamak için zaman çizelgesindeki kenarlarını sürükleyin.";
-"Return to start at the end" = "Sonda başlangıca dön";
-"Ring" = "Halka";
-"Ripple" = "Dalga";
-"Save As…" = "Farklı Kaydet…";
-"Shape" = "Şekil";
-"Shortcuts only" = "Yalnızca kısayollar";
-"Show camera" = "Kamerayı göster";
-"Show captions" = "Altyazıları göster";
-"Show keystrokes" = "Tuş vuruşlarını göster";
-"Show pointer" = "İmleci göster";
-"Shrink during zooms" = "Yakınlaştırmalarda küçült";
-"Smoothing" = "Yumuşatma";
-"Snappy" = "Çevik";
-"Speech recognition is turned off for macshot in System Settings › Privacy & Security." = "macshot için konuşma tanıma Sistem Ayarları › Gizlilik ve Güvenlik'te kapalı.";
-"Speed" = "Hız";
-"Spotlight" = "Spot ışığı";
-"Square" = "Kare";
-"Style" = "Stil";
-"Tall" = "Dikey";
-"Text and blur" = "Metin ve bulanıklık";
-"The recording's audio could not be read." = "Kaydın sesi okunamadı.";
-"This recording already shows the pointer in its pixels, so it can't be restyled. Zooms can still follow it." = "Bu kayıt imleci zaten piksellerinde gösteriyor, bu yüzden stili değiştirilemez. Yakınlaştırmalar yine de onu izleyebilir.";
-"This recording has no audio to transcribe." = "Bu kayıtta yazıya dökülecek ses yok.";
-"This video has no recorded pointer data. Recordings made with macshot that open in the editor let you restyle, smooth and resize the pointer after recording." = "Bu videoda kaydedilmiş imleç verisi yok. macshot ile yapılan ve düzenleyicide açılan kayıtlar, kayıttan sonra imlecin stilini, yumuşaklığını ve boyutunu değiştirmenize olanak tanır.";
-"Title" = "Başlık";
-"Transcribing…" = "Yazıya dökülüyor…";
-"Transition" = "Geçiş";
-"Turn on Show Keystrokes before recording. macshot then records them separately so you can style them here." = "Kayıttan önce Tuş Vuruşlarını Göster'i açın. macshot bunları ayrı olarak kaydeder, böylece burada stillerini ayarlayabilirsiniz.";
-"Turn on the camera before recording. macshot records it separately so you can move, resize, restyle or hide it here, and shrink it during zooms." = "Kayıttan önce kamerayı açın. macshot onu ayrı olarak kaydeder, böylece burada taşıyabilir, yeniden boyutlandırabilir, stilini değiştirebilir veya gizleyebilirsiniz, ve yakınlaştırmalar sırasında küçültebilirsiniz.";
-"Use Solid to hide sensitive information: blur and pixelation can sometimes be reversed." = "Hassas bilgileri gizlemek için Düz'ü kullanın: bulanıklaştırma ve pikselleştirme bazen geri alınabilir.";
-"Visibility" = "Görünürlük";
-"Wallpaper" = "Duvar kağıdı";
-"When recordings open in the editor, the pointer is recorded separately so you can smooth, resize, restyle or hide it, and add zooms that follow it." = "Kayıtlar düzenleyicide açıldığında imleç ayrı olarak kaydedilir, böylece onu yumuşatabilir, yeniden boyutlandırabilir, stilini değiştirebilir veya gizleyebilir ve onu izleyen yakınlaştırmalar ekleyebilirsiniz.";
-"Wide" = "Geniş";
-"Zoom in" = "Yakınlaşma";
-"Zoom in timeline" = "Zaman çizelgesini yakınlaştır";
-"Zoom level" = "Yakınlaştırma düzeyi";
-"Zoom out" = "Uzaklaşma";
-"Zoom out timeline" = "Zaman çizelgesini uzaklaştır";
-"macOS" = "macOS";
-"Sway" = "Salınım";
 
-"Snap webcam to corners when moved" = "Taşırken web kamerasını köşelere yasla";
 "Search emoji" = "Emoji ara";
 "Hide the bottom toolbar" = "Alt araç çubuğunu gizle";
 "Pick tools with their keyboard shortcuts instead." = "Araçları klavye kısayollarıyla seçin.";

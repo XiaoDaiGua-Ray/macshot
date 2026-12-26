@@ -187,12 +187,6 @@ final class FilenameFormatterTests: XCTestCase {
         XCTAssertEqual(name, "Untitled", "there must always be some name to save under")
     }
 
-    func testRecordingTemplateDefaultIsDistinct() {
-        XCTAssertNotEqual(FilenameFormatter.defaultRecordingTemplate, FilenameFormatter.defaultTemplate)
-        XCTAssertTrue(FilenameFormatter.format(
-            template: FilenameFormatter.defaultRecordingTemplate, date: fixedDate).hasPrefix("Recording"))
-    }
-
     // MARK: - Defaults-driven convenience
 
     func testDefaultImageFilenameUsesTheSavedTemplateAndExtension() {
@@ -264,18 +258,5 @@ final class FilenameFormatterTests: XCTestCase {
     func testEmptyRelativePathFallsBack() {
         XCTAssertEqual(FilenameFormatter.formatRelativePath(template: "{app}/{window}", date: fixedDate),
                        [FilenameFormatter.format(template: FilenameFormatter.defaultTemplate, date: fixedDate)])
-    }
-
-    /// The recording template preview in Settings shows `{app}` and folders;
-    /// the take itself must carry the same file name (folders are created only
-    /// where it is saved).
-    func testRecordingTakeUsesTheTemplatesFileNameWithTheApp() {
-        withDefaults([FilenameFormatter.recordingNoAppUserDefaultsKey: nil]) {
-            XCTAssertEqual(RecordingEngine.takeFilename(template: "{yyyy}/{MM}/{app} {HH}", appName: "Safari", date: fixedDate),
-                           "Safari \(expectedDate("HH"))")
-            XCTAssertEqual(RecordingEngine.takeFilename(template: FilenameFormatter.defaultRecordingTemplate,
-                                                        appName: nil, date: fixedDate),
-                           FilenameFormatter.format(template: FilenameFormatter.defaultRecordingTemplate, date: fixedDate))
-        }
     }
 }

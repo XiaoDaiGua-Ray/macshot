@@ -4,14 +4,10 @@ enum FilenameFormatter {
     static let defaultTemplate = "Screenshot {date} at {time}"
     static let userDefaultsKey = "filenameTemplate"
 
-    static let defaultRecordingTemplate = "Recording {date} at {time}"
-    static let recordingUserDefaultsKey = "recordingFilenameTemplate"
-
     /// Optional template used instead of the main one when it contains `{app}`
     /// but no app is known (e.g. a whole-display capture). Empty or missing
     /// means "use the main template anyway".
     static let noAppUserDefaultsKey = "filenameTemplateNoApp"
-    static let recordingNoAppUserDefaultsKey = "recordingFilenameTemplateNoApp"
 
     /// Renders a filename *without* extension from a user-editable template.
     ///

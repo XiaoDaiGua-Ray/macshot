@@ -62,6 +62,21 @@ final class HideBottomToolbarTests: XCTestCase {
         }
     }
 
+    func testRetiredActionTagsDoNotChangeSavedToolbarChoices() {
+        withDefaults([
+            ToolbarActionPreferences.knownDefaultsKey: Array(1001...1013),
+            ToolbarActionPreferences.enabledDefaultsKey: [1001, 1009, 1010, 1012],
+        ]) {
+            XCTAssertNil(ToolbarCustomAction(rawValue: 1001))
+            XCTAssertNil(ToolbarCustomAction(rawValue: 1009))
+            let enabled = ToolbarActionPreferences.enabledRawValuesAfterMigration()
+            let actions = ToolbarCustomAction.rightToolbarActions.filter {
+                ToolbarActionPreferences.isEnabled($0, in: enabled)
+            }
+            XCTAssertEqual(actions, [.share, .scrollCapture])
+        }
+    }
+
     func testTheOptionsRowStaysHiddenWhenAToolShortcutPicksATool() {
         withDefaults(settings(hidden: true)) {
             let view = makeSelectedOverlay()

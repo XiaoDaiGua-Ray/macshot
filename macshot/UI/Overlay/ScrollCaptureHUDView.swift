@@ -161,7 +161,7 @@ class ScrollCaptureHUDPanel: NSPanel {
     }
 
     // Never become key: clicking the HUD shouldn't steal focus from the app
-    // underneath (matches RecordingHUDPanel). Buttons still work via the
+    // underneath. Buttons still work via the
     // nonactivating panel + acceptsFirstMouse.
     override var canBecomeKey: Bool { false }
 
